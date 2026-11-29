@@ -2,7 +2,7 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-11-29T01:13:20Z",
+  "fetched_at": "2026-11-29T05:14:43Z",
   "station_count": 61,
   "fuel_types": [
     "E10",
@@ -87,13 +87,13 @@
       "address": "36 Lonsdale ST, Braddon ACT 2612",
       "state": "ACT",
       "prices": {
-        "E10": 207.4,
-        "U95": 229.4,
+        "E10": 209.4,
+        "U95": 231.4,
         "U98": 238.9,
         "Premium Diesel": 265.4,
-        "U91": 211.4
+        "U91": 212.4
       },
-      "updated": "2026-11-29T00:32:24Z",
+      "updated": "2026-11-29T04:02:26Z",
       "lat": -35.270935,
       "lng": 149.133379
     },
@@ -168,13 +168,13 @@
       "address": "3 Marconi Cr, Kambah ACT 2902",
       "state": "ACT",
       "prices": {
-        "E10": 214.4,
+        "E10": 214.9,
         "U95": 235.4,
         "U98": 242.4,
-        "Premium Diesel": 270.2,
-        "U91": 216.4
+        "Premium Diesel": 268.2,
+        "U91": 216.9
       },
-      "updated": "2026-11-29T00:32:24Z",
+      "updated": "2026-11-29T02:17:24Z",
       "lat": -35.378878,
       "lng": 149.057528
     },
@@ -253,10 +253,10 @@
       "prices": {
         "U95": 220.7,
         "U98": 229.7,
-        "Premium Diesel": 264.7,
+        "Premium Diesel": 258.9,
         "U91": 204.7
       },
-      "updated": "2026-11-29T00:51:15Z",
+      "updated": "2026-11-29T02:30:26Z",
       "lat": -35.3251,
       "lng": 149.154
     },
@@ -331,12 +331,12 @@
       "address": "166 Melrose DR, Phillip ACT 2606",
       "state": "ACT",
       "prices": {
-        "E10": 219.9,
-        "U95": 238.9,
-        "U98": 247.9,
+        "E10": 212.9,
+        "U95": 231.9,
+        "U98": 240.9,
         "Premium Diesel": 267.9
       },
-      "updated": "2026-11-27T00:56:01Z",
+      "updated": "2026-11-29T04:25:29Z",
       "lat": -35.351002,
       "lng": 149.085289
     },
@@ -834,7 +834,7 @@
       "address": "150 O'Halloran Circuit, Kambah ACT 2902",
       "state": "ACT",
       "prices": {
-        "Diesel": 268.9,
+        "Diesel": 267.9,
         "E10": 213.9,
         "E85": 259.9,
         "LPG": 119.9,
@@ -842,7 +842,7 @@
         "U98": 239.9,
         "U91": 215.9
       },
-      "updated": "2026-11-28T22:20:05Z",
+      "updated": "2026-11-29T02:40:06Z",
       "lat": -35.3924,
       "lng": 149.069
     },

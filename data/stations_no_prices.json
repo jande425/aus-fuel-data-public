@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-11-29T09:05:16Z",
+  "fetched_at": "2026-11-29T10:16:30Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1260,
+  "station_count": 1264,
   "by_state": {
     "ACT": 8,
     "NSW": 1161,
     "NT": 9,
-    "QLD": 29,
+    "QLD": 33,
     "SA": 25,
     "TAS": 1,
     "VIC": 27
@@ -18,8 +18,8 @@
     "Independent EV": 99,
     "Reddy Express": 80,
     "Chargefox": 72,
+    "7-Eleven": 72,
     "Independent": 70,
-    "7-Eleven": 68,
     "BP": 56,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -10654,6 +10654,72 @@
       "state": "NT",
       "lat": -14.735076,
       "lng": 134.528786
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "QLD:61402209",
+      "name": "7-Eleven Compton Rd",
+      "address": "Compton Road, QLD 4109",
+      "state": "QLD",
+      "lat": -27.611024,
+      "lng": 153.062587,
+      "unavailable_fuels": [
+        "E10",
+        "LPG",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "QLD:61477138",
+      "name": "7-Eleven Kingston South",
+      "address": "Kingston Road (Cnr Juers Road), QLD 4114",
+      "state": "QLD",
+      "lat": -27.660149,
+      "lng": 153.117008,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "QLD:61477729",
+      "name": "7-Eleven Little Mountain",
+      "address": "55 Caloundra Road, QLD 4551",
+      "state": "QLD",
+      "lat": -26.794476,
+      "lng": 153.106152,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "QLD:61401588",
+      "name": "7-Eleven Victoria Point",
+      "address": "439-447 Cleveland-Redland Bay Rd, QLD 4165",
+      "state": "QLD",
+      "lat": -27.584259,
+      "lng": 153.281142,
+      "unavailable_fuels": [
+        "E10",
+        "LPG",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Ampol",

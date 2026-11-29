@@ -2,7 +2,7 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-11-29T09:05:16Z",
+  "fetched_at": "2026-11-29T10:16:30Z",
   "station_count": 2109,
   "fuel_types": [
     "E10",
@@ -1967,13 +1967,13 @@
       "address": "585 Hume HWY, Yagoona NSW 2199",
       "state": "NSW",
       "prices": {
-        "E10": 185.9,
+        "E10": 180.9,
         "U95": 204.9,
         "U98": 211.9,
-        "Premium Diesel": 235.9,
+        "Premium Diesel": 230.9,
         "U91": 187.9
       },
-      "updated": "2026-11-28T19:43:35Z",
+      "updated": "2026-11-29T10:05:43Z",
       "lat": -33.906106,
       "lng": 151.014058
     },
@@ -2292,13 +2292,13 @@
       "address": "348 Elizabeth Dr, MOUNT PRITCHARD NSW 2170",
       "state": "NSW",
       "prices": {
-        "Diesel": 232.7,
-        "E10": 181.7,
-        "U95": 202.7,
-        "U98": 210.7,
-        "U91": 188.7
+        "Diesel": 231.7,
+        "E10": 180.7,
+        "U95": 201.7,
+        "U98": 209.7,
+        "U91": 187.7
       },
-      "updated": "2026-11-29T02:13:16Z",
+      "updated": "2026-11-29T09:30:33Z",
       "lat": -33.903154,
       "lng": 150.896383
     },
@@ -2426,10 +2426,10 @@
         "E10": 179.5,
         "U95": 197.9,
         "U98": 206.5,
-        "Premium Diesel": 231.9,
+        "Premium Diesel": 226.9,
         "U91": 181.5
       },
-      "updated": "2026-11-29T05:57:25Z",
+      "updated": "2026-11-29T09:27:24Z",
       "lat": -33.862552,
       "lng": 151.168475
     },
@@ -3421,9 +3421,9 @@
       "prices": {
         "Diesel": 251.9,
         "U98": 236.9,
-        "U91": 205.9
+        "U91": 203.9
       },
-      "updated": "2026-11-28T20:04:32Z",
+      "updated": "2026-11-29T10:03:55Z",
       "lat": -34.81678,
       "lng": 147.200138
     },
@@ -3699,13 +3699,13 @@
       "address": "271-273 Charlestown Rd, CHARLESTOWN NSW 2290",
       "state": "NSW",
       "prices": {
-        "E10": 200.9,
-        "U95": 219.9,
-        "U98": 228.9,
+        "E10": 198.9,
+        "U95": 217.9,
+        "U98": 226.9,
         "Premium Diesel": 268.9,
-        "U91": 202.9
+        "U91": 200.9
       },
-      "updated": "2026-11-27T03:48:21Z",
+      "updated": "2026-11-29T10:09:14Z",
       "lat": -32.958022,
       "lng": 151.689795
     },
@@ -4152,9 +4152,10 @@
         "E10": 206.9,
         "U95": 225.9,
         "U98": 235.9,
-        "Premium Diesel": 267.9
+        "Premium Diesel": 267.9,
+        "U91": 208.9
       },
-      "updated": "2026-11-28T00:37:23Z",
+      "updated": "2026-11-29T09:37:25Z",
       "lat": -33.438242,
       "lng": 151.379355
     },
@@ -5956,10 +5957,10 @@
       "prices": {
         "E10": 207.9,
         "U98": 236.9,
-        "Premium Diesel": 259.9,
+        "Premium Diesel": 258.9,
         "U91": 209.9
       },
-      "updated": "2026-11-29T08:17:24Z",
+      "updated": "2026-11-29T10:02:25Z",
       "lat": -32.974239,
       "lng": 151.647608
     },
@@ -6086,11 +6087,11 @@
       "address": "136-140 Adelaide Street, BLAYNEY NSW 2799",
       "state": "NSW",
       "prices": {
-        "Diesel": 253.9,
-        "U98": 231.9,
-        "U91": 206.9
+        "Diesel": 251.9,
+        "U98": 229.9,
+        "U91": 205.9
       },
-      "updated": "2026-11-28T08:41:23Z",
+      "updated": "2026-11-29T09:20:15Z",
       "lat": -33.528082,
       "lng": 149.256552
     },
@@ -6224,13 +6225,13 @@
       "address": "Smithfield Rd, Cnr Elizabeth Drive, BONNYRIGG NSW 2177",
       "state": "NSW",
       "prices": {
-        "E10": 183.9,
-        "U95": 202.9,
-        "U98": 210.7,
-        "Premium Diesel": 232.9,
-        "U91": 188.7
+        "E10": 182.9,
+        "U95": 201.9,
+        "U98": 209.9,
+        "Premium Diesel": 231.9,
+        "U91": 187.9
       },
-      "updated": "2026-11-29T04:02:26Z",
+      "updated": "2026-11-29T09:42:24Z",
       "lat": -33.888347,
       "lng": 150.88214
     },
@@ -6861,13 +6862,13 @@
       "address": "5 Hanrahan Place, ORANGE NSW 2800",
       "state": "NSW",
       "prices": {
-        "Diesel": 238.5,
+        "Diesel": 236.5,
         "E10": 200.5,
         "U95": 219.5,
-        "Premium Diesel": 240.5,
+        "Premium Diesel": 238.5,
         "U91": 202.5
       },
-      "updated": "2026-11-29T04:16:18Z",
+      "updated": "2026-11-29T09:37:54Z",
       "lat": -33.259595,
       "lng": 149.114342
     },
@@ -8938,7 +8939,6 @@
       "state": "NSW",
       "prices": {
         "E10": 195.9,
-        "U98": 217.9,
         "Premium Diesel": 252.9,
         "U91": 197.9
       },
@@ -10792,12 +10792,12 @@
       "address": "307 Lang ST, Kurri Kurri NSW 2327",
       "state": "NSW",
       "prices": {
-        "E10": 197.7,
+        "E10": 207.7,
         "U98": 229.7,
-        "Premium Diesel": 246.9,
+        "Premium Diesel": 256.9,
         "U91": 209.7
       },
-      "updated": "2026-11-29T08:00:58Z",
+      "updated": "2026-11-29T10:01:00Z",
       "lat": -32.82039,
       "lng": 151.47686
     },
@@ -11140,12 +11140,12 @@
       "address": "928-930 King Georges RD, Blakehurst NSW 2221",
       "state": "NSW",
       "prices": {
-        "E10": 186.9,
+        "E10": 181.9,
         "U98": 212.9,
-        "Premium Diesel": 245.7,
+        "Premium Diesel": 240.7,
         "U91": 188.9
       },
-      "updated": "2026-11-28T22:36:31Z",
+      "updated": "2026-11-29T10:11:43Z",
       "lat": -33.981085,
       "lng": 151.108476
     },
@@ -12964,13 +12964,13 @@
       "address": "693 Old Princes Highway (Retank Reopens 23 Jun'16), Sutherland NSW 2232",
       "state": "NSW",
       "prices": {
-        "E10": 195.9,
-        "U95": 214.9,
-        "U98": 223.9,
+        "E10": 194.9,
+        "U95": 213.9,
+        "U98": 222.9,
         "Premium Diesel": 255.9,
-        "U91": 197.9
+        "U91": 196.9
       },
-      "updated": "2026-11-29T08:45:24Z",
+      "updated": "2026-11-29T10:03:17Z",
       "lat": -34.029795,
       "lng": 151.058951
     },
@@ -13066,10 +13066,10 @@
       "prices": {
         "E10": 205.9,
         "U98": 233.9,
-        "Premium Diesel": 261.9,
+        "Premium Diesel": 258.9,
         "U91": 207.9
       },
-      "updated": "2026-11-29T03:45:23Z",
+      "updated": "2026-11-29T10:09:14Z",
       "lat": -33.955531,
       "lng": 151.118478
     },
@@ -13080,13 +13080,13 @@
       "address": "56 Leabons Lane (Corner Blacktown Road), Blacktown East NSW 2148",
       "state": "NSW",
       "prices": {
-        "E10": 192.9,
+        "E10": 191.9,
         "LPG": 112.7,
-        "U98": 220.9,
+        "U98": 219.9,
         "Premium Diesel": 251.9,
-        "U91": 194.9
+        "U91": 193.9
       },
-      "updated": "2026-11-29T00:09:14Z",
+      "updated": "2026-11-29T10:09:14Z",
       "lat": -33.780107,
       "lng": 150.920677
     },
@@ -13198,13 +13198,13 @@
       "address": "Shop 1, 135-137 Popondetta Road, Emerton NSW 2770",
       "state": "NSW",
       "prices": {
-        "E10": 193.9,
-        "U95": 212.9,
-        "U98": 221.9,
-        "Premium Diesel": 255.9,
-        "U91": 195.9
+        "E10": 192.9,
+        "U95": 211.9,
+        "U98": 220.9,
+        "Premium Diesel": 253.9,
+        "U91": 194.9
       },
-      "updated": "2026-11-28T10:15:15Z",
+      "updated": "2026-11-29T10:09:14Z",
       "lat": -33.744639,
       "lng": 150.810225
     },
@@ -13520,10 +13520,10 @@
         "LPG": 111.9,
         "U95": 211.9,
         "U98": 220.9,
-        "Premium Diesel": 258.4,
+        "Premium Diesel": 257.9,
         "U91": 194.9
       },
-      "updated": "2026-11-29T07:39:13Z",
+      "updated": "2026-11-29T09:06:12Z",
       "lat": -33.676825,
       "lng": 151.308231
     },
@@ -13789,10 +13789,10 @@
         "LPG": 115.9,
         "U95": 210.9,
         "U98": 219.9,
-        "Premium Diesel": 257.9,
+        "Premium Diesel": 256.9,
         "U91": 193.9
       },
-      "updated": "2026-11-27T22:03:14Z",
+      "updated": "2026-11-29T09:39:16Z",
       "lat": -33.933571,
       "lng": 151.073569
     },
@@ -14095,10 +14095,10 @@
         "E10": 207.9,
         "LPG": 120.9,
         "U98": 235.9,
-        "Premium Diesel": 259.9,
+        "Premium Diesel": 258.9,
         "U91": 209.9
       },
-      "updated": "2026-11-28T23:39:14Z",
+      "updated": "2026-11-29T09:09:14Z",
       "lat": -32.965976,
       "lng": 151.654297
     },
@@ -17912,10 +17912,10 @@
         "E10": 181.5,
         "U95": 197.9,
         "U98": 206.5,
-        "Premium Diesel": 230.5,
+        "Premium Diesel": 226.9,
         "U91": 183.5
       },
-      "updated": "2026-11-29T06:02:24Z",
+      "updated": "2026-11-29T09:27:24Z",
       "lat": -33.945681,
       "lng": 151.141696
     },
@@ -20856,13 +20856,13 @@
       "address": "359 Elizabeth Drive, Mount Pritchard NSW 2170",
       "state": "NSW",
       "prices": {
-        "Diesel": 232.7,
-        "E10": 181.7,
-        "U98": 210.7,
-        "Premium Diesel": 235.9,
-        "U91": 188.7
+        "Diesel": 231.7,
+        "E10": 180.7,
+        "U98": 209.7,
+        "Premium Diesel": 234.9,
+        "U91": 187.7
       },
-      "updated": "2026-11-29T02:12:34Z",
+      "updated": "2026-11-29T09:29:40Z",
       "lat": -33.902104,
       "lng": 150.896808
     },
@@ -21666,13 +21666,13 @@
       "address": "37 Crystal St., Petersham NSW 2049",
       "state": "NSW",
       "prices": {
-        "E10": 194.9,
-        "U95": 209.9,
-        "U98": 221.9,
-        "Premium Diesel": 252.9,
-        "U91": 197.9
+        "E10": 189.9,
+        "U95": 204.9,
+        "U98": 216.9,
+        "Premium Diesel": 249.9,
+        "U91": 192.9
       },
-      "updated": "2026-11-25T20:47:07Z",
+      "updated": "2026-11-29T09:29:59Z",
       "lat": -33.890509,
       "lng": 151.158759
     },
@@ -25422,12 +25422,12 @@
       "address": "120 Rocky Point RD, Kogarah NSW 2217",
       "state": "NSW",
       "prices": {
-        "E10": 185.9,
+        "E10": 184.9,
         "U95": 204.9,
         "U98": 212.9,
         "Premium Diesel": 243.9
       },
-      "updated": "2026-11-29T05:37:46Z",
+      "updated": "2026-11-29T09:43:56Z",
       "lat": -33.976923,
       "lng": 151.13682
     },
@@ -27662,12 +27662,12 @@
       "address": "36 Lorna ST, Waratah NSW 2298",
       "state": "NSW",
       "prices": {
-        "Diesel": 235.7,
+        "Diesel": 235.5,
         "E10": 193.5,
         "U98": 215.5,
         "U91": 195.5
       },
-      "updated": "2026-11-29T05:08:05Z",
+      "updated": "2026-11-29T10:13:18Z",
       "lat": -32.898667,
       "lng": 151.722278
     },
@@ -28219,13 +28219,13 @@
       "address": "106 Milperra RD, Revesby NSW 2212",
       "state": "NSW",
       "prices": {
-        "Diesel": 239.9,
-        "E10": 187.7,
+        "Diesel": 234.9,
+        "E10": 182.7,
         "U98": 209.7,
         "Premium Diesel": 240.9,
         "U91": 189.7
       },
-      "updated": "2026-11-28T20:02:22Z",
+      "updated": "2026-11-29T09:29:00Z",
       "lat": -33.935615,
       "lng": 151.008715
     },
@@ -32420,12 +32420,12 @@
       "address": "8 Crystal ST, Petersham NSW 2049",
       "state": "NSW",
       "prices": {
-        "Diesel": 252.9,
-        "E10": 194.9,
-        "U98": 221.9,
-        "U91": 197.9
+        "Diesel": 249.9,
+        "E10": 189.9,
+        "U98": 216.9,
+        "U91": 192.9
       },
-      "updated": "2026-11-25T20:46:31Z",
+      "updated": "2026-11-29T09:29:40Z",
       "lat": -33.888684,
       "lng": 151.158573
     },
@@ -32839,12 +32839,12 @@
       "address": "64 Orange Grove RD Liverpool NSW 2170",
       "state": "NSW",
       "prices": {
-        "E10": 186.7,
+        "E10": 181.7,
         "U98": 209.7,
-        "Premium Diesel": 241.7,
+        "Premium Diesel": 236.7,
         "U91": 188.7
       },
-      "updated": "2026-11-28T19:20:18Z",
+      "updated": "2026-11-29T09:26:22Z",
       "lat": -33.912293,
       "lng": 150.919592
     },
@@ -33206,13 +33206,13 @@
       "address": "793 Tomago RD, Tomago NSW 2322",
       "state": "NSW",
       "prices": {
-        "Diesel": 234.5,
-        "E10": 186.5,
-        "U95": 200.5,
-        "U98": 210.5,
-        "U91": 188.5
+        "Diesel": 239.5,
+        "E10": 191.5,
+        "U95": 205.5,
+        "U98": 215.5,
+        "U91": 193.5
       },
-      "updated": "2026-11-29T07:02:16Z",
+      "updated": "2026-11-29T09:50:53Z",
       "lat": -32.821351,
       "lng": 151.699354
     },

@@ -2,7 +2,7 @@
   "source": "TAS_FuelData",
   "version": 2,
   "state": "TAS",
-  "fetched_at": "2026-11-29T00:45:15Z",
+  "fetched_at": "2026-11-29T01:13:20Z",
   "station_count": 294,
   "fuel_types": [
     "E10",
@@ -190,12 +190,14 @@
       "address": "30 Main Road, Moonah TAS 7009",
       "state": "TAS",
       "prices": {
+        "Diesel": 259.9,
+        "E10": 195.9,
         "U95": 214.9,
         "U98": 222.9,
         "Premium Diesel": 252.9,
         "U91": 197.9
       },
-      "updated": "2026-11-27T07:56:13Z",
+      "updated": "2026-11-29T01:05:19Z",
       "lat": -42.84915,
       "lng": 147.29649
     },
@@ -2339,7 +2341,7 @@
       "address": "Cnr Montagu & Burnett Streets, New Norfolk TAS 7140",
       "state": "TAS",
       "prices": {
-        "E10": 206.9,
+        "E10": 205.9,
         "U98": 229.9,
         "Premium Diesel": 257.9,
         "U91": 199.9,
@@ -2347,7 +2349,7 @@
         "EV": 50,
         "U95": 219.9
       },
-      "updated": "2026-11-28T22:48:48Z",
+      "updated": "2026-11-29T01:12:14Z",
       "lat": -42.779245,
       "lng": 147.06143
     },
@@ -2659,14 +2661,14 @@
       "address": "70 Goldie Street, Smithton TAS 7330",
       "state": "TAS",
       "prices": {
-        "E10": 187.9,
-        "U95": 206.9,
+        "E10": 185.9,
+        "U95": 204.9,
         "U98": 241.9,
         "Premium Diesel": 269.9,
         "U91": 217.9,
         "Diesel": 251.9
       },
-      "updated": "2026-11-29T00:35:28Z",
+      "updated": "2026-11-29T00:51:15Z",
       "lat": -40.8425152,
       "lng": 145.1258652
     },

@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-11-29T19:12:22Z",
+  "fetched_at": "2026-11-29T22:00:59Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1278,
+  "station_count": 1280,
   "by_state": {
     "ACT": 10,
-    "NSW": 1169,
+    "NSW": 1170,
     "NT": 9,
-    "QLD": 37,
-    "SA": 25,
+    "QLD": 36,
+    "SA": 27,
     "TAS": 1,
     "VIC": 27
   },
@@ -16,11 +16,11 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 99,
-    "Reddy Express": 80,
+    "Reddy Express": 81,
     "Chargefox": 72,
     "Independent": 69,
     "7-Eleven": 65,
-    "BP": 56,
+    "BP": 57,
     "NRMA": 45,
     "EG Ampol": 23,
     "ChargePoint": 23,
@@ -28,7 +28,7 @@
     "Ampol": 16,
     "Caltex": 13,
     "Shell": 11,
-    "Metro Fuel": 10,
+    "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 8,
     "Evie Networks": 7,
@@ -44,6 +44,7 @@
     "U-Go": 1,
     "Westside": 1,
     "Shell Express": 1,
+    "Ampol Breeze": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
@@ -2242,6 +2243,15 @@
       "lng": 152.135661
     },
     {
+      "brand": "Ampol Breeze",
+      "code": "NSW:1973",
+      "name": "Ampol Breeze Gwynneville",
+      "address": "162 Gipps Rd, Gwynneville NSW 2500",
+      "state": "NSW",
+      "lat": -34.416233,
+      "lng": 150.884928
+    },
+    {
       "brand": "Ampol Foodary",
       "code": "NSW:2047",
       "name": "Ampol Foodary Gregory Hills",
@@ -2888,6 +2898,15 @@
       "state": "NSW",
       "lat": -33.747348,
       "lng": 150.87984
+    },
+    {
+      "brand": "BP",
+      "code": "NSW:365",
+      "name": "BP Woollahra",
+      "address": "39 Vernon Street, Woollahra NSW 2025",
+      "state": "NSW",
+      "lat": -33.889907,
+      "lng": 151.247435
     },
     {
       "brand": "BP",
@@ -6686,15 +6705,6 @@
       "state": "NSW",
       "lat": -34.07299,
       "lng": 150.841894
-    },
-    {
-      "brand": "Metro Fuel",
-      "code": "NSW:1357",
-      "name": "Metro Marrickville",
-      "address": "379 Enmore Road, Marrickville NSW 2204",
-      "state": "NSW",
-      "lat": -33.903912,
-      "lng": 151.168244
     },
     {
       "brand": "Metro Fuel",
@@ -10777,21 +10787,6 @@
     },
     {
       "brand": "Ampol",
-      "code": "QLD:61401411",
-      "name": "Ampol Foodary Jindalee",
-      "address": "Yallambee Road, QLD 4074",
-      "state": "QLD",
-      "lat": -27.536514,
-      "lng": 152.941898,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
       "code": "QLD:61402175",
       "name": "Ampol Gladstone Depot Front",
       "address": "Chapple St, QLD 4680",
@@ -11197,6 +11192,21 @@
       "lng": 145.871647
     },
     {
+      "brand": "Ampol",
+      "code": "SA:61577217",
+      "name": "Ampol Foodary Holden Hill",
+      "address": "596-600 North East Road, SA 5088",
+      "state": "SA",
+      "lat": -34.854245,
+      "lng": 138.662346,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "BP",
       "code": "SA:61501499",
       "name": "BP Goolwa",
@@ -11463,6 +11473,22 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
+      ]
+    },
+    {
+      "brand": "Reddy Express",
+      "code": "SA:61550246",
+      "name": "Shell Reddy Express Murray Bridge",
+      "address": "57 Adelaide Rd, SA 5253",
+      "state": "SA",
+      "lat": -35.12164221972213,
+      "lng": 139.26879138773157,
+      "unavailable_fuels": [
+        "Diesel",
+        "LPG",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {

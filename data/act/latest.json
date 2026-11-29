@@ -2,7 +2,7 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-11-28T22:14:09Z",
+  "fetched_at": "2026-11-29T00:45:15Z",
   "station_count": 61,
   "fuel_types": [
     "E10",
@@ -87,13 +87,13 @@
       "address": "36 Lonsdale ST, Braddon ACT 2612",
       "state": "ACT",
       "prices": {
-        "E10": 211.4,
+        "E10": 207.4,
         "U95": 229.4,
-        "U98": 237.4,
+        "U98": 238.9,
         "Premium Diesel": 265.4,
-        "U91": 213.4
+        "U91": 211.4
       },
-      "updated": "2026-11-28T20:22:26Z",
+      "updated": "2026-11-29T00:32:24Z",
       "lat": -35.270935,
       "lng": 149.133379
     },
@@ -104,12 +104,12 @@
       "address": "Were St, Calwell ACT 2905",
       "state": "ACT",
       "prices": {
-        "U95": 232.9,
-        "U98": 242.9,
+        "U95": 231.9,
+        "U98": 241.9,
         "Premium Diesel": 274.9,
-        "U91": 215.9
+        "U91": 214.9
       },
-      "updated": "2026-11-28T01:37:24Z",
+      "updated": "2026-11-28T22:47:25Z",
       "lat": -35.4345,
       "lng": 149.112
     },
@@ -168,13 +168,13 @@
       "address": "3 Marconi Cr, Kambah ACT 2902",
       "state": "ACT",
       "prices": {
-        "E10": 214.9,
+        "E10": 214.4,
         "U95": 235.4,
         "U98": 242.4,
         "Premium Diesel": 270.2,
-        "U91": 216.9
+        "U91": 216.4
       },
-      "updated": "2026-11-28T21:57:24Z",
+      "updated": "2026-11-29T00:32:24Z",
       "lat": -35.378878,
       "lng": 149.057528
     },
@@ -251,11 +251,12 @@
       "address": "149 Canberra Ave, Fyshwick ACT 2609",
       "state": "ACT",
       "prices": {
+        "U95": 222.7,
         "U98": 231.7,
         "Premium Diesel": 264.7,
         "U91": 205.7
       },
-      "updated": "2026-11-27T23:09:14Z",
+      "updated": "2026-11-29T00:40:55Z",
       "lat": -35.3251,
       "lng": 149.154
     },
@@ -834,14 +835,14 @@
       "state": "ACT",
       "prices": {
         "Diesel": 268.9,
-        "E10": 211.9,
+        "E10": 213.9,
         "E85": 259.9,
         "LPG": 119.9,
-        "U95": 229.9,
-        "U98": 237.9,
-        "U91": 213.9
+        "U95": 231.9,
+        "U98": 239.9,
+        "U91": 215.9
       },
-      "updated": "2026-11-28T22:05:06Z",
+      "updated": "2026-11-28T22:20:05Z",
       "lat": -35.3924,
       "lng": 149.069
     },
@@ -869,12 +870,12 @@
       "address": "51 Whyalla St, Fyshwick ACT 2609",
       "state": "ACT",
       "prices": {
-        "E10": 203.9,
-        "U98": 229.9,
-        "Premium Diesel": 252.9,
-        "U91": 207.9
+        "E10": 199.9,
+        "U98": 223.9,
+        "Premium Diesel": 247.9,
+        "U91": 203.9
       },
-      "updated": "2026-11-24T23:31:33Z",
+      "updated": "2026-11-28T22:37:51Z",
       "lat": -35.3326,
       "lng": 149.176
     },

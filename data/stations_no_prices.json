@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-11-28T22:14:09Z",
+  "fetched_at": "2026-11-29T00:45:15Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1253,
+  "station_count": 1252,
   "by_state": {
     "ACT": 8,
-    "NSW": 1157,
-    "NT": 8,
+    "NSW": 1156,
+    "NT": 9,
     "QLD": 27,
     "SA": 25,
     "TAS": 1,
-    "VIC": 27
+    "VIC": 26
   },
   "by_brand": {
     "Exploren": 236,
@@ -20,7 +20,7 @@
     "Chargefox": 72,
     "Independent": 70,
     "7-Eleven": 65,
-    "BP": 55,
+    "BP": 56,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -32,11 +32,11 @@
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 6,
-    "EG Ampol": 5,
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
     "Liberty": 3,
+    "EG Ampol": 3,
     "Budget": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -4291,15 +4291,6 @@
       "state": "NSW",
       "lat": -35.10262,
       "lng": 150.650238
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:572",
-      "name": "EG Ampol Parkes",
-      "address": "78 Currajong St (Cnr Bushman Street), Parkes NSW 2870",
-      "state": "NSW",
-      "lat": -33.133565,
-      "lng": 148.175244
     },
     {
       "brand": "EVUp",
@@ -10548,6 +10539,15 @@
       "lng": 130.94755
     },
     {
+      "brand": "BP",
+      "code": "NT:08700160",
+      "name": "BP Sadadeen",
+      "address": "70 Spearwood Road, ALICE SPRINGS, 0870, NT",
+      "state": "NT",
+      "lat": -23.700637,
+      "lng": 133.899943
+    },
+    {
       "brand": "Puma Energy",
       "code": "NT:08220174",
       "name": "Daly River Inn",
@@ -11398,21 +11398,6 @@
       "state": "VIC",
       "lat": -37.61531752,
       "lng": 144.91390086,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "VIC:8bY4sjM9+J5doWNaFuD2a8hSoH1AL/F3DxKH901ebiU=",
-      "name": "EG Ampol Melton",
-      "address": "523-531 High Street, Melton West, 3337",
-      "state": "VIC",
-      "lat": -37.68475833,
-      "lng": 144.56752468,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",

@@ -2,8 +2,8 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-11-29T10:16:30Z",
-  "station_count": 61,
+  "fetched_at": "2026-11-29T14:56:06Z",
+  "station_count": 59,
   "fuel_types": [
     "E10",
     "U91",
@@ -390,23 +390,6 @@
       "lng": 149.059066
     },
     {
-      "brand": "EG Ampol",
-      "code": "ACT:18817",
-      "name": "EG Ampol Conder",
-      "address": "Cnr Tharwa Drive & Norman Lindsay Street, Conder ACT 2906",
-      "state": "ACT",
-      "prices": {
-        "E10": 217.9,
-        "U95": 237.9,
-        "U98": 247.9,
-        "Premium Diesel": 272.9,
-        "U91": 219.9
-      },
-      "updated": "2026-11-28T04:42:27Z",
-      "lat": -35.4582,
-      "lng": 149.092
-    },
-    {
       "brand": "7-Eleven",
       "code": "ACT:18791",
       "name": "7-Eleven Giralang",
@@ -518,22 +501,6 @@
       "updated": "2026-11-29T05:52:25Z",
       "lat": -35.3665,
       "lng": 149.094
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "ACT:18824",
-      "name": "EG Ampol Tuggeranong",
-      "address": "Cnr Scollay St & Soward Way, Greenway ACT 2900",
-      "state": "ACT",
-      "prices": {
-        "U95": 232.9,
-        "U98": 242.9,
-        "Premium Diesel": 275.9,
-        "U91": 215.9
-      },
-      "updated": "2026-11-27T06:02:26Z",
-      "lat": -35.4188,
-      "lng": 149.067
     },
     {
       "brand": "EG Ampol",

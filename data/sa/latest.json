@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-11-29T10:16:30Z",
+  "fetched_at": "2026-11-29T14:56:06Z",
   "station_count": 698,
   "fuel_types": [
     "E10",
@@ -185,7 +185,7 @@
         "U98": 198.8,
         "Premium Diesel": 222.2
       },
-      "updated": "2026-11-29T01:56:19Z",
+      "updated": "2026-11-29T12:06:18Z",
       "lat": -34.86355166281097,
       "lng": 138.59275236441806
     },
@@ -295,16 +295,14 @@
       "state": "SA",
       "prices": {
         "U91": 173.5,
+        "Diesel": 227.5,
         "LPG": 107.5,
         "U98": 195.5,
         "E10": 172.5
       },
-      "updated": "2026-11-29T06:01:15Z",
+      "updated": "2026-11-29T10:31:02Z",
       "lat": -35.004222,
-      "lng": 138.557335,
-      "unavailable_fuels": [
-        "Diesel"
-      ]
+      "lng": 138.557335
     },
     {
       "brand": "On the Run",
@@ -1031,6 +1029,21 @@
       "unavailable_fuels": [
         "LPG"
       ]
+    },
+    {
+      "brand": "Independent",
+      "code": "SA:61501123",
+      "name": "St Agnes Service Station",
+      "address": "1272 North East Road, SA 5091",
+      "state": "SA",
+      "prices": {
+        "U91": 182.9,
+        "Diesel": 239.9,
+        "U98": 202.9
+      },
+      "updated": "2026-11-29T13:25:18Z",
+      "lat": -34.821362277084376,
+      "lng": 138.719042
     },
     {
       "brand": "On the Run",
@@ -2916,7 +2929,7 @@
         "U98": 212.9,
         "Premium Diesel": 239.9
       },
-      "updated": "2026-11-29T10:10:18Z",
+      "updated": "2026-11-29T14:40:17Z",
       "lat": -34.848907,
       "lng": 138.570275
     },
@@ -5396,7 +5409,7 @@
         "U98": 235.9,
         "Premium Diesel": 254.9
       },
-      "updated": "2026-11-29T10:10:18Z",
+      "updated": "2026-11-29T14:40:17Z",
       "lat": -32.508998,
       "lng": 137.796545
     },
@@ -5637,13 +5650,13 @@
       "address": "17 Scott St, SA 5231",
       "state": "SA",
       "prices": {
-        "U91": 189.9,
+        "U91": 194.9,
         "LPG": 121.9,
         "U95": 209.9,
         "U98": 217.9,
-        "Premium Diesel": 249.9
+        "Premium Diesel": 253.9
       },
-      "updated": "2026-11-28T22:23:25Z",
+      "updated": "2026-11-29T10:23:40Z",
       "lat": -34.781789,
       "lng": 138.852242
     },
@@ -6239,22 +6252,6 @@
       "updated": "2026-11-26T22:43:52Z",
       "lat": -34.798094,
       "lng": 138.608873
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "SA:61501989",
-      "name": "EG Ampol Burton",
-      "address": "382-396 Waterloo Corner Road, SA 5110",
-      "state": "SA",
-      "prices": {
-        "U91": 189.9,
-        "U95": 207.9,
-        "U98": 217.9,
-        "Premium Diesel": 245.9
-      },
-      "updated": "2026-11-26T04:12:10Z",
-      "lat": -34.740981,
-      "lng": 138.604839
     },
     {
       "brand": "On the Run",

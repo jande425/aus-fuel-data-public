@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T15:57:29Z",
-  "total_stations": 7867,
+  "last_updated": "2026-11-30T18:09:43Z",
+  "total_stations": 7866,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -18,60 +18,60 @@
   ],
   "states": {
     "ACT": {
-      "station_count": 58,
-      "price_count": 248,
+      "station_count": 59,
+      "price_count": 252,
       "file": "act/latest.json",
-      "checksum": "872753ab",
-      "size_bytes": 23678
+      "checksum": "0ab0b668",
+      "size_bytes": 24068
     },
     "NSW": {
-      "station_count": 2099,
-      "price_count": 8368,
+      "station_count": 2100,
+      "price_count": 8374,
       "file": "nsw/latest.json",
-      "checksum": "0adfe4a9",
-      "size_bytes": 833541
+      "checksum": "c4607f39",
+      "size_bytes": 833978
     },
     "NT": {
       "station_count": 207,
       "price_count": 560,
       "file": "nt/latest.json",
-      "checksum": "8aaf99e0",
+      "checksum": "7765a720",
       "size_bytes": 78284
     },
     "QLD": {
       "station_count": 1772,
       "price_count": 6875,
       "file": "qld/latest.json",
-      "checksum": "57ded394",
+      "checksum": "add1aa7a",
       "size_bytes": 699427
     },
     "SA": {
       "station_count": 697,
       "price_count": 2472,
       "file": "sa/latest.json",
-      "checksum": "70786368",
+      "checksum": "81c07119",
       "size_bytes": 269942
     },
     "TAS": {
       "station_count": 294,
       "price_count": 1430,
       "file": "tas/latest.json",
-      "checksum": "287f053a",
+      "checksum": "4582e83d",
       "size_bytes": 123960
     },
     "VIC": {
       "station_count": 1737,
       "price_count": 7104,
       "file": "vic/latest.json",
-      "checksum": "ee5a0034",
+      "checksum": "b488fbab",
       "size_bytes": 779550
     },
     "WA": {
-      "station_count": 1003,
-      "price_count": 3401,
+      "station_count": 1000,
+      "price_count": 3395,
       "file": "wa/latest.json",
-      "checksum": "ae7523a0",
-      "size_bytes": 629739
+      "checksum": "dfc935bc",
+      "size_bytes": 512422
     }
   },
   "files": {

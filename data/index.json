@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T11:29:31Z",
-  "total_stations": 7863,
+  "last_updated": "2026-11-30T15:57:29Z",
+  "total_stations": 7867,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -21,56 +21,56 @@
       "station_count": 58,
       "price_count": 248,
       "file": "act/latest.json",
-      "checksum": "91155ac2",
+      "checksum": "872753ab",
       "size_bytes": 23678
     },
     "NSW": {
-      "station_count": 2097,
-      "price_count": 8357,
+      "station_count": 2099,
+      "price_count": 8368,
       "file": "nsw/latest.json",
-      "checksum": "ba01ea3e",
-      "size_bytes": 832656
+      "checksum": "0adfe4a9",
+      "size_bytes": 833541
     },
     "NT": {
       "station_count": 207,
       "price_count": 560,
       "file": "nt/latest.json",
-      "checksum": "92e64e39",
+      "checksum": "8aaf99e0",
       "size_bytes": 78284
     },
     "QLD": {
-      "station_count": 1770,
-      "price_count": 6865,
+      "station_count": 1772,
+      "price_count": 6875,
       "file": "qld/latest.json",
-      "checksum": "9fded84e",
-      "size_bytes": 698594
+      "checksum": "57ded394",
+      "size_bytes": 699427
     },
     "SA": {
       "station_count": 697,
       "price_count": 2472,
       "file": "sa/latest.json",
-      "checksum": "89a75e37",
+      "checksum": "70786368",
       "size_bytes": 269942
     },
     "TAS": {
       "station_count": 294,
       "price_count": 1430,
       "file": "tas/latest.json",
-      "checksum": "da9ba24f",
+      "checksum": "287f053a",
       "size_bytes": 123960
     },
     "VIC": {
       "station_count": 1737,
-      "price_count": 7101,
+      "price_count": 7104,
       "file": "vic/latest.json",
-      "checksum": "3ef290b8",
-      "size_bytes": 779502
+      "checksum": "ee5a0034",
+      "size_bytes": 779550
     },
     "WA": {
       "station_count": 1003,
       "price_count": 3401,
       "file": "wa/latest.json",
-      "checksum": "61e66da8",
+      "checksum": "ae7523a0",
       "size_bytes": 629739
     }
   },

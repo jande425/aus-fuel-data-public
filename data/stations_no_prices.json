@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-11-30T11:29:31Z",
+  "fetched_at": "2026-11-30T15:57:29Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1275,
+  "station_count": 1271,
   "by_state": {
     "ACT": 11,
-    "NSW": 1172,
+    "NSW": 1170,
     "NT": 8,
-    "QLD": 29,
+    "QLD": 27,
     "SA": 25,
     "TAS": 1,
     "VIC": 29
@@ -17,18 +17,18 @@
     "AGL": 153,
     "Independent EV": 99,
     "Reddy Express": 79,
-    "7-Eleven": 75,
     "Chargefox": 72,
     "Independent": 69,
+    "7-Eleven": 67,
     "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
+    "Ampol": 18,
+    "EG Ampol": 13,
     "Caltex": 13,
     "Metro Fuel": 12,
     "Shell": 12,
-    "EG Ampol": 11,
     "EVUp": 9,
     "Mobil": 9,
     "Evie Networks": 7,
@@ -641,15 +641,6 @@
     },
     {
       "brand": "7-Eleven",
-      "code": "NSW:266",
-      "name": "7-Eleven Parramatta",
-      "address": "81 Victoria Road & Macarthur Street, Parramatta NSW 2150",
-      "state": "NSW",
-      "lat": -33.808768,
-      "lng": 151.014716
-    },
-    {
-      "brand": "7-Eleven",
       "code": "NSW:128",
       "name": "7-Eleven Pendle Hill",
       "address": "217 Wentworth Avenue (Corner Bungaree Road), Pendle Hill NSW 2145",
@@ -746,15 +737,6 @@
       "state": "NSW",
       "lat": -33.74687,
       "lng": 151.050803
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "NSW:20891",
-      "name": "7-Eleven West Wagga Wagga",
-      "address": "29 Pearson ST, Wagga Wagga NSW 2650",
-      "state": "NSW",
-      "lat": -35.118783,
-      "lng": 147.345433
     },
     {
       "brand": "Exploren",
@@ -10774,38 +10756,6 @@
       "lng": 134.528786
     },
     {
-      "brand": "7-Eleven",
-      "code": "QLD:61402204",
-      "name": "7-Eleven Boronia Heights",
-      "address": "Middle Road, QLD 4118",
-      "state": "QLD",
-      "lat": -27.678754,
-      "lng": 153.021806,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "QLD:61401602",
-      "name": "7-Eleven Browns Plains",
-      "address": "264 Browns Plains Rd, QLD 4118",
-      "state": "QLD",
-      "lat": -27.664021,
-      "lng": 153.063245,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -11425,38 +11375,6 @@
     },
     {
       "brand": "7-Eleven",
-      "code": "VIC:pXQT636N/yCkpnIkXPyXXRu0Kft0DgjXLMEc8T6OQek=",
-      "name": "7-Eleven Altona",
-      "address": "Cnr Millers Road and Kororoit Creek Road, Altona North, 3018",
-      "state": "VIC",
-      "lat": -37.84933226715843,
-      "lng": 144.84469879696732,
-      "unavailable_fuels": [
-        "LPG",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:J4HAuJ0Tf3uGkxO9PJyFK/MSHcCOw7988fJoVXe96zI=",
-      "name": "7-Eleven Ardeer North",
-      "address": "Lot 1 Western Ring Road (North Bound), DERRIMUT, 3026",
-      "state": "VIC",
-      "lat": -37.80400524945493,
-      "lng": 144.80477482873735,
-      "unavailable_fuels": [
-        "LPG",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
       "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
       "name": "7-Eleven Hoppers Crossing Central",
       "address": "289-293 Derrimut Road, Hoppers Crossing, 3029",
@@ -11464,22 +11382,6 @@
       "lat": -37.86298282,
       "lng": 144.68437998,
       "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:wkTbXX+P2fzO4nwMmVFWUx+fCLTGthGIBcB+Ii7c7k4=",
-      "name": "7-Eleven Maribyrnong",
-      "address": "32 Raleigh Road, Maribyrnong, 3032",
-      "state": "VIC",
-      "lat": -37.769347,
-      "lng": 144.897379,
-      "unavailable_fuels": [
-        "E10",
         "Premium Diesel",
         "U91",
         "U95",
@@ -11503,15 +11405,15 @@
       ]
     },
     {
-      "brand": "7-Eleven",
-      "code": "VIC:h+YA73fHBAYX3IHorgYCoQo2tuWCc2fquFzrkLvWRqU=",
-      "name": "7-Eleven Northcote",
-      "address": "164 Victoria Road, Northcote, 3070",
+      "brand": "Ampol",
+      "code": "VIC:C7doD8miH3qhVkVChEheq9gxLZmq0GGeBSeRhGqvcgk=",
+      "name": "Ampol Foodary Bannockburn",
+      "address": "Cnr Midland Hwy, Shelford-Bannockbur, BANNOCKBURN, 3331",
       "state": "VIC",
-      "lat": -37.77064084,
-      "lng": 145.01168793,
+      "lat": -38.04815775332248,
+      "lng": 144.1981231790326,
       "unavailable_fuels": [
-        "E10",
+        "Diesel",
         "Premium Diesel",
         "U91",
         "U95",
@@ -11529,6 +11431,21 @@
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Ampol",
+      "code": "VIC:nQeS7IeDI1WsOi5LrajibLhoymd7bx6eeLAqUZmhRzw=",
+      "name": "Ampol Foodary Yarrawonga Telford ST",
+      "address": "53-55 Telford Street, Yarrawonga, 3730",
+      "state": "VIC",
+      "lat": -36.01802411,
+      "lng": 146.00426279,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
         "U98"
       ]
     },
@@ -11634,12 +11551,42 @@
     },
     {
       "brand": "EG Ampol",
+      "code": "VIC:S+ifWYVDg8n5eTgpka/vh50RXM5cbefonIJv6KGN8/A=",
+      "name": "EG Ampol Chelsea",
+      "address": "469-472 Nepean Highway, Chelsea, 3196",
+      "state": "VIC",
+      "lat": -38.05666176025311,
+      "lng": 145.11748193792545,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "EG Ampol",
       "code": "VIC:lDH3QKnxkHnon5YwdAGK9TI23aazC0eswPp4+d+zPF4=",
       "name": "EG Ampol Clarinda - Temporarily Closed",
       "address": "58 Viney Street, Clarinda, 3169",
       "state": "VIC",
       "lat": -37.940833216040616,
       "lng": 145.10204423925694,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "VIC:spgzeWQQJgIsIcq3uHAstiDErUqCqdSBdmoW4YYkN+w=",
+      "name": "EG Ampol Mornington",
+      "address": "323 Main Street, Mornington, 3931",
+      "state": "VIC",
+      "lat": -38.227007261837336,
+      "lng": 145.04298525485785,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",

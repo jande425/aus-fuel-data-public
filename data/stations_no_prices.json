@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-11-29T22:00:59Z",
+  "fetched_at": "2026-11-30T01:30:15Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1280,
+  "station_count": 1267,
   "by_state": {
     "ACT": 10,
-    "NSW": 1170,
-    "NT": 9,
-    "QLD": 36,
-    "SA": 27,
+    "NSW": 1169,
+    "NT": 8,
+    "QLD": 27,
+    "SA": 25,
     "TAS": 1,
     "VIC": 27
   },
@@ -16,29 +16,29 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 99,
-    "Reddy Express": 81,
+    "Reddy Express": 79,
     "Chargefox": 72,
     "Independent": 69,
     "7-Eleven": 65,
-    "BP": 57,
+    "BP": 55,
     "NRMA": 45,
-    "EG Ampol": 23,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
+    "Ampol": 15,
     "Caltex": 13,
+    "Metro Fuel": 12,
+    "EG Ampol": 11,
     "Shell": 11,
-    "Metro Fuel": 9,
     "EVUp": 9,
-    "Mobil": 8,
+    "Mobil": 9,
     "Evie Networks": 7,
-    "United": 6,
+    "United": 7,
     "Pearl Energy": 5,
     "Everty": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "Ampol Foodary": 3,
     "Budget": 2,
+    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "U-Go": 1,
@@ -2270,15 +2270,6 @@
       "lng": 153.06953
     },
     {
-      "brand": "Ampol Foodary",
-      "code": "NSW:17252",
-      "name": "Ampol Foodary Moama",
-      "address": "73 Meninya St, MOAMA NSW 2731",
-      "state": "NSW",
-      "lat": -36.108156,
-      "lng": 144.752866
-    },
-    {
       "brand": "Ampol",
       "code": "NSW:20051",
       "name": "Ampol Guyra",
@@ -2286,6 +2277,15 @@
       "state": "NSW",
       "lat": -30.205971,
       "lng": 151.675722
+    },
+    {
+      "brand": "Ampol",
+      "code": "NSW:20972",
+      "name": "Ampol Kingswood",
+      "address": "66 Parker ST, Kingswood NSW 2747",
+      "state": "NSW",
+      "lat": -33.754989,
+      "lng": 150.713026
     },
     {
       "brand": "Ampol",
@@ -2799,15 +2799,6 @@
       "state": "NSW",
       "lat": -33.919581,
       "lng": 151.06692
-    },
-    {
-      "brand": "BP",
-      "code": "NSW:404",
-      "name": "BP Raglan",
-      "address": "39 Sydney Road, Raglan NSW 2795",
-      "state": "NSW",
-      "lat": -33.422593,
-      "lng": 149.648672
     },
     {
       "brand": "BP",
@@ -4350,15 +4341,6 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:674",
-      "name": "EG Ampol Campbelltown Mall",
-      "address": "90-94 Queen Street (Cnr Broughton Street), Campbelltown NSW 2560",
-      "state": "NSW",
-      "lat": -34.063525,
-      "lng": 150.8174
-    },
-    {
-      "brand": "EG Ampol",
       "code": "NSW:666",
       "name": "EG Ampol Dural",
       "address": "532 Old Northern Road, Dural NSW 2158",
@@ -4374,15 +4356,6 @@
       "state": "NSW",
       "lat": -33.740061,
       "lng": 151.209098
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:592",
-      "name": "EG Ampol Kingswood",
-      "address": "66 Parker Street (Cnr Copeland St), Penrith NSW 2747",
-      "state": "NSW",
-      "lat": -33.755021,
-      "lng": 150.712972
     },
     {
       "brand": "EG Ampol",
@@ -4419,15 +4392,6 @@
       "state": "NSW",
       "lat": -36.864159,
       "lng": 149.915438
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:529",
-      "name": "EG Ampol Woolooware",
-      "address": "449 Captain Cook Drive, Woolooware NSW 2230",
-      "state": "NSW",
-      "lat": -34.038651,
-      "lng": 151.143747
     },
     {
       "brand": "EG Ampol",
@@ -6690,6 +6654,15 @@
     },
     {
       "brand": "Metro Fuel",
+      "code": "NSW:20971",
+      "name": "Metro Campbelltown Mall",
+      "address": "90-94 Queen ST, Campbelltown NSW 2560",
+      "state": "NSW",
+      "lat": -34.063546,
+      "lng": 150.817442
+    },
+    {
+      "brand": "Metro Fuel",
       "code": "NSW:20032",
       "name": "Metro Charlestown",
       "address": "132-138 Pacific HWY, Charlestown NSW 2290",
@@ -6717,6 +6690,15 @@
     },
     {
       "brand": "Metro Fuel",
+      "code": "NSW:20973",
+      "name": "Metro Petroleum Moama",
+      "address": "73 Meninya ST, Moama NSW 2731",
+      "state": "NSW",
+      "lat": -36.108156,
+      "lng": 144.752866
+    },
+    {
+      "brand": "Metro Fuel",
       "code": "NSW:20031",
       "name": "Metro Petroleum Redhead",
       "address": "100 Collier ST, Redhead NSW 2290",
@@ -6732,6 +6714,15 @@
       "state": "NSW",
       "lat": -32.812484,
       "lng": 151.443842
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "NSW:20974",
+      "name": "Metro Woolooware",
+      "address": "449 Captain Cook DR, Woolooware NSW 2230",
+      "state": "NSW",
+      "lat": -34.038624,
+      "lng": 151.143826
     },
     {
       "brand": "ChargePoint",
@@ -10685,15 +10676,6 @@
       "lng": 130.94755
     },
     {
-      "brand": "BP",
-      "code": "NT:08700160",
-      "name": "BP Sadadeen",
-      "address": "70 Spearwood Road, ALICE SPRINGS, 0870, NT",
-      "state": "NT",
-      "lat": -23.700637,
-      "lng": 133.899943
-    },
-    {
       "brand": "Puma Energy",
       "code": "NT:08220174",
       "name": "Daly River Inn",
@@ -10771,22 +10753,6 @@
     },
     {
       "brand": "Ampol",
-      "code": "QLD:61401610",
-      "name": "Ampol Foodary Coombabah",
-      "address": "384 Oxley Drive, QLD 4216",
-      "state": "QLD",
-      "lat": -27.912218,
-      "lng": 153.388272,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
       "code": "QLD:61402175",
       "name": "Ampol Gladstone Depot Front",
       "address": "Chapple St, QLD 4680",
@@ -10852,114 +10818,6 @@
       "state": "QLD",
       "lat": -24.865276497096275,
       "lng": 151.1198653325062
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "QLD:61402223",
-      "name": "EG Ampol Burpengary",
-      "address": "167 Station Rd, QLD 4505",
-      "state": "QLD",
-      "lat": -27.154353,
-      "lng": 152.974593,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "QLD:61402855",
-      "name": "EG Ampol Childers",
-      "address": "107 Churchill St, QLD 4660",
-      "state": "QLD",
-      "lat": -25.232342,
-      "lng": 152.271218,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "QLD:61402881",
-      "name": "EG Ampol Gracemere",
-      "address": "19 McLaughlin St, QLD 4702",
-      "state": "QLD",
-      "lat": -23.432119,
-      "lng": 150.454421,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "QLD:61402398",
-      "name": "EG Ampol Mount Ommaney",
-      "address": "171 Dandenong Rd, QLD 4074",
-      "state": "QLD",
-      "lat": -27.549542,
-      "lng": 152.941043,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "QLD:61478220",
-      "name": "EG Ampol Ripley South",
-      "address": "775 Ripley Rd, QLD 4306",
-      "state": "QLD",
-      "lat": -27.69132089938983,
-      "lng": 152.8031637374344,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "QLD:61402419",
-      "name": "EG Ampol Sippy Downs",
-      "address": "University Way, QLD 4556",
-      "state": "QLD",
-      "lat": -26.718468,
-      "lng": 153.050486,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "QLD:61477079",
-      "name": "EG Ampol Warana",
-      "address": "196-198 Nicklin Way, QLD 4575",
-      "state": "QLD",
-      "lat": -26.721553,
-      "lng": 153.129247,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "Freedom Fuels",
@@ -11131,21 +10989,6 @@
       "lng": 149.797847
     },
     {
-      "brand": "Reddy Express",
-      "code": "QLD:61451571",
-      "name": "Shell Reddy Express Ingham",
-      "address": "Cartwright St (Cnr Herbert St), QLD 4850",
-      "state": "QLD",
-      "lat": -18.646664878731368,
-      "lng": 146.16208038773158,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "QLD:61402672",
       "name": "The Post Office Roadhouse",
@@ -11192,21 +11035,6 @@
       "lng": 145.871647
     },
     {
-      "brand": "Ampol",
-      "code": "SA:61577217",
-      "name": "Ampol Foodary Holden Hill",
-      "address": "596-600 North East Road, SA 5088",
-      "state": "SA",
-      "lat": -34.854245,
-      "lng": 138.662346,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "BP",
       "code": "SA:61501499",
       "name": "BP Goolwa",
@@ -11232,6 +11060,20 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
+      ]
+    },
+    {
+      "brand": "Mobil",
+      "code": "SA:61501922",
+      "name": "Cadney Homestead Roadhouse",
+      "address": "69 Stuart Highway, SA 5723",
+      "state": "SA",
+      "lat": -27.905191,
+      "lng": 134.056677,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95"
       ]
     },
     {
@@ -11270,21 +11112,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "SA:61501989",
-      "name": "EG Ampol Burton",
-      "address": "382-396 Waterloo Corner Road, SA 5110",
-      "state": "SA",
-      "lat": -34.740981,
-      "lng": 138.604839,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },
@@ -11473,22 +11300,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Reddy Express",
-      "code": "SA:61550246",
-      "name": "Shell Reddy Express Murray Bridge",
-      "address": "57 Adelaide Rd, SA 5253",
-      "state": "SA",
-      "lat": -35.12164221972213,
-      "lng": 139.26879138773157,
-      "unavailable_fuels": [
-        "Diesel",
-        "LPG",
-        "U91",
-        "U95",
-        "U98"
       ]
     },
     {
@@ -11708,21 +11519,6 @@
       ]
     },
     {
-      "brand": "EG Ampol",
-      "code": "VIC:4NRS81MTFQkpL3apmUHEVxnhbA2NZOO23WHILwtrq84=",
-      "name": "EG Ampol Greenvale Lakes",
-      "address": "Greenvale Lakes Shopping Centr, Shop 3  200-230 James Mirams Drive, Roxburgh Park, 3064",
-      "state": "VIC",
-      "lat": -37.61531752,
-      "lng": 144.91390086,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "VIC:cpaeNjrUj+sNmDLLeUBBIWO2PQhTfnzbTctRUUw7EVA=",
       "name": "Food Plus Fuel",
@@ -11919,6 +11715,22 @@
       "unavailable_fuels": [
         "Diesel",
         "E10",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "United",
+      "code": "VIC:kmb+iIV1Pk0SuLq9M04bYapPwBJqZUnu1+mBf6l+hDc=",
+      "name": "United Crib Point",
+      "address": "378 Stony Point, Crib Point, 3919",
+      "state": "VIC",
+      "lat": -38.35333277626478,
+      "lng": 145.194500296418,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "LPG",
         "U91",
         "U98"
       ]

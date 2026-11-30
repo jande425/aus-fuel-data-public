@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-11-30T05:51:10Z",
+  "fetched_at": "2026-11-30T11:29:31Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1265,
+  "station_count": 1275,
   "by_state": {
-    "ACT": 10,
-    "NSW": 1168,
+    "ACT": 11,
+    "NSW": 1172,
     "NT": 8,
-    "QLD": 28,
+    "QLD": 29,
     "SA": 25,
     "TAS": 1,
-    "VIC": 25
+    "VIC": 29
   },
   "by_brand": {
     "Exploren": 236,
@@ -17,9 +17,9 @@
     "AGL": 153,
     "Independent EV": 99,
     "Reddy Express": 79,
+    "7-Eleven": 75,
     "Chargefox": 72,
     "Independent": 69,
-    "7-Eleven": 65,
     "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -27,12 +27,12 @@
     "Ampol": 16,
     "Caltex": 13,
     "Metro Fuel": 12,
+    "Shell": 12,
     "EG Ampol": 11,
-    "Shell": 11,
     "EVUp": 9,
     "Mobil": 9,
     "Evie Networks": 7,
-    "United": 7,
+    "United": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
@@ -54,6 +54,15 @@
     "MILDURA SERVO": 1
   },
   "stations": [
+    {
+      "brand": "7-Eleven",
+      "code": "ACT:18797",
+      "name": "7-Eleven Wanniassa",
+      "address": "76 Gartside St, Wanniassa ACT 2903",
+      "state": "ACT",
+      "lat": -35.4052,
+      "lng": 149.101
+    },
     {
       "brand": "Chargefox",
       "code": "ACT:20174",
@@ -425,6 +434,15 @@
     },
     {
       "brand": "7-Eleven",
+      "code": "NSW:17134",
+      "name": "7-Eleven Greenacre",
+      "address": "301 Hume HWY, Greenacre NSW 2190",
+      "state": "NSW",
+      "lat": -33.905247,
+      "lng": 151.041867
+    },
+    {
+      "brand": "7-Eleven",
       "code": "NSW:130",
       "name": "7-Eleven Guildford West",
       "address": "534 Guildford Road West (Corner Fowler Road), Guildford West NSW 2161",
@@ -623,6 +641,15 @@
     },
     {
       "brand": "7-Eleven",
+      "code": "NSW:266",
+      "name": "7-Eleven Parramatta",
+      "address": "81 Victoria Road & Macarthur Street, Parramatta NSW 2150",
+      "state": "NSW",
+      "lat": -33.808768,
+      "lng": 151.014716
+    },
+    {
+      "brand": "7-Eleven",
       "code": "NSW:128",
       "name": "7-Eleven Pendle Hill",
       "address": "217 Wentworth Avenue (Corner Bungaree Road), Pendle Hill NSW 2145",
@@ -719,6 +746,15 @@
       "state": "NSW",
       "lat": -33.74687,
       "lng": 151.050803
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "NSW:20891",
+      "name": "7-Eleven West Wagga Wagga",
+      "address": "29 Pearson ST, Wagga Wagga NSW 2650",
+      "state": "NSW",
+      "lat": -35.118783,
+      "lng": 147.345433
     },
     {
       "brand": "Exploren",
@@ -8237,6 +8273,15 @@
     },
     {
       "brand": "Shell",
+      "code": "NSW:18606",
+      "name": "Shell Junee",
+      "address": "1 Illabo Rd,, Junee NSW 2663",
+      "state": "NSW",
+      "lat": -34.85706,
+      "lng": 147.58594
+    },
+    {
+      "brand": "Shell",
       "code": "NSW:20020",
       "name": "Shell Narrabri Truck Stop",
       "address": "Shell Service Station 11553 Newell HWY, Narrabri NSW 2390",
@@ -10729,6 +10774,38 @@
       "lng": 134.528786
     },
     {
+      "brand": "7-Eleven",
+      "code": "QLD:61402204",
+      "name": "7-Eleven Boronia Heights",
+      "address": "Middle Road, QLD 4118",
+      "state": "QLD",
+      "lat": -27.678754,
+      "lng": 153.021806,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "QLD:61401602",
+      "name": "7-Eleven Browns Plains",
+      "address": "264 Browns Plains Rd, QLD 4118",
+      "state": "QLD",
+      "lat": -27.664021,
+      "lng": 153.063245,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -11012,25 +11089,6 @@
         "E10",
         "LPG",
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "United",
-      "code": "QLD:61402461",
-      "name": "United Hervey Bay",
-      "address": "53-83 Maryborough Rd, QLD 4655",
-      "state": "QLD",
-      "lat": -25.289798,
-      "lng": 152.812597,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "E85",
-        "LPG",
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },
@@ -11367,6 +11425,38 @@
     },
     {
       "brand": "7-Eleven",
+      "code": "VIC:pXQT636N/yCkpnIkXPyXXRu0Kft0DgjXLMEc8T6OQek=",
+      "name": "7-Eleven Altona",
+      "address": "Cnr Millers Road and Kororoit Creek Road, Altona North, 3018",
+      "state": "VIC",
+      "lat": -37.84933226715843,
+      "lng": 144.84469879696732,
+      "unavailable_fuels": [
+        "LPG",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "VIC:J4HAuJ0Tf3uGkxO9PJyFK/MSHcCOw7988fJoVXe96zI=",
+      "name": "7-Eleven Ardeer North",
+      "address": "Lot 1 Western Ring Road (North Bound), DERRIMUT, 3026",
+      "state": "VIC",
+      "lat": -37.80400524945493,
+      "lng": 144.80477482873735,
+      "unavailable_fuels": [
+        "LPG",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
       "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
       "name": "7-Eleven Hoppers Crossing Central",
       "address": "289-293 Derrimut Road, Hoppers Crossing, 3029",
@@ -11374,6 +11464,22 @@
       "lat": -37.86298282,
       "lng": 144.68437998,
       "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "VIC:wkTbXX+P2fzO4nwMmVFWUx+fCLTGthGIBcB+Ii7c7k4=",
+      "name": "7-Eleven Maribyrnong",
+      "address": "32 Raleigh Road, Maribyrnong, 3032",
+      "state": "VIC",
+      "lat": -37.769347,
+      "lng": 144.897379,
+      "unavailable_fuels": [
+        "E10",
         "Premium Diesel",
         "U91",
         "U95",
@@ -11390,6 +11496,22 @@
       "lng": 145.17289763,
       "unavailable_fuels": [
         "LPG",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "VIC:h+YA73fHBAYX3IHorgYCoQo2tuWCc2fquFzrkLvWRqU=",
+      "name": "7-Eleven Northcote",
+      "address": "164 Victoria Road, Northcote, 3070",
+      "state": "VIC",
+      "lat": -37.77064084,
+      "lng": 145.01168793,
+      "unavailable_fuels": [
+        "E10",
         "Premium Diesel",
         "U91",
         "U95",

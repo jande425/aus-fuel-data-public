@@ -2,8 +2,8 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-11-30T05:51:10Z",
-  "station_count": 59,
+  "fetched_at": "2026-11-30T11:29:31Z",
+  "station_count": 58,
   "fuel_types": [
     "E10",
     "U91",
@@ -38,12 +38,12 @@
       "address": "2 Callan ST, Mitchell ACT 2911",
       "state": "ACT",
       "prices": {
-        "E10": 209.9,
-        "U98": 237.9,
-        "Premium Diesel": 266.9,
-        "U91": 211.9
+        "E10": 207.9,
+        "U98": 235.9,
+        "Premium Diesel": 265.9,
+        "U91": 209.9
       },
-      "updated": "2026-11-29T22:25:08Z",
+      "updated": "2026-11-30T10:32:50Z",
       "lat": -35.214511,
       "lng": 149.143317
     },
@@ -204,10 +204,10 @@
         "E10": 209.9,
         "U95": 228.9,
         "U98": 238.9,
-        "Premium Diesel": 272.9,
+        "Premium Diesel": 269.9,
         "U91": 211.9
       },
-      "updated": "2026-11-30T02:17:24Z",
+      "updated": "2026-11-30T05:57:25Z",
       "lat": -35.1891,
       "lng": 149.082
     },
@@ -347,12 +347,12 @@
       "address": "110 Federal HWY, Watson ACT 2602",
       "state": "ACT",
       "prices": {
-        "E10": 209.9,
-        "U95": 228.9,
-        "U98": 237.9,
+        "E10": 208.9,
+        "U95": 227.9,
+        "U98": 236.9,
         "Premium Diesel": 265.9
       },
-      "updated": "2026-11-29T23:39:45Z",
+      "updated": "2026-11-30T06:08:09Z",
       "lat": -35.224985,
       "lng": 149.165864
     },
@@ -428,12 +428,12 @@
       "address": "18 Gundaroo Dr, Gungahlin ACT 2912",
       "state": "ACT",
       "prices": {
-        "U95": 230.9,
-        "U98": 240.9,
+        "U95": 228.9,
+        "U98": 238.9,
         "Premium Diesel": 270.9,
-        "U91": 213.9
+        "U91": 211.9
       },
-      "updated": "2026-11-29T20:07:25Z",
+      "updated": "2026-11-30T06:32:23Z",
       "lat": -35.183622,
       "lng": 149.125917
     },
@@ -444,13 +444,13 @@
       "address": "41 Federal Hwy, Lyneham ACT 2602",
       "state": "ACT",
       "prices": {
-        "E10": 209.9,
-        "U95": 228.9,
-        "U98": 238.9,
+        "E10": 208.9,
+        "U95": 227.9,
+        "U98": 237.9,
         "Premium Diesel": 267.9,
-        "U91": 211.9
+        "U91": 210.9
       },
-      "updated": "2026-11-30T00:57:25Z",
+      "updated": "2026-11-30T05:52:24Z",
       "lat": -35.2301,
       "lng": 149.151
     },
@@ -493,12 +493,12 @@
       "address": "15 Mawson Place, Mawson ACT 2607",
       "state": "ACT",
       "prices": {
-        "U95": 229.9,
-        "U98": 239.9,
+        "U95": 226.9,
+        "U98": 236.9,
         "Premium Diesel": 266.9,
-        "U91": 212.9
+        "U91": 209.9
       },
-      "updated": "2026-11-30T01:47:25Z",
+      "updated": "2026-11-30T06:02:25Z",
       "lat": -35.3665,
       "lng": 149.094
     },
@@ -509,12 +509,12 @@
       "address": "Cnr McBryde Cres & Denigan Street, Wanniassa ACT 2903",
       "state": "ACT",
       "prices": {
-        "U95": 230.9,
-        "U98": 240.9,
+        "U95": 228.9,
+        "U98": 238.9,
         "Premium Diesel": 274.9,
-        "U91": 213.9
+        "U91": 211.9
       },
-      "updated": "2026-11-29T20:12:25Z",
+      "updated": "2026-11-30T07:47:24Z",
       "lat": -35.4043,
       "lng": 149.097
     },
@@ -802,14 +802,14 @@
       "state": "ACT",
       "prices": {
         "Diesel": 266.9,
-        "E10": 209.9,
+        "E10": 207.9,
         "E85": 259.9,
         "LPG": 119.9,
-        "U95": 227.9,
-        "U98": 235.9,
-        "U91": 211.9
+        "U95": 225.9,
+        "U98": 233.9,
+        "U91": 209.9
       },
-      "updated": "2026-11-30T05:40:08Z",
+      "updated": "2026-11-30T06:50:04Z",
       "lat": -35.3924,
       "lng": 149.069
     },
@@ -912,23 +912,6 @@
       "lng": 149.0623
     },
     {
-      "brand": "7-Eleven",
-      "code": "ACT:18797",
-      "name": "7-Eleven Wanniassa",
-      "address": "76 Gartside St, Wanniassa ACT 2903",
-      "state": "ACT",
-      "prices": {
-        "E10": 211.9,
-        "LPG": 121.9,
-        "U98": 239.9,
-        "Premium Diesel": 274.9,
-        "U91": 213.9
-      },
-      "updated": "2026-11-29T23:45:24Z",
-      "lat": -35.4052,
-      "lng": 149.101
-    },
-    {
       "brand": "Ampol",
       "code": "ACT:20158",
       "name": "Ampol Fyshwick",
@@ -951,12 +934,12 @@
       "address": "Mobil Outlet 15 Barrier ST, Fyshwick ACT 2609",
       "state": "ACT",
       "prices": {
-        "E10": 197.9,
-        "U98": 223.9,
-        "Premium Diesel": 247.9,
-        "U91": 203.9
+        "E10": 192.9,
+        "U98": 218.9,
+        "Premium Diesel": 242.9,
+        "U91": 198.9
       },
-      "updated": "2026-11-29T18:02:39Z",
+      "updated": "2026-11-30T08:02:27Z",
       "lat": -35.329111,
       "lng": 149.172604
     },
@@ -968,11 +951,11 @@
       "state": "ACT",
       "prices": {
         "E10": 207.7,
-        "U98": 237.7,
+        "U98": 233.7,
         "Premium Diesel": 259.9,
         "U91": 209.7
       },
-      "updated": "2026-11-30T00:20:03Z",
+      "updated": "2026-11-30T05:53:06Z",
       "lat": -35.375911,
       "lng": 149.101739
     }

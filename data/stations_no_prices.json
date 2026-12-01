@@ -1,32 +1,32 @@
 {
-  "fetched_at": "2026-12-01T04:38:57Z",
+  "fetched_at": "2026-12-01T07:08:56Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1266,
+  "station_count": 1270,
   "by_state": {
     "ACT": 8,
     "NSW": 1166,
-    "NT": 8,
-    "QLD": 29,
-    "SA": 26,
+    "NT": 9,
+    "QLD": 30,
+    "SA": 27,
     "TAS": 1,
-    "VIC": 28
+    "VIC": 29
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 99,
-    "Reddy Express": 80,
+    "Reddy Express": 79,
     "Chargefox": 72,
-    "Independent": 69,
+    "Independent": 70,
     "7-Eleven": 65,
     "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 17,
-    "Metro Fuel": 14,
-    "Caltex": 13,
+    "Ampol": 18,
+    "Metro Fuel": 15,
+    "Caltex": 14,
     "Shell": 13,
     "Mobil": 10,
     "EVUp": 9,
@@ -39,13 +39,13 @@
     "Speedway": 4,
     "U-Go": 2,
     "Budget": 2,
+    "Astron": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
     "Shell Express": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
-    "Astron": 1,
     "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Freedom Fuels": 1,
@@ -2161,6 +2161,15 @@
       "lng": 146.916238
     },
     {
+      "brand": "Ampol",
+      "code": "NSW:18013",
+      "name": "Albury North Diesel Stop",
+      "address": "79 Union Road, NORTH ALBURY NSW 2640",
+      "state": "NSW",
+      "lat": -36.054966,
+      "lng": 146.94876
+    },
+    {
       "brand": "Exploren",
       "code": "NSW:20280",
       "name": "Albury Showground",
@@ -2240,15 +2249,6 @@
       "state": "NSW",
       "lat": -30.205971,
       "lng": 151.675722
-    },
-    {
-      "brand": "Ampol",
-      "code": "NSW:20972",
-      "name": "Ampol Kingswood",
-      "address": "66 Parker ST, Kingswood NSW 2747",
-      "state": "NSW",
-      "lat": -33.754989,
-      "lng": 150.713026
     },
     {
       "brand": "Ampol",
@@ -10693,6 +10693,15 @@
       "lng": 134.528786
     },
     {
+      "brand": "Independent",
+      "code": "NT:48250198",
+      "name": "Tobermorey Roadhouse",
+      "address": "1 Tobermorey Roadhouse, Plenty Highway, Urandangie, 4825, NT",
+      "state": "NT",
+      "lat": -22.274359,
+      "lng": 137.973541
+    },
+    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -10727,6 +10736,22 @@
       "state": "QLD",
       "lat": -25.532642,
       "lng": 152.702998
+    },
+    {
+      "brand": "Ampol",
+      "code": "QLD:61402398",
+      "name": "Ampol Mount Ommaney",
+      "address": "171 Dandenong Rd, QLD 4074",
+      "state": "QLD",
+      "lat": -27.549741931018595,
+      "lng": 152.94078690674593,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Ampol",
@@ -10824,6 +10849,22 @@
       "state": "QLD",
       "lat": -17.215901,
       "lng": 145.543411
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "QLD:61401610",
+      "name": "Metro Petroleum Coombabah",
+      "address": "384 Oxley Dr, QLD 4216",
+      "state": "QLD",
+      "lat": -27.911954979864195,
+      "lng": 153.38832189173354,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Metro Fuel",
@@ -10959,22 +11000,6 @@
       "lng": 149.797847
     },
     {
-      "brand": "Reddy Express",
-      "code": "QLD:61401393",
-      "name": "Shell Reddy Express Milton",
-      "address": "319 Coronation Dr, QLD 4064",
-      "state": "QLD",
-      "lat": -27.473913230061896,
-      "lng": 153.00392841104505,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "QLD:61402672",
       "name": "The Post Office Roadhouse",
@@ -11060,6 +11085,20 @@
         "Diesel",
         "U91",
         "U95"
+      ]
+    },
+    {
+      "brand": "Caltex",
+      "code": "SA:61501955",
+      "name": "Caltex Wallaroo",
+      "address": "5 Charles Tce, SA 5556",
+      "state": "SA",
+      "lat": -33.929323,
+      "lng": 137.631827,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
       ]
     },
     {
@@ -11416,6 +11455,21 @@
         "Premium Diesel",
         "U91",
         "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Astron",
+      "code": "VIC:7ylQvfmhuW1BSI6zP2gq+d0a38e664mgpwgtpXXVflY=",
+      "name": "Astron Notting Hill",
+      "address": "350 Ferntree Gully Road, NOTTING HILL, 3168",
+      "state": "VIC",
+      "lat": -37.90090013,
+      "lng": 145.13797659,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "U91",
         "U98"
       ]
     },

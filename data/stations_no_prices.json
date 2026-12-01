@@ -1,22 +1,22 @@
 {
-  "fetched_at": "2026-11-30T18:09:43Z",
+  "fetched_at": "2026-12-01T04:38:57Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1269,
+  "station_count": 1266,
   "by_state": {
-    "ACT": 10,
-    "NSW": 1169,
+    "ACT": 8,
+    "NSW": 1166,
     "NT": 8,
-    "QLD": 27,
-    "SA": 25,
+    "QLD": 29,
+    "SA": 26,
     "TAS": 1,
-    "VIC": 29
+    "VIC": 28
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 99,
-    "Reddy Express": 79,
+    "Reddy Express": 80,
     "Chargefox": 72,
     "Independent": 69,
     "7-Eleven": 65,
@@ -24,22 +24,21 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 18,
-    "EG Ampol": 13,
+    "Ampol": 17,
+    "Metro Fuel": 14,
     "Caltex": 13,
-    "Metro Fuel": 12,
-    "Shell": 12,
+    "Shell": 13,
+    "Mobil": 10,
     "EVUp": 9,
-    "Mobil": 9,
     "Evie Networks": 7,
     "United": 6,
+    "EG Ampol": 6,
     "Pearl Energy": 5,
     "Everty": 4,
+    "Liberty": 4,
     "Speedway": 4,
-    "Liberty": 3,
     "U-Go": 2,
     "Budget": 2,
-    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
@@ -47,6 +46,7 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
+    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Freedom Fuels": 1,
     "Pacific Fuel Solutions": 1,
@@ -62,24 +62,6 @@
       "state": "ACT",
       "lat": -35.281566,
       "lng": 149.122506
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "ACT:18817",
-      "name": "EG Ampol Conder",
-      "address": "Cnr Tharwa Drive & Norman Lindsay Street, Conder ACT 2906",
-      "state": "ACT",
-      "lat": -35.4582,
-      "lng": 149.092
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "ACT:18824",
-      "name": "EG Ampol Tuggeranong",
-      "address": "Cnr Scollay St & Soward Way, Greenway ACT 2900",
-      "state": "ACT",
-      "lat": -35.4188,
-      "lng": 149.067
     },
     {
       "brand": "Chargefox",
@@ -2243,15 +2225,6 @@
     },
     {
       "brand": "Ampol Foodary",
-      "code": "NSW:2047",
-      "name": "Ampol Foodary Gregory Hills",
-      "address": "1 Gregory Hills Drive, GREGORY HILLS NSW 2557",
-      "state": "NSW",
-      "lat": -34.019706,
-      "lng": 150.763662
-    },
-    {
-      "brand": "Ampol Foodary",
       "code": "NSW:20046",
       "name": "Ampol Foodary Halfway Creek",
       "address": "50 Kungala RD, Halfway Creek NSW 2460",
@@ -4322,24 +4295,6 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:666",
-      "name": "EG Ampol Dural",
-      "address": "532 Old Northern Road, Dural NSW 2158",
-      "state": "NSW",
-      "lat": -33.693507,
-      "lng": 151.020331
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:643",
-      "name": "EG Ampol Glenrose",
-      "address": "60 Glenn Street, Belrose NSW 2085",
-      "state": "NSW",
-      "lat": -33.740061,
-      "lng": 151.209098
-    },
-    {
-      "brand": "EG Ampol",
       "code": "NSW:673",
       "name": "EG Ampol Marrickville",
       "address": "490 Illawarra Road (Cnr Hill Street), Marrickville NSW 2204",
@@ -4349,39 +4304,12 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:611",
-      "name": "EG Ampol Menai",
-      "address": "Cnr Allison Cres & Old Menai Road, Menai NSW 2234",
-      "state": "NSW",
-      "lat": -34.015212,
-      "lng": 151.014943
-    },
-    {
-      "brand": "EG Ampol",
       "code": "NSW:661",
       "name": "EG Ampol Redfern",
       "address": "475 Cleveland St, Redfern NSW 2016",
       "state": "NSW",
       "lat": -33.892242,
       "lng": 151.216086
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:601",
-      "name": "EG Ampol Tura Beach",
-      "address": "3-5 Tura Beach Drive (Cnr Sapphire Coast Drive), Tura Beach NSW 2548",
-      "state": "NSW",
-      "lat": -36.864159,
-      "lng": 149.915438
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:622",
-      "name": "EG Ampol Wyoming",
-      "address": "522 Pacific Highway (Cnr Renwick Rd), Wyoming NSW 2250",
-      "state": "NSW",
-      "lat": -33.404473,
-      "lng": 151.350109
     },
     {
       "brand": "EVUp",
@@ -6202,6 +6130,15 @@
       "lng": 151.302899
     },
     {
+      "brand": "Liberty",
+      "code": "NSW:20978",
+      "name": "Liberty Gurley",
+      "address": "34 Bellata ST, Gurley NSW 2398",
+      "state": "NSW",
+      "lat": -29.736494,
+      "lng": 149.799321
+    },
+    {
       "brand": "Exploren",
       "code": "NSW:20422",
       "name": "Lindfield Village Green",
@@ -6668,6 +6605,15 @@
       "state": "NSW",
       "lat": -33.303577,
       "lng": 149.100149
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "NSW:20975",
+      "name": "Metro Petroleum Glenrose",
+      "address": "Mobil Oil Service Station 60 Glen ST, Belrose NSW 2085",
+      "state": "NSW",
+      "lat": -33.74009,
+      "lng": 151.209104
     },
     {
       "brand": "Metro Fuel",
@@ -7361,6 +7307,15 @@
       "state": "NSW",
       "lat": -33.939105,
       "lng": 150.868543
+    },
+    {
+      "brand": "Shell",
+      "code": "NSW:20979",
+      "name": "OTR Worrigee",
+      "address": "78 Isa RD, Worrigee NSW 2540",
+      "state": "NSW",
+      "lat": -34.903844,
+      "lng": 150.624107
     },
     {
       "brand": "Tesla",
@@ -8237,12 +8192,12 @@
     },
     {
       "brand": "Shell",
-      "code": "NSW:18606",
-      "name": "Shell Junee",
-      "address": "1 Illabo Rd,, Junee NSW 2663",
+      "code": "NSW:20976",
+      "name": "Shell Junee (jmj Food & Fuel)",
+      "address": "1 Illabo Rd Junee NSW 2663",
       "state": "NSW",
-      "lat": -34.85706,
-      "lng": 147.58594
+      "lat": -34.857149,
+      "lng": 147.586159
     },
     {
       "brand": "Shell",
@@ -10871,6 +10826,22 @@
       "lng": 145.543411
     },
     {
+      "brand": "Metro Fuel",
+      "code": "QLD:61478220",
+      "name": "Metro Petroleum South Ripley",
+      "address": "775 Ripley Rd, QLD 4306",
+      "state": "QLD",
+      "lat": -27.69111089938983,
+      "lng": 152.8030637374344,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Mobil",
       "code": "QLD:61402654",
       "name": "Mobil Barcaldine",
@@ -10986,6 +10957,22 @@
       "state": "QLD",
       "lat": -25.634965,
       "lng": 149.797847
+    },
+    {
+      "brand": "Reddy Express",
+      "code": "QLD:61401393",
+      "name": "Shell Reddy Express Milton",
+      "address": "319 Coronation Dr, QLD 4064",
+      "state": "QLD",
+      "lat": -27.473913230061896,
+      "lng": 153.00392841104505,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "Independent",
@@ -11218,6 +11205,21 @@
       ]
     },
     {
+      "brand": "Mobil",
+      "code": "SA:61501989",
+      "name": "Mobil Burton",
+      "address": "382-396 Waterloo Corner Road, SA 5110",
+      "state": "SA",
+      "lat": -34.740961,
+      "lng": 138.605199,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "SA:61577432",
       "name": "Mount Burr General Store and Liquor",
@@ -11399,20 +11401,6 @@
         "Premium Diesel",
         "U91",
         "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
-      "code": "VIC:H+kp0GT5no8bcfHu5ZOf3ekGOweiBzPzv9C8mnrGh5s=",
-      "name": "Ampol Foodary Bendigo",
-      "address": "224-226 Mccrae Street, Bendigo, 3550",
-      "state": "VIC",
-      "lat": -36.75264477,
-      "lng": 144.28856984,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
         "U98"
       ]
     },

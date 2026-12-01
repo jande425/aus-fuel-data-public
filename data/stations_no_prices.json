@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-01T08:44:01Z",
+  "fetched_at": "2026-12-01T23:46:25Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1269,
+  "station_count": 1272,
   "by_state": {
-    "ACT": 8,
-    "NSW": 1166,
+    "ACT": 9,
+    "NSW": 1168,
     "NT": 9,
-    "QLD": 29,
-    "SA": 27,
+    "QLD": 30,
+    "SA": 26,
     "TAS": 1,
     "VIC": 29
   },
@@ -18,26 +18,26 @@
     "Independent EV": 99,
     "Reddy Express": 79,
     "Chargefox": 72,
-    "Independent": 70,
-    "7-Eleven": 65,
+    "Independent": 71,
+    "7-Eleven": 67,
     "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 18,
     "Metro Fuel": 14,
-    "Caltex": 14,
-    "Shell": 13,
+    "Caltex": 13,
+    "Shell": 12,
     "Mobil": 10,
     "EVUp": 9,
     "Evie Networks": 7,
+    "EG Ampol": 7,
     "United": 6,
-    "EG Ampol": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "U-Go": 2,
+    "U-Go": 3,
     "Budget": 2,
     "Astron": 2,
     "Puma Energy": 2,
@@ -98,6 +98,15 @@
       "state": "ACT",
       "lat": -35.185475,
       "lng": 149.13353
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "ACT:20983",
+      "name": "Metro Petroleum Conder (Self-serve)",
+      "address": "4 Norman Lindsay ST, Conder ACT 2906",
+      "state": "ACT",
+      "lat": -35.458131,
+      "lng": 149.091764
     },
     {
       "brand": "Metro Fuel",
@@ -620,6 +629,15 @@
       "state": "NSW",
       "lat": -33.961504,
       "lng": 151.079228
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "NSW:271",
+      "name": "7-Eleven Plumpton",
+      "address": "Corner Richmond Road & Dublin Street, Plumpton NSW 2761",
+      "state": "NSW",
+      "lat": -33.73984,
+      "lng": 150.860297
     },
     {
       "brand": "7-Eleven",
@@ -2303,6 +2321,15 @@
       "state": "NSW",
       "lat": -34.48303,
       "lng": 150.887656
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:20980",
+      "name": "Ampol Wyoming",
+      "address": "522 Pacific HWY, Wyoming NSW 2250",
+      "state": "NSW",
+      "lat": -33.404307,
+      "lng": 151.349956
     },
     {
       "brand": "Ampol",
@@ -4130,6 +4157,15 @@
       "state": "NSW",
       "lat": -28.676233,
       "lng": 153.610711
+    },
+    {
+      "brand": "Independent",
+      "code": "NSW:20982",
+      "name": "Cullendulla service station",
+      "address": "11191 Princes HWY, Benandarah NSW 2536",
+      "state": "NSW",
+      "lat": -35.670145,
+      "lng": 150.219939
     },
     {
       "brand": "Tesla",
@@ -6608,12 +6644,12 @@
     },
     {
       "brand": "Metro Fuel",
-      "code": "NSW:20975",
-      "name": "Metro Petroleum Glenrose",
-      "address": "Mobil Oil Service Station 60 Glen ST, Belrose NSW 2085",
+      "code": "NSW:20981",
+      "name": "Metro Petroleum Dural (Self-Serve)",
+      "address": "532 Old Northern RD, Dural NSW 2158",
       "state": "NSW",
-      "lat": -33.74009,
-      "lng": 151.209104
+      "lat": -33.693474,
+      "lng": 151.020279
     },
     {
       "brand": "Metro Fuel",
@@ -8189,15 +8225,6 @@
       "state": "NSW",
       "lat": -33.03322,
       "lng": 151.660617
-    },
-    {
-      "brand": "Shell",
-      "code": "NSW:20976",
-      "name": "Shell Junee (jmj Food & Fuel)",
-      "address": "1 Illabo Rd Junee NSW 2663",
-      "state": "NSW",
-      "lat": -34.857149,
-      "lng": 147.586159
     },
     {
       "brand": "Shell",
@@ -10702,6 +10729,22 @@
       "lng": 137.973541
     },
     {
+      "brand": "7-Eleven",
+      "code": "QLD:61478320",
+      "name": "7-Eleven Morayfield South",
+      "address": "192 Oakey Flat Rd, QLD 4506",
+      "state": "QLD",
+      "lat": -27.12728230310888,
+      "lng": 152.94200808207015,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -10851,22 +10894,6 @@
       "lng": 145.543411
     },
     {
-      "brand": "Metro Fuel",
-      "code": "QLD:61401610",
-      "name": "Metro Petroleum Coombabah",
-      "address": "384 Oxley Dr, QLD 4216",
-      "state": "QLD",
-      "lat": -27.911954979864195,
-      "lng": 153.38832189173354,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Mobil",
       "code": "QLD:61402654",
       "name": "Mobil Barcaldine",
@@ -11005,6 +11032,21 @@
       "lng": 143.549026
     },
     {
+      "brand": "U-Go",
+      "code": "QLD:61401828",
+      "name": "U-Go Tewantin",
+      "address": "44 Doonella St (Cnr Memorial Ave), QLD 4565",
+      "state": "QLD",
+      "lat": -26.39253276459048,
+      "lng": 153.0391744714785,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95"
+      ]
+    },
+    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11069,20 +11111,6 @@
         "Diesel",
         "U91",
         "U95"
-      ]
-    },
-    {
-      "brand": "Caltex",
-      "code": "SA:61501955",
-      "name": "Caltex Wallaroo",
-      "address": "5 Charles Tce, SA 5556",
-      "state": "SA",
-      "lat": -33.929323,
-      "lng": 137.631827,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
       ]
     },
     {

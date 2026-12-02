@@ -2,8 +2,8 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-12-01T23:46:25Z",
-  "station_count": 59,
+  "fetched_at": "2026-12-02T04:50:20Z",
+  "station_count": 61,
   "fuel_types": [
     "E10",
     "U91",
@@ -54,12 +54,12 @@
       "address": "20 Mort ST, Braddon ACT 2612",
       "state": "ACT",
       "prices": {
-        "E10": 207.9,
-        "U98": 235.9,
+        "E10": 205.9,
+        "U98": 233.9,
         "Premium Diesel": 262.9,
-        "U91": 209.9
+        "U91": 207.9
       },
-      "updated": "2026-12-01T02:03:20Z",
+      "updated": "2026-12-01T23:57:13Z",
       "lat": -35.275669,
       "lng": 149.131261
     },
@@ -106,10 +106,10 @@
       "prices": {
         "U95": 226.9,
         "U98": 236.9,
-        "Premium Diesel": 269.9,
+        "Premium Diesel": 268.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T22:12:25Z",
+      "updated": "2026-12-02T03:37:26Z",
       "lat": -35.4345,
       "lng": 149.112
     },
@@ -137,10 +137,10 @@
       "address": "96 Sawmill Cct, Hume ACT 2620",
       "state": "ACT",
       "prices": {
-        "Diesel": 248.9,
-        "Premium Diesel": 251.9
+        "Diesel": 238.9,
+        "Premium Diesel": 241.9
       },
-      "updated": "2026-11-26T22:52:26Z",
+      "updated": "2026-12-02T01:57:24Z",
       "lat": -35.3964,
       "lng": 149.158
     },
@@ -171,9 +171,10 @@
         "E10": 208.4,
         "U95": 229.4,
         "U98": 236.4,
+        "Premium Diesel": 267.9,
         "U91": 209.4
       },
-      "updated": "2026-12-01T22:22:25Z",
+      "updated": "2026-12-02T01:37:26Z",
       "lat": -35.378878,
       "lng": 149.057528
     },
@@ -266,12 +267,12 @@
       "address": "2 Lonsdale ST, Braddon ACT 2612",
       "state": "ACT",
       "prices": {
-        "E10": 207.9,
-        "U95": 225.9,
-        "U98": 234.9,
-        "Premium Diesel": 262.9
+        "E10": 205.9,
+        "U95": 223.9,
+        "U98": 232.9,
+        "Premium Diesel": 261.9
       },
-      "updated": "2026-12-01T02:25:32Z",
+      "updated": "2026-12-02T03:54:02Z",
       "lat": -35.275825,
       "lng": 149.132595
     },
@@ -298,12 +299,12 @@
       "address": "77 Canberra Av, Griffith ACT 2603",
       "state": "ACT",
       "prices": {
-        "E10": 207.9,
-        "U95": 225.9,
-        "U98": 234.9,
-        "Premium Diesel": 254.9
+        "E10": 203.9,
+        "U95": 221.9,
+        "U98": 230.9,
+        "Premium Diesel": 249.9
       },
-      "updated": "2026-12-01T01:10:18Z",
+      "updated": "2026-12-02T00:49:58Z",
       "lat": -35.320031,
       "lng": 149.138892
     },
@@ -462,10 +463,10 @@
       "prices": {
         "U95": 221.9,
         "U98": 231.9,
-        "Premium Diesel": 257.9,
+        "Premium Diesel": 254.9,
         "U91": 204.9
       },
-      "updated": "2026-12-01T22:07:24Z",
+      "updated": "2026-12-02T03:42:23Z",
       "lat": -35.3923,
       "lng": 149.162
     },
@@ -478,10 +479,10 @@
       "prices": {
         "U95": 217.9,
         "U98": 227.9,
-        "Premium Diesel": 249.9,
+        "Premium Diesel": 243.9,
         "U91": 200.9
       },
-      "updated": "2026-12-01T23:27:25Z",
+      "updated": "2026-12-02T03:42:23Z",
       "lat": -35.294611,
       "lng": 149.189732
     },
@@ -494,10 +495,10 @@
       "prices": {
         "U95": 226.9,
         "U98": 236.9,
-        "Premium Diesel": 264.9,
+        "Premium Diesel": 263.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T22:12:25Z",
+      "updated": "2026-12-02T03:42:23Z",
       "lat": -35.3665,
       "lng": 149.094
     },
@@ -524,12 +525,12 @@
       "address": "Lathlain St & Wignall Pl, Belconnen ACT 2617",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "E10": 207.9,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:15:24Z",
+      "updated": "2026-12-02T03:35:52Z",
       "lat": -35.2417,
       "lng": 149.064
     },
@@ -540,12 +541,12 @@
       "address": "Cohen St &, Josephson St,, Belconnen ACT 2617",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "U95": 227.4,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:15:25Z",
+      "updated": "2026-12-02T03:35:53Z",
       "lat": -35.23931,
       "lng": 149.06156
     },
@@ -559,10 +560,10 @@
         "E10": 207.9,
         "LPG": 127.9,
         "U98": 235.9,
-        "Premium Diesel": 270.9,
+        "Premium Diesel": 265.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T22:48:15Z",
+      "updated": "2026-12-02T04:18:18Z",
       "lat": -35.2207,
       "lng": 149.018
     },
@@ -573,12 +574,12 @@
       "address": "54 Mort ST, Braddon ACT 2612",
       "state": "ACT",
       "prices": {
-        "Diesel": 263.9,
+        "Diesel": 261.9,
         "U95": 227.4,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:00:57Z",
+      "updated": "2026-12-02T03:35:53Z",
       "lat": -35.270769,
       "lng": 149.132056
     },
@@ -589,12 +590,12 @@
       "address": "Lhotsky St & Charnwood Pl, Charnwood ACT 2615",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "E10": 207.9,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T08:00:25Z",
+      "updated": "2026-12-02T03:35:53Z",
       "lat": -35.205599,
       "lng": 149.033258
     },
@@ -605,12 +606,12 @@
       "address": "17 Strangways ST, Curtin ACT 2605",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "E10": 207.9,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:15:25Z",
+      "updated": "2026-12-02T03:35:53Z",
       "lat": -35.324838,
       "lng": 149.081457
     },
@@ -621,12 +622,12 @@
       "address": "Shop 1 25 Hopetoun CCT, Deakin ACT 2600",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "E10": 207.9,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:15:25Z",
+      "updated": "2026-12-02T03:45:36Z",
       "lat": -35.314421,
       "lng": 149.107777
     },
@@ -637,12 +638,12 @@
       "address": "30-34 Antill Street, Dickson ACT 2602",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "E10": 207.9,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:15:26Z",
+      "updated": "2026-12-02T03:35:54Z",
       "lat": -35.2488,
       "lng": 149.138
     },
@@ -653,12 +654,12 @@
       "address": "100 Newcastle ST, Fyshwick ACT 2609",
       "state": "ACT",
       "prices": {
-        "Diesel": 263.9,
+        "Diesel": 261.9,
         "E10": 207.9,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-11-30T23:50:19Z",
+      "updated": "2026-12-02T03:35:54Z",
       "lat": -35.328178,
       "lng": 149.177931
     },
@@ -669,12 +670,12 @@
       "address": "8/12 Wiluna St, Fyshwick Wiluna ACT 2609",
       "state": "ACT",
       "prices": {
-        "Diesel": 263.9,
+        "Diesel": 261.9,
         "U95": 227.4,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:00:58Z",
+      "updated": "2026-12-02T03:45:36Z",
       "lat": -35.328513,
       "lng": 149.163619
     },
@@ -685,12 +686,12 @@
       "address": "Cnr Canberra Avenue & Flinders Way, Express Manuka ACT 2603",
       "state": "ACT",
       "prices": {
-        "Diesel": 263.9,
+        "Diesel": 261.9,
         "E10": 207.9,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-11-30T23:50:19Z",
+      "updated": "2026-12-02T03:35:54Z",
       "lat": -35.3198,
       "lng": 149.134
     },
@@ -701,12 +702,12 @@
       "address": "1 Ginn ST, Gungahlin ACT 2912",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "E10": 207.9,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:15:26Z",
+      "updated": "2026-12-02T03:35:54Z",
       "lat": -35.183612,
       "lng": 149.126376
     },
@@ -717,12 +718,12 @@
       "address": "20 Springvale Drive, Hawker ACT 2614",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "E10": 207.9,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:05:17Z",
+      "updated": "2026-12-02T03:35:55Z",
       "lat": -35.244,
       "lng": 149.044
     },
@@ -736,10 +737,10 @@
         "E10": 207.9,
         "LPG": 120.9,
         "U98": 235.9,
-        "Premium Diesel": 269.9,
+        "Premium Diesel": 263.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T20:42:15Z",
+      "updated": "2026-12-02T01:27:16Z",
       "lat": -35.365,
       "lng": 149.094
     },
@@ -750,13 +751,13 @@
       "address": "149-165 Soward Way, Anketell St,, Greenway ACT 2900",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "E10": 207.9,
         "U95": 227.4,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:15:26Z",
+      "updated": "2026-12-02T03:45:37Z",
       "lat": -35.41848,
       "lng": 149.0691
     },
@@ -767,12 +768,12 @@
       "address": "49 Rylah Cr, Wanniassa ACT 2903",
       "state": "ACT",
       "prices": {
-        "Diesel": 269.9,
+        "Diesel": 267.9,
         "U95": 227.4,
         "U98": 234.9,
         "U91": 209.9
       },
-      "updated": "2026-12-01T00:15:26Z",
+      "updated": "2026-12-02T03:35:57Z",
       "lat": -35.390386,
       "lng": 149.085137
     },
@@ -800,7 +801,7 @@
       "address": "150 O'Halloran Circuit, Kambah ACT 2902",
       "state": "ACT",
       "prices": {
-        "Diesel": 264.9,
+        "Diesel": 263.9,
         "E10": 207.3,
         "E85": 259.9,
         "LPG": 119.9,
@@ -808,7 +809,7 @@
         "U98": 233.3,
         "U91": 209.3
       },
-      "updated": "2026-12-01T23:35:08Z",
+      "updated": "2026-12-02T02:15:09Z",
       "lat": -35.3924,
       "lng": 149.069
     },
@@ -854,10 +855,10 @@
       "prices": {
         "E10": 206.9,
         "U98": 234.9,
-        "Premium Diesel": 270.9,
+        "Premium Diesel": 264.9,
         "U91": 208.9
       },
-      "updated": "2026-12-01T20:42:15Z",
+      "updated": "2026-12-02T00:03:16Z",
       "lat": -35.2078,
       "lng": 149.048
     },
@@ -926,6 +927,39 @@
       "updated": "2026-12-01T22:42:13Z",
       "lat": -35.4052,
       "lng": 149.101
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "ACT:20983",
+      "name": "Metro Petroleum Conder (Self-serve)",
+      "address": "4 Norman Lindsay ST, Conder ACT 2906",
+      "state": "ACT",
+      "prices": {
+        "E10": 215.9,
+        "U95": 237.9,
+        "U98": 247.9,
+        "Premium Diesel": 272.9,
+        "U91": 217.9
+      },
+      "updated": "2026-12-02T00:10:29Z",
+      "lat": -35.458131,
+      "lng": 149.091764
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "ACT:20984",
+      "name": "Metro Petroleum Tuggeranong (Self-serve)",
+      "address": "185 Scollay ST, Greenway ACT 2900",
+      "state": "ACT",
+      "prices": {
+        "U95": 221.9,
+        "U98": 229.9,
+        "Premium Diesel": 259.9,
+        "U91": 199.9
+      },
+      "updated": "2026-12-02T00:16:26Z",
+      "lat": -35.419478,
+      "lng": 149.067635
     },
     {
       "brand": "Ampol",

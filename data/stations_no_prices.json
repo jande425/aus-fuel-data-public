@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-01T23:46:25Z",
+  "fetched_at": "2026-12-02T04:50:20Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1272,
+  "station_count": 1264,
   "by_state": {
-    "ACT": 9,
-    "NSW": 1168,
+    "ACT": 8,
+    "NSW": 1163,
     "NT": 9,
-    "QLD": 30,
-    "SA": 26,
+    "QLD": 29,
+    "SA": 25,
     "TAS": 1,
     "VIC": 29
   },
@@ -18,40 +18,41 @@
     "Independent EV": 99,
     "Reddy Express": 79,
     "Chargefox": 72,
-    "Independent": 71,
+    "Independent": 70,
     "7-Eleven": 67,
     "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 18,
-    "Metro Fuel": 14,
     "Caltex": 13,
     "Shell": 12,
-    "Mobil": 10,
+    "Metro Fuel": 10,
     "EVUp": 9,
+    "Mobil": 9,
     "Evie Networks": 7,
-    "EG Ampol": 7,
     "United": 6,
+    "EG Ampol": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "U-Go": 3,
+    "U-Go": 2,
     "Budget": 2,
-    "Astron": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
     "Shell Express": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
+    "Astron": 1,
     "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Freedom Fuels": 1,
     "Pacific Fuel Solutions": 1,
     "X Convenience": 1,
-    "MILDURA SERVO": 1
+    "MILDURA SERVO": 1,
+    "Texan Petroleum": 1
   },
   "stations": [
     {
@@ -98,15 +99,6 @@
       "state": "ACT",
       "lat": -35.185475,
       "lng": 149.13353
-    },
-    {
-      "brand": "Metro Fuel",
-      "code": "ACT:20983",
-      "name": "Metro Petroleum Conder (Self-serve)",
-      "address": "4 Norman Lindsay ST, Conder ACT 2906",
-      "state": "ACT",
-      "lat": -35.458131,
-      "lng": 149.091764
     },
     {
       "brand": "Metro Fuel",
@@ -2321,15 +2313,6 @@
       "state": "NSW",
       "lat": -34.48303,
       "lng": 150.887656
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:20980",
-      "name": "Ampol Wyoming",
-      "address": "522 Pacific HWY, Wyoming NSW 2250",
-      "state": "NSW",
-      "lat": -33.404307,
-      "lng": 151.349956
     },
     {
       "brand": "Ampol",
@@ -6608,15 +6591,6 @@
     },
     {
       "brand": "Metro Fuel",
-      "code": "NSW:20971",
-      "name": "Metro Campbelltown Mall",
-      "address": "90-94 Queen ST, Campbelltown NSW 2560",
-      "state": "NSW",
-      "lat": -34.063546,
-      "lng": 150.817442
-    },
-    {
-      "brand": "Metro Fuel",
       "code": "NSW:20032",
       "name": "Metro Charlestown",
       "address": "132-138 Pacific HWY, Charlestown NSW 2290",
@@ -6653,15 +6627,6 @@
     },
     {
       "brand": "Metro Fuel",
-      "code": "NSW:20973",
-      "name": "Metro Petroleum Moama",
-      "address": "73 Meninya ST, Moama NSW 2731",
-      "state": "NSW",
-      "lat": -36.108156,
-      "lng": 144.752866
-    },
-    {
-      "brand": "Metro Fuel",
       "code": "NSW:20031",
       "name": "Metro Petroleum Redhead",
       "address": "100 Collier ST, Redhead NSW 2290",
@@ -6677,15 +6642,6 @@
       "state": "NSW",
       "lat": -32.812484,
       "lng": 151.443842
-    },
-    {
-      "brand": "Metro Fuel",
-      "code": "NSW:20974",
-      "name": "Metro Woolooware",
-      "address": "449 Captain Cook DR, Woolooware NSW 2230",
-      "state": "NSW",
-      "lat": -34.038624,
-      "lng": 151.143826
     },
     {
       "brand": "ChargePoint",
@@ -7217,15 +7173,6 @@
       "state": "NSW",
       "lat": -32.870841,
       "lng": 151.793678
-    },
-    {
-      "brand": "Independent",
-      "code": "NSW:20953",
-      "name": "Nicholson Petroleum Forbes",
-      "address": "11-13 Rankin ST, Forbes NSW 2871",
-      "state": "NSW",
-      "lat": -33.382319,
-      "lng": 148.010849
     },
     {
       "brand": "Independent EV",
@@ -11032,21 +10979,6 @@
       "lng": 143.549026
     },
     {
-      "brand": "U-Go",
-      "code": "QLD:61401828",
-      "name": "U-Go Tewantin",
-      "address": "44 Doonella St (Cnr Memorial Ave), QLD 4565",
-      "state": "QLD",
-      "lat": -26.39253276459048,
-      "lng": 153.0391744714785,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95"
-      ]
-    },
-    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11256,21 +11188,6 @@
       ]
     },
     {
-      "brand": "Mobil",
-      "code": "SA:61501989",
-      "name": "Mobil Burton",
-      "address": "382-396 Waterloo Corner Road, SA 5110",
-      "state": "SA",
-      "lat": -34.740961,
-      "lng": 138.605199,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "SA:61577432",
       "name": "Mount Burr General Store and Liquor",
@@ -11467,21 +11384,6 @@
         "Premium Diesel",
         "U91",
         "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Astron",
-      "code": "VIC:7ylQvfmhuW1BSI6zP2gq+d0a38e664mgpwgtpXXVflY=",
-      "name": "Astron Notting Hill",
-      "address": "350 Ferntree Gully Road, NOTTING HILL, 3168",
-      "state": "VIC",
-      "lat": -37.90090013,
-      "lng": 145.13797659,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "U91",
         "U98"
       ]
     },
@@ -11811,6 +11713,20 @@
       "unavailable_fuels": [
         "Diesel",
         "E10",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Texan Petroleum",
+      "code": "VIC:Rd97mAG0WTdBOmPmuwmMmAvrXAy0QsqACNg2yWzEocc=",
+      "name": "Texan Petroleum Camperdown",
+      "address": "4 Thornton Street, CAMPERDOWN, 3260",
+      "state": "VIC",
+      "lat": -38.22783637,
+      "lng": 143.14631006,
+      "unavailable_fuels": [
+        "Diesel",
         "U91",
         "U98"
       ]

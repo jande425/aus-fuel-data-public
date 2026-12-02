@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-02T04:50:20Z",
+  "fetched_at": "2026-12-02T06:28:55Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1264,
+  "station_count": 1265,
   "by_state": {
     "ACT": 8,
     "NSW": 1163,
     "NT": 9,
-    "QLD": 29,
+    "QLD": 30,
     "SA": 25,
     "TAS": 1,
     "VIC": 29
@@ -18,8 +18,8 @@
     "Independent EV": 99,
     "Reddy Express": 79,
     "Chargefox": 72,
-    "Independent": 70,
-    "7-Eleven": 67,
+    "Independent": 71,
+    "7-Eleven": 68,
     "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -27,7 +27,7 @@
     "Ampol": 18,
     "Caltex": 13,
     "Shell": 12,
-    "Metro Fuel": 10,
+    "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 9,
     "Evie Networks": 7,
@@ -6618,15 +6618,6 @@
     },
     {
       "brand": "Metro Fuel",
-      "code": "NSW:20981",
-      "name": "Metro Petroleum Dural (Self-Serve)",
-      "address": "532 Old Northern RD, Dural NSW 2158",
-      "state": "NSW",
-      "lat": -33.693474,
-      "lng": 151.020279
-    },
-    {
-      "brand": "Metro Fuel",
       "code": "NSW:20031",
       "name": "Metro Petroleum Redhead",
       "address": "100 Collier ST, Redhead NSW 2290",
@@ -7569,6 +7560,15 @@
       "state": "NSW",
       "lat": -33.737943,
       "lng": 150.691807
+    },
+    {
+      "brand": "Independent",
+      "code": "NSW:1638",
+      "name": "Petersens Garage",
+      "address": "2 Erith St, Bundanoon NSW 2578",
+      "state": "NSW",
+      "lat": -34.655966,
+      "lng": 150.297509
     },
     {
       "brand": "Tesla",
@@ -10685,6 +10685,23 @@
       "lng": 152.94200808207015,
       "unavailable_fuels": [
         "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "QLD:61401796",
+      "name": "7-Eleven Wurtulla",
+      "address": "Nicklin Way, QLD 4575",
+      "state": "QLD",
+      "lat": -26.758721,
+      "lng": 153.124998,
+      "unavailable_fuels": [
+        "E10",
+        "LPG",
         "Premium Diesel",
         "U91",
         "U95",

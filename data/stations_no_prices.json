@@ -1,15 +1,14 @@
 {
-  "fetched_at": "2026-12-03T00:20:50Z",
+  "fetched_at": "2026-12-03T08:16:03Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1260,
+  "station_count": 1262,
   "by_state": {
     "ACT": 8,
-    "NSW": 1160,
+    "NSW": 1163,
     "NT": 8,
-    "QLD": 29,
+    "QLD": 33,
     "SA": 24,
-    "TAS": 1,
-    "VIC": 30
+    "VIC": 26
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,38 +17,38 @@
     "Independent EV": 99,
     "Reddy Express": 79,
     "Chargefox": 72,
-    "Independent": 70,
-    "7-Eleven": 67,
-    "BP": 52,
+    "7-Eleven": 69,
+    "Independent": 68,
+    "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 18,
+    "Ampol": 16,
     "Caltex": 13,
-    "Shell": 12,
+    "Shell": 13,
     "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 8,
     "Evie Networks": 7,
-    "United": 6,
+    "United": 7,
+    "Liberty": 5,
     "Pearl Energy": 5,
     "Everty": 4,
-    "Liberty": 4,
     "Speedway": 4,
-    "EG Ampol": 4,
+    "Shell Express": 3,
+    "EG Ampol": 3,
     "U-Go": 2,
     "Budget": 2,
     "Puma Energy": 2,
-    "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
-    "Shell Express": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
     "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Freedom Fuels": 1,
+    "Pacific Fuel Solutions": 1,
     "X Convenience": 1,
     "MILDURA SERVO": 1,
     "Texan Petroleum": 1
@@ -2244,12 +2243,12 @@
     },
     {
       "brand": "Ampol",
-      "code": "NSW:673",
-      "name": "Ampol Foodary Marrickville",
-      "address": "490 Illawarra Road (Cnr Hill Street), Marrickville NSW 2204",
+      "code": "NSW:20986",
+      "name": "Ampol Gledswood",
+      "address": "1 Gregory Hills DR, Gledswood Hills NSW 2557",
       "state": "NSW",
-      "lat": -33.918487,
-      "lng": 151.146002
+      "lat": -34.020004,
+      "lng": 150.7631
     },
     {
       "brand": "Ampol",
@@ -2475,6 +2474,15 @@
       "state": "NSW",
       "lat": -32.06532,
       "lng": 152.532723
+    },
+    {
+      "brand": "BP",
+      "code": "NSW:346",
+      "name": "BP Balgowlah",
+      "address": "485 Sydney Road, Balgowlah NSW 2093",
+      "state": "NSW",
+      "lat": -33.795281,
+      "lng": 151.255873
     },
     {
       "brand": "BP",
@@ -4140,15 +4148,6 @@
       "state": "NSW",
       "lat": -28.676233,
       "lng": 153.610711
-    },
-    {
-      "brand": "Independent",
-      "code": "NSW:20982",
-      "name": "Cullendulla service station",
-      "address": "11191 Princes HWY, Benandarah NSW 2536",
-      "state": "NSW",
-      "lat": -35.670145,
-      "lng": 150.219939
     },
     {
       "brand": "Tesla",
@@ -6123,6 +6122,15 @@
     },
     {
       "brand": "Liberty",
+      "code": "NSW:1187",
+      "name": "Liberty Coffs Harbour",
+      "address": "150 Pacific Highway, COFFS HARBOUR NSW 2450",
+      "state": "NSW",
+      "lat": -30.291043,
+      "lng": 153.119607
+    },
+    {
+      "brand": "Liberty",
       "code": "NSW:20978",
       "name": "Liberty Gurley",
       "address": "34 Bellata ST, Gurley NSW 2398",
@@ -7236,6 +7244,15 @@
       "state": "NSW",
       "lat": -32.940165,
       "lng": 151.636246
+    },
+    {
+      "brand": "Shell",
+      "code": "NSW:20092",
+      "name": "OTR Broken Hill South",
+      "address": "90 Patton ST, Broken Hill NSW 2880",
+      "state": "NSW",
+      "lat": -31.980979,
+      "lng": 141.459057
     },
     {
       "brand": "Shell",
@@ -10101,6 +10118,15 @@
     },
     {
       "brand": "United",
+      "code": "NSW:436",
+      "name": "United Petroleum Coffs Central",
+      "address": "165 Pacific Highway, Coffs Central NSW 2450",
+      "state": "NSW",
+      "lat": -30.290134,
+      "lng": 153.121077
+    },
+    {
+      "brand": "United",
       "code": "NSW:2218",
       "name": "United Petroleum Pty Ltd",
       "address": "7 Merinee Rd, WEST GOSFORD NSW 2250",
@@ -10641,6 +10667,22 @@
     },
     {
       "brand": "7-Eleven",
+      "code": "QLD:61478116",
+      "name": "7-Eleven Bushland Beach",
+      "address": "Cnr Lynwood Ave & Mount Low Parkway, Bushland Beach, QLD 4818",
+      "state": "QLD",
+      "lat": -19.200499188392765,
+      "lng": 146.67363918650818,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
       "code": "QLD:61401796",
       "name": "7-Eleven Wurtulla",
       "address": "Nicklin Way, QLD 4575",
@@ -10671,6 +10713,22 @@
     },
     {
       "brand": "Ampol",
+      "code": "QLD:61477946",
+      "name": "Ampol Foodary Hendra",
+      "address": "132A East West Arterial Road, QLD 4011",
+      "state": "QLD",
+      "lat": -27.410275,
+      "lng": 153.072089,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Ampol",
       "code": "QLD:61402175",
       "name": "Ampol Gladstone Depot Front",
       "address": "Chapple St, QLD 4680",
@@ -10691,22 +10749,6 @@
       "state": "QLD",
       "lat": -25.532642,
       "lng": 152.702998
-    },
-    {
-      "brand": "Ampol",
-      "code": "QLD:61402398",
-      "name": "Ampol Mount Ommaney",
-      "address": "171 Dandenong Rd, QLD 4074",
-      "state": "QLD",
-      "lat": -27.549741931018595,
-      "lng": 152.94078690674593,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "Ampol",
@@ -10752,6 +10794,21 @@
       "state": "QLD",
       "lat": -24.865276497096275,
       "lng": 151.1198653325062
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "QLD:61402841",
+      "name": "EG Ampol Innisfail",
+      "address": "163 Edith St, QLD 4860",
+      "state": "QLD",
+      "lat": -17.52373190472727,
+      "lng": 146.01956656139123,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95"
+      ]
     },
     {
       "brand": "Freedom Fuels",
@@ -10921,6 +10978,36 @@
       "state": "QLD",
       "lat": -25.634965,
       "lng": 149.797847
+    },
+    {
+      "brand": "Shell Express",
+      "code": "QLD:61477716",
+      "name": "Shell Express Bremer",
+      "address": "73 Blackstone Rd, QLD 4304",
+      "state": "QLD",
+      "lat": -27.620530322961354,
+      "lng": 152.77968611765212,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Shell Express",
+      "code": "QLD:61451680",
+      "name": "Shell Express Highfields",
+      "address": "10526 New England Hwy, QLD 4352",
+      "state": "QLD",
+      "lat": -27.464655,
+      "lng": 151.952723,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "Independent",
@@ -11268,15 +11355,6 @@
       ]
     },
     {
-      "brand": "Independent",
-      "code": "TAS:20076",
-      "name": "Tas Petroleum Poatina (24Hr Self-serve)",
-      "address": "6 Franklin Av, Poatina TAS 7302",
-      "state": "TAS",
-      "lat": -41.7959471,
-      "lng": 146.96061311
-    },
-    {
       "brand": "7-Eleven",
       "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
       "name": "7-Eleven Hoppers Crossing Central",
@@ -11308,29 +11386,13 @@
       ]
     },
     {
-      "brand": "Ampol",
-      "code": "VIC:C7doD8miH3qhVkVChEheq9gxLZmq0GGeBSeRhGqvcgk=",
-      "name": "Ampol Foodary Bannockburn",
-      "address": "Cnr Midland Hwy, Shelford-Bannockbur, BANNOCKBURN, 3331",
+      "brand": "7-Eleven",
+      "code": "VIC:RD8PSVcCQPAkIaSol2bvhbsCZgc6+LTaBwH+yOJjSqg=",
+      "name": "7-Eleven Tarneit North East",
+      "address": "1/760 Derrimut Road, Tarneit North, 3029",
       "state": "VIC",
-      "lat": -38.04815775332248,
-      "lng": 144.1981231790326,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
-      "code": "VIC:nQeS7IeDI1WsOi5LrajibLhoymd7bx6eeLAqUZmhRzw=",
-      "name": "Ampol Foodary Yarrawonga Telford ST",
-      "address": "53-55 Telford Street, Yarrawonga, 3730",
-      "state": "VIC",
-      "lat": -36.01802411,
-      "lng": 146.00426279,
+      "lat": -37.81875219643472,
+      "lng": 144.6942795237783,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",
@@ -11440,42 +11502,12 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "VIC:S+ifWYVDg8n5eTgpka/vh50RXM5cbefonIJv6KGN8/A=",
-      "name": "EG Ampol Chelsea",
-      "address": "469-472 Nepean Highway, Chelsea, 3196",
-      "state": "VIC",
-      "lat": -38.05666176025311,
-      "lng": 145.11748193792545,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
       "code": "VIC:lDH3QKnxkHnon5YwdAGK9TI23aazC0eswPp4+d+zPF4=",
       "name": "EG Ampol Clarinda - Temporarily Closed",
       "address": "58 Viney Street, Clarinda, 3169",
       "state": "VIC",
       "lat": -37.940833216040616,
       "lng": 145.10204423925694,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "VIC:spgzeWQQJgIsIcq3uHAstiDErUqCqdSBdmoW4YYkN+w=",
-      "name": "EG Ampol Mornington",
-      "address": "323 Main Street, Mornington, 3931",
-      "state": "VIC",
-      "lat": -38.227007261837336,
-      "lng": 145.04298525485785,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",
@@ -11551,18 +11583,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Pacific Fuel Solutions",
-      "code": "VIC:SIUDdqz0B2s/cZaaKOVtnpFkT1VywAq5RW/2YWe28cI=",
-      "name": "Pacific Fuel Solutions Donald",
-      "address": "31 Bunker Road, Donald, 3480",
-      "state": "VIC",
-      "lat": -36.38039005,
-      "lng": 142.99736474,
-      "unavailable_fuels": [
-        "Diesel"
       ]
     },
     {

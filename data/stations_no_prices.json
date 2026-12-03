@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-02T06:28:55Z",
+  "fetched_at": "2026-12-03T00:20:50Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1265,
+  "station_count": 1260,
   "by_state": {
     "ACT": 8,
-    "NSW": 1163,
-    "NT": 9,
-    "QLD": 30,
-    "SA": 25,
+    "NSW": 1160,
+    "NT": 8,
+    "QLD": 29,
+    "SA": 24,
     "TAS": 1,
-    "VIC": 29
+    "VIC": 30
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,9 +18,9 @@
     "Independent EV": 99,
     "Reddy Express": 79,
     "Chargefox": 72,
-    "Independent": 71,
-    "7-Eleven": 68,
-    "BP": 53,
+    "Independent": 70,
+    "7-Eleven": 67,
+    "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -29,17 +29,18 @@
     "Shell": 12,
     "Metro Fuel": 9,
     "EVUp": 9,
-    "Mobil": 9,
+    "Mobil": 8,
     "Evie Networks": 7,
     "United": 6,
-    "EG Ampol": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Liberty": 4,
     "Speedway": 4,
+    "EG Ampol": 4,
     "U-Go": 2,
     "Budget": 2,
     "Puma Energy": 2,
+    "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
     "Shell Express": 1,
@@ -49,7 +50,6 @@
     "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Freedom Fuels": 1,
-    "Pacific Fuel Solutions": 1,
     "X Convenience": 1,
     "MILDURA SERVO": 1,
     "Texan Petroleum": 1
@@ -2171,15 +2171,6 @@
       "lng": 146.916238
     },
     {
-      "brand": "Ampol",
-      "code": "NSW:18013",
-      "name": "Albury North Diesel Stop",
-      "address": "79 Union Road, NORTH ALBURY NSW 2640",
-      "state": "NSW",
-      "lat": -36.054966,
-      "lng": 146.94876
-    },
-    {
       "brand": "Exploren",
       "code": "NSW:20280",
       "name": "Albury Showground",
@@ -2250,6 +2241,15 @@
       "state": "NSW",
       "lat": -29.919141,
       "lng": 153.06953
+    },
+    {
+      "brand": "Ampol",
+      "code": "NSW:673",
+      "name": "Ampol Foodary Marrickville",
+      "address": "490 Illawarra Road (Cnr Hill Street), Marrickville NSW 2204",
+      "state": "NSW",
+      "lat": -33.918487,
+      "lng": 151.146002
     },
     {
       "brand": "Ampol",
@@ -4250,15 +4250,6 @@
       "lng": 150.711428
     },
     {
-      "brand": "Independent",
-      "code": "NSW:2060",
-      "name": "Dowling's General Store",
-      "address": "102 Hooke St, Dungog NSW 2420",
-      "state": "NSW",
-      "lat": -32.398254,
-      "lng": 151.748286
-    },
-    {
       "brand": "Tesla",
       "code": "NSW:19199",
       "name": "Dragonfly Cottages",
@@ -4311,24 +4302,6 @@
       "state": "NSW",
       "lat": -35.10262,
       "lng": 150.650238
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:673",
-      "name": "EG Ampol Marrickville",
-      "address": "490 Illawarra Road (Cnr Hill Street), Marrickville NSW 2204",
-      "state": "NSW",
-      "lat": -33.918487,
-      "lng": 151.146002
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:661",
-      "name": "EG Ampol Redfern",
-      "address": "475 Cleveland St, Redfern NSW 2016",
-      "state": "NSW",
-      "lat": -33.892242,
-      "lng": 151.216086
     },
     {
       "brand": "EVUp",
@@ -10595,15 +10568,6 @@
       "lng": 150.946945
     },
     {
-      "brand": "BP",
-      "code": "NT:08280186",
-      "name": "BP Berrimah OPT (Recharge Petroleum)",
-      "address": "Cnr Angliss Rd and Fotiades Rd, Berrimah, 0828, NT",
-      "state": "NT",
-      "lat": -12.447604,
-      "lng": 130.94755
-    },
-    {
       "brand": "Puma Energy",
       "code": "NT:08220174",
       "name": "Daly River Inn",
@@ -10674,22 +10638,6 @@
       "state": "NT",
       "lat": -22.274359,
       "lng": 137.973541
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "QLD:61478320",
-      "name": "7-Eleven Morayfield South",
-      "address": "192 Oakey Flat Rd, QLD 4506",
-      "state": "QLD",
-      "lat": -27.12728230310888,
-      "lng": 152.94200808207015,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "7-Eleven",
@@ -11046,20 +10994,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Mobil",
-      "code": "SA:61501922",
-      "name": "Cadney Homestead Roadhouse",
-      "address": "69 Stuart Highway, SA 5723",
-      "state": "SA",
-      "lat": -27.905191,
-      "lng": 134.056677,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
       ]
     },
     {
@@ -11617,6 +11551,18 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
+      ]
+    },
+    {
+      "brand": "Pacific Fuel Solutions",
+      "code": "VIC:SIUDdqz0B2s/cZaaKOVtnpFkT1VywAq5RW/2YWe28cI=",
+      "name": "Pacific Fuel Solutions Donald",
+      "address": "31 Bunker Road, Donald, 3480",
+      "state": "VIC",
+      "lat": -36.38039005,
+      "lng": 142.99736474,
+      "unavailable_fuels": [
+        "Diesel"
       ]
     },
     {

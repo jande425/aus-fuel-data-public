@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-04T21:58:46Z",
+  "fetched_at": "2026-12-04T23:25:56Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1259,
+  "station_count": 1255,
   "by_state": {
     "ACT": 8,
-    "NSW": 1162,
+    "NSW": 1161,
     "NT": 8,
     "QLD": 29,
-    "SA": 25,
-    "VIC": 27
+    "SA": 24,
+    "VIC": 25
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 99,
-    "Reddy Express": 80,
+    "Reddy Express": 79,
     "Chargefox": 72,
-    "Independent": 69,
-    "7-Eleven": 68,
+    "Independent": 68,
+    "7-Eleven": 66,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -629,15 +629,6 @@
       "state": "NSW",
       "lat": -33.961504,
       "lng": 151.079228
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "NSW:271",
-      "name": "7-Eleven Plumpton",
-      "address": "Corner Richmond Road & Dublin Street, Plumpton NSW 2761",
-      "state": "NSW",
-      "lat": -33.73984,
-      "lng": 150.860297
     },
     {
       "brand": "7-Eleven",
@@ -11096,20 +11087,6 @@
     },
     {
       "brand": "Independent",
-      "code": "SA:61570239",
-      "name": "Greenock General Store",
-      "address": "37-39 Adelaide Road, SA 5360",
-      "state": "SA",
-      "lat": -34.459099,
-      "lng": 138.925032,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Independent",
       "code": "SA:61577305",
       "name": "Heathfield Motors",
       "address": "160 Longwood Road, SA 5153",
@@ -11301,22 +11278,6 @@
       "lat": -37.86298282,
       "lng": 144.68437998,
       "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:VkvBa8whRgy6Z46L367DlDXkAoFePQygEgkFhtVuUPE=",
-      "name": "7-Eleven Noble Park",
-      "address": "1100-1106 Heatherton Road, Noble Park, 3174",
-      "state": "VIC",
-      "lat": -37.96512786,
-      "lng": 145.17289763,
-      "unavailable_fuels": [
-        "LPG",
         "Premium Diesel",
         "U91",
         "U95",
@@ -11549,22 +11510,6 @@
         "Diesel",
         "U91",
         "U95"
-      ]
-    },
-    {
-      "brand": "Reddy Express",
-      "code": "VIC:Nn5sOsuCrlbPxBYtpDMErvtevci0IpgnNBOvTWbLVZw=",
-      "name": "SHELL EXPRESS BELMONT (VIC) - Temporarily Closed",
-      "address": "3 Settlement Road, BELMONT, 3216",
-      "state": "VIC",
-      "lat": -38.17677974,
-      "lng": 144.35218573,
-      "unavailable_fuels": [
-        "Diesel",
-        "LPG",
-        "U91",
-        "U95",
-        "U98"
       ]
     },
     {

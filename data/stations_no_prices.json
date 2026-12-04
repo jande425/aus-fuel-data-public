@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-04T03:06:21Z",
+  "fetched_at": "2026-12-04T06:56:32Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1261,
   "by_state": {
     "ACT": 8,
-    "NSW": 1163,
+    "NSW": 1164,
     "NT": 8,
-    "QLD": 30,
-    "SA": 27,
-    "VIC": 25
+    "QLD": 29,
+    "SA": 26,
+    "VIC": 26
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,28 +18,28 @@
     "Reddy Express": 79,
     "Chargefox": 72,
     "Independent": 69,
-    "7-Eleven": 67,
+    "7-Eleven": 68,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
+    "Shell": 15,
     "Caltex": 14,
-    "Shell": 14,
+    "Ampol": 14,
     "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 9,
     "Evie Networks": 7,
     "United": 7,
-    "Pearl Energy": 5,
     "Everty": 4,
+    "Pearl Energy": 4,
     "Liberty": 4,
     "Speedway": 4,
     "Shell Express": 3,
+    "EG Ampol": 3,
     "U-Go": 2,
     "Budget": 2,
     "Puma Energy": 2,
-    "EG Ampol": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
     "Transwest Fuels": 1,
@@ -326,6 +326,15 @@
     },
     {
       "brand": "7-Eleven",
+      "code": "NSW:17813",
+      "name": "7-Eleven Emerald Hills",
+      "address": "7 Raby RD, Leppington NSW 2179",
+      "state": "NSW",
+      "lat": -33.99533,
+      "lng": 150.789746
+    },
+    {
+      "brand": "7-Eleven",
       "code": "NSW:182",
       "name": "7-Eleven Emu Plains",
       "address": "49-51 Great Western Highway, Emu Plains NSW 2750",
@@ -404,6 +413,15 @@
       "state": "NSW",
       "lat": -33.907829,
       "lng": 150.865922
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "NSW:17134",
+      "name": "7-Eleven Greenacre",
+      "address": "301 Hume HWY, Greenacre NSW 2190",
+      "state": "NSW",
+      "lat": -33.905247,
+      "lng": 151.041867
     },
     {
       "brand": "7-Eleven",
@@ -2258,15 +2276,6 @@
       "state": "NSW",
       "lat": -30.205971,
       "lng": 151.675722
-    },
-    {
-      "brand": "Ampol",
-      "code": "NSW:20987",
-      "name": "Ampol Gwynneville",
-      "address": "162 Gipps ST, Gwynneville NSW 2500",
-      "state": "NSW",
-      "lat": -34.416292,
-      "lng": 150.887661
     },
     {
       "brand": "Ampol",
@@ -4301,6 +4310,15 @@
       "state": "NSW",
       "lat": -35.10262,
       "lng": 150.650238
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:543",
+      "name": "EG Ampol Forster",
+      "address": "16 Breese Parade, Forster NSW 2428",
+      "state": "NSW",
+      "lat": -32.199973,
+      "lng": 152.52235
     },
     {
       "brand": "EVUp",
@@ -6713,15 +6731,6 @@
       "state": "NSW",
       "lat": -33.765044,
       "lng": 151.057905
-    },
-    {
-      "brand": "Pearl Energy",
-      "code": "NSW:20966",
-      "name": "Mobil Faulconbridge",
-      "address": "450 Great Western HWY, Faulconbridge NSW 2776",
-      "state": "NSW",
-      "lat": -33.694227,
-      "lng": 150.547766
     },
     {
       "brand": "Mobil",
@@ -10666,23 +10675,6 @@
       "lng": 137.973541
     },
     {
-      "brand": "7-Eleven",
-      "code": "QLD:61401796",
-      "name": "7-Eleven Wurtulla",
-      "address": "Nicklin Way, QLD 4575",
-      "state": "QLD",
-      "lat": -26.758721,
-      "lng": 153.124998,
-      "unavailable_fuels": [
-        "E10",
-        "LPG",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -10693,20 +10685,6 @@
       "unavailable_fuels": [
         "Diesel",
         "Premium Diesel"
-      ]
-    },
-    {
-      "brand": "Ampol",
-      "code": "QLD:61402175",
-      "name": "Ampol Gladstone Depot Front",
-      "address": "Chapple St, QLD 4680",
-      "state": "QLD",
-      "lat": -23.842297,
-      "lng": 151.245741,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
       ]
     },
     {
@@ -10963,6 +10941,18 @@
       ]
     },
     {
+      "brand": "Shell",
+      "code": "QLD:61477678",
+      "name": "Shell Mackay Truckstop",
+      "address": "1 Interlink Court, QLD 4740",
+      "state": "QLD",
+      "lat": -21.187148,
+      "lng": 149.163056,
+      "unavailable_fuels": [
+        "Diesel"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "QLD:61402672",
       "name": "The Post Office Roadhouse",
@@ -11061,22 +11051,6 @@
         "Diesel",
         "U91",
         "U95"
-      ]
-    },
-    {
-      "brand": "Caltex",
-      "code": "SA:61501354",
-      "name": "Caltex Gawler",
-      "address": "12 Murray St, SA 5118",
-      "state": "SA",
-      "lat": -34.602959822396265,
-      "lng": 138.74903527116396,
-      "unavailable_fuels": [
-        "LPG",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
       ]
     },
     {
@@ -11447,6 +11421,20 @@
       "state": "VIC",
       "lat": -35.07161985,
       "lng": 142.31476345,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Caltex",
+      "code": "VIC:aAznq5HQjMOVDcip7kqKQVzoWuJ8A+F1SRsotQv9L2Y=",
+      "name": "Caltex Tarwin Lower",
+      "address": "49 River Drive, TARWIN LOWER, 3956",
+      "state": "VIC",
+      "lat": -38.70136882,
+      "lng": 145.86888524,
       "unavailable_fuels": [
         "Diesel",
         "U91",

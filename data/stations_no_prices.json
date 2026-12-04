@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-03T09:17:48Z",
+  "fetched_at": "2026-12-04T03:06:21Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1262,
+  "station_count": 1261,
   "by_state": {
     "ACT": 8,
     "NSW": 1163,
     "NT": 8,
-    "QLD": 33,
-    "SA": 24,
-    "VIC": 26
+    "QLD": 30,
+    "SA": 27,
+    "VIC": 25
   },
   "by_brand": {
     "Exploren": 236,
@@ -17,29 +17,29 @@
     "Independent EV": 99,
     "Reddy Express": 79,
     "Chargefox": 72,
-    "7-Eleven": 69,
-    "Independent": 68,
-    "BP": 53,
+    "Independent": 69,
+    "7-Eleven": 67,
+    "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 16,
-    "Caltex": 13,
-    "Shell": 13,
+    "Caltex": 14,
+    "Shell": 14,
     "Metro Fuel": 9,
     "EVUp": 9,
-    "Mobil": 8,
+    "Mobil": 9,
     "Evie Networks": 7,
     "United": 7,
-    "Liberty": 5,
     "Pearl Energy": 5,
     "Everty": 4,
+    "Liberty": 4,
     "Speedway": 4,
     "Shell Express": 3,
-    "EG Ampol": 3,
     "U-Go": 2,
     "Budget": 2,
     "Puma Energy": 2,
+    "EG Ampol": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
     "Transwest Fuels": 1,
@@ -2261,6 +2261,15 @@
     },
     {
       "brand": "Ampol",
+      "code": "NSW:20987",
+      "name": "Ampol Gwynneville",
+      "address": "162 Gipps ST, Gwynneville NSW 2500",
+      "state": "NSW",
+      "lat": -34.416292,
+      "lng": 150.887661
+    },
+    {
+      "brand": "Ampol",
       "code": "NSW:18479",
       "name": "Ampol Port Kembla",
       "address": "1-3 Church ST, Port Kembla NSW 2505",
@@ -2474,15 +2483,6 @@
       "state": "NSW",
       "lat": -32.06532,
       "lng": 152.532723
-    },
-    {
-      "brand": "BP",
-      "code": "NSW:346",
-      "name": "BP Balgowlah",
-      "address": "485 Sydney Road, Balgowlah NSW 2093",
-      "state": "NSW",
-      "lat": -33.795281,
-      "lng": 151.255873
     },
     {
       "brand": "BP",
@@ -6122,15 +6122,6 @@
     },
     {
       "brand": "Liberty",
-      "code": "NSW:1187",
-      "name": "Liberty Coffs Harbour",
-      "address": "150 Pacific Highway, COFFS HARBOUR NSW 2450",
-      "state": "NSW",
-      "lat": -30.291043,
-      "lng": 153.119607
-    },
-    {
-      "brand": "Liberty",
       "code": "NSW:20978",
       "name": "Liberty Gurley",
       "address": "34 Bellata ST, Gurley NSW 2398",
@@ -8857,6 +8848,15 @@
       "lng": 147.533716
     },
     {
+      "brand": "Shell",
+      "code": "NSW:20988",
+      "name": "Shell Urbanista (Self-serve)",
+      "address": "Lot 201 Appin RD, ST Helens Park NSW 2560",
+      "state": "NSW",
+      "lat": -34.105759,
+      "lng": 150.800577
+    },
+    {
       "brand": "Tesla",
       "code": "NSW:19422",
       "name": "Sheraton Grand Hyde Park",
@@ -10118,15 +10118,6 @@
     },
     {
       "brand": "United",
-      "code": "NSW:436",
-      "name": "United Petroleum Coffs Central",
-      "address": "165 Pacific Highway, Coffs Central NSW 2450",
-      "state": "NSW",
-      "lat": -30.290134,
-      "lng": 153.121077
-    },
-    {
-      "brand": "United",
       "code": "NSW:2218",
       "name": "United Petroleum Pty Ltd",
       "address": "7 Merinee Rd, WEST GOSFORD NSW 2250",
@@ -10151,6 +10142,15 @@
       "state": "NSW",
       "lat": -32.640604,
       "lng": 151.231407
+    },
+    {
+      "brand": "United",
+      "code": "NSW:20989",
+      "name": "United Singleton",
+      "address": "58-62 John ST, Singleton NSW 2330",
+      "state": "NSW",
+      "lat": -32.567057,
+      "lng": 151.164954
     },
     {
       "brand": "United",
@@ -10667,22 +10667,6 @@
     },
     {
       "brand": "7-Eleven",
-      "code": "QLD:61478116",
-      "name": "7-Eleven Bushland Beach",
-      "address": "Cnr Lynwood Ave & Mount Low Parkway, Bushland Beach, QLD 4818",
-      "state": "QLD",
-      "lat": -19.200499188392765,
-      "lng": 146.67363918650818,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
       "code": "QLD:61401796",
       "name": "7-Eleven Wurtulla",
       "address": "Nicklin Way, QLD 4575",
@@ -10709,22 +10693,6 @@
       "unavailable_fuels": [
         "Diesel",
         "Premium Diesel"
-      ]
-    },
-    {
-      "brand": "Ampol",
-      "code": "QLD:61477946",
-      "name": "Ampol Foodary Hendra",
-      "address": "132A East West Arterial Road, QLD 4011",
-      "state": "QLD",
-      "lat": -27.410275,
-      "lng": 153.072089,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
       ]
     },
     {
@@ -10794,21 +10762,6 @@
       "state": "QLD",
       "lat": -24.865276497096275,
       "lng": 151.1198653325062
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "QLD:61402841",
-      "name": "EG Ampol Innisfail",
-      "address": "163 Edith St, QLD 4860",
-      "state": "QLD",
-      "lat": -17.52373190472727,
-      "lng": 146.01956656139123,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95"
-      ]
     },
     {
       "brand": "Freedom Fuels",
@@ -11081,6 +11034,49 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
+      ]
+    },
+    {
+      "brand": "Independent",
+      "code": "SA:61577428",
+      "name": "Cadell General Store",
+      "address": "53 River Terrace, SA 5321",
+      "state": "SA",
+      "lat": -34.03446042388571,
+      "lng": 139.7707155628975,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91"
+      ]
+    },
+    {
+      "brand": "Mobil",
+      "code": "SA:61501922",
+      "name": "Cadney Homestead Roadhouse",
+      "address": "69 Stuart Highway, SA 5723",
+      "state": "SA",
+      "lat": -27.905191,
+      "lng": 134.056677,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95"
+      ]
+    },
+    {
+      "brand": "Caltex",
+      "code": "SA:61501354",
+      "name": "Caltex Gawler",
+      "address": "12 Murray St, SA 5118",
+      "state": "SA",
+      "lat": -34.602959822396265,
+      "lng": 138.74903527116396,
+      "unavailable_fuels": [
+        "LPG",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {
@@ -11379,21 +11375,6 @@
       "lng": 145.17289763,
       "unavailable_fuels": [
         "LPG",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:RD8PSVcCQPAkIaSol2bvhbsCZgc6+LTaBwH+yOJjSqg=",
-      "name": "7-Eleven Tarneit North East",
-      "address": "1/760 Derrimut Road, Tarneit North, 3029",
-      "state": "VIC",
-      "lat": -37.81875219643472,
-      "lng": 144.6942795237783,
-      "unavailable_fuels": [
         "Premium Diesel",
         "U91",
         "U95",

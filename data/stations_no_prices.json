@@ -1,21 +1,21 @@
 {
-  "fetched_at": "2026-12-04T06:56:32Z",
+  "fetched_at": "2026-12-04T07:11:52Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1261,
+  "station_count": 1260,
   "by_state": {
     "ACT": 8,
-    "NSW": 1164,
+    "NSW": 1163,
     "NT": 8,
     "QLD": 29,
-    "SA": 26,
-    "VIC": 26
+    "SA": 25,
+    "VIC": 27
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 99,
-    "Reddy Express": 79,
+    "Reddy Express": 80,
     "Chargefox": 72,
     "Independent": 69,
     "7-Eleven": 68,
@@ -23,12 +23,12 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 15,
     "Caltex": 14,
     "Ampol": 14,
+    "Shell": 14,
     "Metro Fuel": 9,
     "EVUp": 9,
-    "Mobil": 9,
+    "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
     "Everty": 4,
@@ -7273,15 +7273,6 @@
       "lng": 150.868543
     },
     {
-      "brand": "Shell",
-      "code": "NSW:20979",
-      "name": "OTR Worrigee",
-      "address": "78 Isa RD, Worrigee NSW 2540",
-      "state": "NSW",
-      "lat": -34.903844,
-      "lng": 150.624107
-    },
-    {
       "brand": "Tesla",
       "code": "NSW:19359",
       "name": "Oakvale Wines",
@@ -11040,20 +11031,6 @@
       ]
     },
     {
-      "brand": "Mobil",
-      "code": "SA:61501922",
-      "name": "Cadney Homestead Roadhouse",
-      "address": "69 Stuart Highway, SA 5723",
-      "state": "SA",
-      "lat": -27.905191,
-      "lng": 134.056677,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "SA:61501546",
       "name": "Cape Jervis Tavern And General Store",
@@ -11619,6 +11596,20 @@
       "state": "VIC",
       "lat": -38.0809067,
       "lng": 142.80341229,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Reddy Express",
+      "code": "VIC:C/H7dd7bWjxDNUAz+sI8PD5El099wocWl7UvY4jx/h0=",
+      "name": "Shell Reddy Express Hamilton",
+      "address": "161 Thompson Street, HAMILTON, 3300",
+      "state": "VIC",
+      "lat": -37.74141332,
+      "lng": 142.02088148,
       "unavailable_fuels": [
         "Diesel",
         "U91",

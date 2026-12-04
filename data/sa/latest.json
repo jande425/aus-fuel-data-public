@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-04T06:56:32Z",
-  "station_count": 697,
+  "fetched_at": "2026-12-04T07:11:52Z",
+  "station_count": 698,
   "fuel_types": [
     "E10",
     "U91",
@@ -2088,11 +2088,11 @@
       "state": "SA",
       "prices": {
         "U91": 189.9,
-        "LPG": 114.9,
+        "LPG": 129.9,
         "U98": 214.9,
         "Premium Diesel": 245.9
       },
-      "updated": "2026-11-30T02:12:39Z",
+      "updated": "2026-12-04T07:02:40Z",
       "lat": -35.077844,
       "lng": 138.517967
     },
@@ -2939,7 +2939,7 @@
         "U98": 206.9,
         "Premium Diesel": 236.9
       },
-      "updated": "2026-12-04T06:40:19Z",
+      "updated": "2026-12-04T06:55:18Z",
       "lat": -34.848907,
       "lng": 138.570275
     },
@@ -5421,7 +5421,7 @@
         "U98": 222.9,
         "Premium Diesel": 245.9
       },
-      "updated": "2026-12-04T06:40:19Z",
+      "updated": "2026-12-04T06:55:18Z",
       "lat": -32.508998,
       "lng": 137.796545
     },
@@ -5557,6 +5557,23 @@
       "updated": "2026-12-01T03:50:25Z",
       "lat": -33.683213,
       "lng": 138.937678
+    },
+    {
+      "brand": "Mobil",
+      "code": "SA:61501922",
+      "name": "Cadney Homestead Roadhouse",
+      "address": "69 Stuart Highway, SA 5723",
+      "state": "SA",
+      "prices": {
+        "Diesel": 296.9,
+        "U95": 286.9
+      },
+      "updated": "2026-12-04T07:07:37Z",
+      "lat": -27.905191,
+      "lng": 134.056677,
+      "unavailable_fuels": [
+        "U91"
+      ]
     },
     {
       "brand": "Ampol",

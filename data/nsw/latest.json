@@ -2,8 +2,8 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-04T06:56:32Z",
-  "station_count": 2110,
+  "fetched_at": "2026-12-04T07:11:52Z",
+  "station_count": 2111,
   "fuel_types": [
     "E10",
     "U91",
@@ -3868,10 +3868,10 @@
         "E10": 185.9,
         "U95": 207.4,
         "U98": 214.9,
-        "Premium Diesel": 248.9,
+        "Premium Diesel": 249.9,
         "U91": 186.9
       },
-      "updated": "2026-12-04T02:07:25Z",
+      "updated": "2026-12-04T06:57:25Z",
       "lat": -33.761395,
       "lng": 150.975073
     },
@@ -6572,7 +6572,6 @@
       "address": "19 Sydney Road, KELSO NSW 2795",
       "state": "NSW",
       "prices": {
-        "Diesel": 241.5,
         "E10": 196.5,
         "U98": 220.5,
         "U91": 198.5
@@ -6861,9 +6860,9 @@
         "E85": 475,
         "U98": 204.5,
         "Premium Diesel": 239.5,
-        "U91": 179.5
+        "U91": 174.5
       },
-      "updated": "2026-12-03T19:55:42Z",
+      "updated": "2026-12-04T07:08:16Z",
       "lat": -33.915998,
       "lng": 151.1336
     },
@@ -11845,12 +11844,12 @@
       "address": "657 the Northern Road, Bringelly NSW 2556",
       "state": "NSW",
       "prices": {
-        "E10": 193.9,
-        "U98": 223.9,
-        "Premium Diesel": 256.9,
-        "U91": 195.9
+        "E10": 199.9,
+        "U98": 229.9,
+        "Premium Diesel": 257.9,
+        "U91": 201.9
       },
-      "updated": "2026-12-04T05:03:31Z",
+      "updated": "2026-12-04T07:06:45Z",
       "lat": -33.986338,
       "lng": 150.728801
     },
@@ -13117,10 +13116,10 @@
         "LPG": 112.9,
         "U95": 210.9,
         "U98": 219.9,
-        "Premium Diesel": 255.9,
+        "Premium Diesel": 256.9,
         "U91": 193.9
       },
-      "updated": "2026-12-04T00:42:16Z",
+      "updated": "2026-12-04T07:06:13Z",
       "lat": -33.749095,
       "lng": 151.290234
     },
@@ -24497,12 +24496,12 @@
       "address": "299-303 Wardell Rd, Dulwich Hill NSW 2203",
       "state": "NSW",
       "prices": {
-        "E10": 179.5,
+        "E10": 174.5,
         "U98": 204.5,
         "Premium Diesel": 239.5,
         "U91": 179.5
       },
-      "updated": "2026-12-03T20:01:46Z",
+      "updated": "2026-12-04T07:02:24Z",
       "lat": -33.912799,
       "lng": 151.138427
     },
@@ -24796,9 +24795,10 @@
       "prices": {
         "E10": 184.9,
         "U98": 213.9,
-        "Premium Diesel": 248.9
+        "Premium Diesel": 248.9,
+        "U91": 187.9
       },
-      "updated": "2026-12-03T21:35:32Z",
+      "updated": "2026-12-04T07:08:22Z",
       "lat": -33.754151,
       "lng": 151.040615
     },
@@ -30182,6 +30182,23 @@
       "lng": 151.020279
     },
     {
+      "brand": "Shell",
+      "code": "NSW:20979",
+      "name": "OTR Worrigee",
+      "address": "78 Isa RD, Worrigee NSW 2540",
+      "state": "NSW",
+      "prices": {
+        "E10": 187.9,
+        "U95": 207.4,
+        "U98": 214.9,
+        "Premium Diesel": 245.9,
+        "U91": 189.9
+      },
+      "updated": "2026-12-04T07:02:31Z",
+      "lat": -34.903844,
+      "lng": 150.624107
+    },
+    {
       "brand": "Metro Fuel",
       "code": "NSW:20985",
       "name": "Metro Petroleum (Heddon Greta)",
@@ -33221,13 +33238,13 @@
       "address": "793 Tomago RD, Tomago NSW 2322",
       "state": "NSW",
       "prices": {
-        "Diesel": 234.5,
-        "E10": 185.5,
-        "U95": 199.5,
-        "U98": 209.5,
-        "U91": 187.5
+        "Diesel": 229.5,
+        "E10": 180.5,
+        "U95": 194.5,
+        "U98": 204.5,
+        "U91": 182.5
       },
-      "updated": "2026-12-04T05:03:45Z",
+      "updated": "2026-12-04T06:58:00Z",
       "lat": -32.821351,
       "lng": 151.699354
     },

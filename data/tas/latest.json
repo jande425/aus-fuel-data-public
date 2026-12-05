@@ -2,7 +2,7 @@
   "source": "TAS_FuelData",
   "version": 2,
   "state": "TAS",
-  "fetched_at": "2026-12-05T04:16:36Z",
+  "fetched_at": "2026-12-05T08:27:00Z",
   "station_count": 296,
   "fuel_types": [
     "E10",
@@ -42,10 +42,10 @@
       "prices": {
         "Diesel": 247.8,
         "E10": 187.9,
-        "U95": 205.9,
         "U98": 213.9,
         "Premium Diesel": 248.9,
-        "U91": 188.9
+        "U91": 188.9,
+        "U95": 205.9
       },
       "updated": "2026-12-03T21:22:18Z",
       "lat": -42.8700379,
@@ -841,13 +841,13 @@
       "address": "1-3 Hobblers Bridge Road, Launceston TAS 7250",
       "state": "TAS",
       "prices": {
-        "Diesel": 253.9,
+        "Diesel": 241.9,
         "E10": 195.9,
         "U95": 211.4,
         "U98": 218.9,
         "U91": 193.9
       },
-      "updated": "2026-12-04T23:20:21Z",
+      "updated": "2026-12-05T05:45:26Z",
       "lat": -41.441623,
       "lng": 147.162028
     },
@@ -1587,13 +1587,13 @@
       "address": "21 Wellington, LONGFORD TAS 7301",
       "state": "TAS",
       "prices": {
-        "E10": 192.9,
+        "E10": 193.9,
         "U95": 214.9,
         "U98": 224.9,
         "Premium Diesel": 248.9,
         "U91": 199.9
       },
-      "updated": "2026-12-04T19:38:33Z",
+      "updated": "2026-12-05T05:24:23Z",
       "lat": -41.589316,
       "lng": 147.120673
     },
@@ -3181,13 +3181,13 @@
       "state": "TAS",
       "prices": {
         "Diesel": 249.9,
-        "E10": 198.9,
+        "E10": 199.9,
         "U95": 219.9,
-        "U98": 224.9,
+        "U98": 225.9,
         "Premium Diesel": 252.9,
         "U91": 199.9
       },
-      "updated": "2026-12-04T19:36:37Z",
+      "updated": "2026-12-05T05:26:25Z",
       "lat": -41.1758428,
       "lng": 146.3737014
     },

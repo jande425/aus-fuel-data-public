@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-05T04:16:36Z",
+  "fetched_at": "2026-12-05T08:27:00Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1252,
+  "station_count": 1253,
   "by_state": {
     "ACT": 8,
     "NSW": 1160,
     "NT": 8,
     "QLD": 29,
     "SA": 24,
-    "VIC": 23
+    "VIC": 24
   },
   "by_brand": {
     "Exploren": 236,
@@ -32,10 +32,10 @@
     "Evie Networks": 7,
     "United": 6,
     "Everty": 4,
+    "Shell Express": 4,
     "Pearl Energy": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "Shell Express": 3,
     "EG Ampol": 3,
     "U-Go": 2,
     "Budget": 2,
@@ -11511,6 +11511,21 @@
       "lng": 142.80341229,
       "unavailable_fuels": [
         "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Shell Express",
+      "code": "VIC:SDX9E9DBp4vu67reeU00fbrxsOiGwER8DxMERw7kR0U=",
+      "name": "Shell Express Pleasant Corner",
+      "address": "1319 Sturt ST, Ballarat, 3350",
+      "state": "VIC",
+      "lat": -37.56019409390253,
+      "lng": 143.8394595121875,
+      "unavailable_fuels": [
+        "Diesel",
+        "LPG",
         "U91",
         "U98"
       ]

@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-05T18:51:22Z",
+  "fetched_at": "2026-12-05T23:12:39Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1255,
+  "station_count": 1257,
   "by_state": {
     "ACT": 8,
-    "NSW": 1160,
+    "NSW": 1161,
     "NT": 8,
     "QLD": 30,
-    "SA": 25,
+    "SA": 26,
     "VIC": 24
   },
   "by_brand": {
@@ -23,9 +23,9 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
+    "Caltex": 14,
     "Ampol": 14,
     "Shell": 14,
-    "Caltex": 13,
     "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 8,
@@ -38,6 +38,7 @@
     "Speedway": 4,
     "U-Go": 3,
     "EG Ampol": 3,
+    "Ampol Foodary": 2,
     "Budget": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -45,7 +46,6 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Freedom Fuels": 1,
     "Pacific Fuel Solutions": 1,
@@ -2231,6 +2231,15 @@
       "state": "NSW",
       "lat": -32.719967,
       "lng": 152.135661
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:2374",
+      "name": "Ampol Foodary Granville",
+      "address": "144 Parramatta Rd, GRANVILLE NSW 2142",
+      "state": "NSW",
+      "lat": -33.830266,
+      "lng": 151.010762
     },
     {
       "brand": "Ampol Foodary",
@@ -11018,6 +11027,21 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
+      ]
+    },
+    {
+      "brand": "Caltex",
+      "code": "SA:61501441",
+      "name": "Caltex Golden Grove",
+      "address": "Lot 203 The Grove Wy, SA 5125",
+      "state": "SA",
+      "lat": -34.789245,
+      "lng": 138.697576,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {

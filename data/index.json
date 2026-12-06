@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T01:05:22Z",
-  "total_stations": 7889,
+  "last_updated": "2026-12-06T03:56:08Z",
+  "total_stations": 7888,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -21,56 +21,56 @@
       "station_count": 61,
       "price_count": 260,
       "file": "act/latest.json",
-      "checksum": "225411a4",
+      "checksum": "255fdd3d",
       "size_bytes": 24902
     },
     "NSW": {
-      "station_count": 2113,
-      "price_count": 8436,
+      "station_count": 2114,
+      "price_count": 8438,
       "file": "nsw/latest.json",
-      "checksum": "1fd1ded8",
-      "size_bytes": 839408
+      "checksum": "e6e44dad",
+      "size_bytes": 839779
     },
     "NT": {
       "station_count": 207,
       "price_count": 559,
       "file": "nt/latest.json",
-      "checksum": "6613c15c",
+      "checksum": "5eaf20c4",
       "size_bytes": 78258
     },
     "QLD": {
       "station_count": 1775,
       "price_count": 6883,
       "file": "qld/latest.json",
-      "checksum": "0e6b7f5e",
+      "checksum": "069b9fab",
       "size_bytes": 701026
     },
     "SA": {
-      "station_count": 698,
-      "price_count": 2481,
+      "station_count": 699,
+      "price_count": 2485,
       "file": "sa/latest.json",
-      "checksum": "5b4db0c5",
-      "size_bytes": 270274
+      "checksum": "e1226f83",
+      "size_bytes": 270671
     },
     "TAS": {
       "station_count": 296,
       "price_count": 1434,
       "file": "tas/latest.json",
-      "checksum": "c6d1d205",
+      "checksum": "184e1cd9",
       "size_bytes": 124688
     },
     "VIC": {
-      "station_count": 1737,
-      "price_count": 7108,
+      "station_count": 1734,
+      "price_count": 7094,
       "file": "vic/latest.json",
-      "checksum": "40cadcf0",
-      "size_bytes": 779652
+      "checksum": "1d57be4b",
+      "size_bytes": 778221
     },
     "WA": {
       "station_count": 1002,
       "price_count": 3402,
       "file": "wa/latest.json",
-      "checksum": "818e4f19",
+      "checksum": "6cca7b40",
       "size_bytes": 513645
     }
   },

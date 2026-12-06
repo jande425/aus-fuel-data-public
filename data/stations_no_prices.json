@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-06T01:05:22Z",
+  "fetched_at": "2026-12-06T03:56:08Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1257,
+  "station_count": 1261,
   "by_state": {
     "ACT": 8,
-    "NSW": 1161,
+    "NSW": 1160,
     "NT": 8,
-    "QLD": 30,
-    "SA": 25,
-    "VIC": 25
+    "QLD": 33,
+    "SA": 24,
+    "VIC": 28
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,15 +18,15 @@
     "Reddy Express": 78,
     "Chargefox": 72,
     "Independent": 68,
-    "7-Eleven": 65,
-    "BP": 52,
+    "7-Eleven": 67,
+    "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 14,
-    "Shell": 14,
+    "Ampol": 15,
     "Caltex": 13,
-    "Metro Fuel": 9,
+    "Shell": 13,
+    "Metro Fuel": 11,
     "EVUp": 9,
     "Mobil": 8,
     "Evie Networks": 7,
@@ -36,9 +36,9 @@
     "Shell Express": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "U-Go": 3,
     "EG Ampol": 3,
     "Ampol Foodary": 2,
+    "U-Go": 2,
     "Budget": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -8839,15 +8839,6 @@
       "lng": 147.533716
     },
     {
-      "brand": "Shell",
-      "code": "NSW:20988",
-      "name": "Shell Urbanista (Self-serve)",
-      "address": "Lot 201 Appin RD, ST Helens Park NSW 2560",
-      "state": "NSW",
-      "lat": -34.105759,
-      "lng": 150.800577
-    },
-    {
       "brand": "Tesla",
       "code": "NSW:19422",
       "name": "Sheraton Grand Hyde Park",
@@ -10662,6 +10653,15 @@
     },
     {
       "brand": "Ampol",
+      "code": "QLD:61402855",
+      "name": "Ampol Childers",
+      "address": "107 Churchill St, QLD 4660",
+      "state": "QLD",
+      "lat": -25.232372,
+      "lng": 152.271308
+    },
+    {
+      "brand": "Ampol",
       "code": "QLD:61402302",
       "name": "Ampol John St",
       "address": "184 John Street, QLD 4650",
@@ -10765,6 +10765,24 @@
       "state": "QLD",
       "lat": -17.215901,
       "lng": 145.543411
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "QLD:61402881",
+      "name": "Metro Petroleum Gracemere",
+      "address": "19 McLaughlin St, QLD 4702",
+      "state": "QLD",
+      "lat": -23.432922960111444,
+      "lng": 150.45413245656968
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "QLD:61402419",
+      "name": "Metro Petroleum Sippy Downs",
+      "address": "1 University Way, QLD 4556",
+      "state": "QLD",
+      "lat": -26.718405187461666,
+      "lng": 153.05014772023773
     },
     {
       "brand": "Mobil",
@@ -11274,21 +11292,6 @@
       "lng": 139.597512
     },
     {
-      "brand": "U-Go",
-      "code": "SA:61501113",
-      "name": "U-Go Elizabeth Vale",
-      "address": "149 Main N Rd, SA 5112",
-      "state": "SA",
-      "lat": -34.74189059621186,
-      "lng": 138.67578913988115,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "X Convenience",
       "code": "SA:61501450",
       "name": "X Convenience Port Adelaide",
@@ -11304,6 +11307,38 @@
     },
     {
       "brand": "7-Eleven",
+      "code": "VIC:lCCBTriW2VlVcd0MJwMvOwFPi6y2VP0semd3GpnOF1o=",
+      "name": "7-Eleven Craigieburn South",
+      "address": "275-283 Hume Highway, Craigieburn, 3064",
+      "state": "VIC",
+      "lat": -37.61865748,
+      "lng": 144.94701989,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "VIC:ycQ6AnSOOUE2wrGNET75Zh0xAHQzBgX5zl+FSFzrUQA=",
+      "name": "7-Eleven Craigieburn South Inbound",
+      "address": "280 Hume Highway, Craigieburn, 3064",
+      "state": "VIC",
+      "lat": -37.61902701,
+      "lng": 144.94800392,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
       "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
       "name": "7-Eleven Hoppers Crossing Central",
       "address": "289-293 Derrimut Road, Hoppers Crossing, 3029",
@@ -11314,6 +11349,22 @@
         "Premium Diesel",
         "U91",
         "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "BP",
+      "code": "VIC:ZbUnWxsrbUmHYWnRhyphGZ3HeuL21nXku7Fu/9os6WY=",
+      "name": "BP Dorset Road",
+      "address": "477 Dorset Road, BAYSWATER, 3153",
+      "state": "VIC",
+      "lat": -37.83474495,
+      "lng": 145.28695175,
+      "unavailable_fuels": [
+        "Diesel",
+        "LPG",
+        "Premium Diesel",
+        "U91",
         "U98"
       ]
     },

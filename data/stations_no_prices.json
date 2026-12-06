@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-06T09:12:33Z",
+  "fetched_at": "2026-12-06T14:20:36Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1260,
+  "station_count": 1263,
   "by_state": {
     "ACT": 8,
-    "NSW": 1161,
+    "NSW": 1163,
     "NT": 8,
-    "QLD": 32,
+    "QLD": 33,
     "SA": 25,
     "VIC": 26
   },
@@ -18,12 +18,12 @@
     "Reddy Express": 78,
     "Chargefox": 72,
     "Independent": 69,
-    "7-Eleven": 65,
+    "7-Eleven": 66,
     "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 15,
+    "Ampol": 16,
     "Caltex": 13,
     "Shell": 13,
     "Metro Fuel": 11,
@@ -32,11 +32,11 @@
     "Evie Networks": 7,
     "United": 6,
     "Pearl Energy": 5,
+    "Ampol Foodary": 4,
     "Everty": 4,
     "Shell Express": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "Ampol Foodary": 3,
     "EG Ampol": 3,
     "U-Go": 2,
     "Budget": 2,
@@ -629,6 +629,15 @@
       "state": "NSW",
       "lat": -33.961504,
       "lng": 151.079228
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "NSW:17128",
+      "name": "7-Eleven Prairewood",
+      "address": "485-487 Smithfield Road, PRAIRIEWOOD NSW 2176",
+      "state": "NSW",
+      "lat": -33.871082,
+      "lng": 150.902893
     },
     {
       "brand": "7-Eleven",
@@ -2234,6 +2243,15 @@
     },
     {
       "brand": "Ampol Foodary",
+      "code": "NSW:18182",
+      "name": "Ampol Foodary Edmondson Park",
+      "address": "2072 Camden Valley Way, EDMONDSON PARK NSW 2174",
+      "state": "NSW",
+      "lat": -33.956672,
+      "lng": 150.86491
+    },
+    {
+      "brand": "Ampol Foodary",
       "code": "NSW:2374",
       "name": "Ampol Foodary Granville",
       "address": "144 Parramatta Rd, GRANVILLE NSW 2142",
@@ -2252,12 +2270,12 @@
     },
     {
       "brand": "Ampol Foodary",
-      "code": "NSW:17356",
-      "name": "Ampol Foodary Kyogle",
-      "address": "24-26 Summerland Way, KYOGLE NSW 2474",
+      "code": "NSW:2349",
+      "name": "Ampol Foodary Kensington",
+      "address": "211-213 Anzac Parade, KENSINGTON NSW 2033",
       "state": "NSW",
-      "lat": -28.618106,
-      "lng": 153.003848
+      "lat": -33.91465,
+      "lng": 151.225163
     },
     {
       "brand": "Ampol",
@@ -10668,6 +10686,22 @@
       "state": "QLD",
       "lat": -25.232672,
       "lng": 152.270958
+    },
+    {
+      "brand": "Ampol",
+      "code": "QLD:61402890",
+      "name": "Ampol Foodary Upper Coomera",
+      "address": "28 Coomera Grand Dr, QLD 4209",
+      "state": "QLD",
+      "lat": -27.8495443927681,
+      "lng": 153.29979779629517,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Ampol",

@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-06T05:30:01Z",
+  "fetched_at": "2026-12-06T09:12:33Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1261,
+  "station_count": 1260,
   "by_state": {
     "ACT": 8,
-    "NSW": 1160,
+    "NSW": 1161,
     "NT": 8,
-    "QLD": 33,
-    "SA": 24,
-    "VIC": 28
+    "QLD": 32,
+    "SA": 25,
+    "VIC": 26
   },
   "by_brand": {
     "Exploren": 236,
@@ -17,8 +17,8 @@
     "Independent EV": 99,
     "Reddy Express": 78,
     "Chargefox": 72,
-    "Independent": 68,
-    "7-Eleven": 67,
+    "Independent": 69,
+    "7-Eleven": 65,
     "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -30,14 +30,14 @@
     "EVUp": 9,
     "Mobil": 8,
     "Evie Networks": 7,
-    "United": 7,
+    "United": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Shell Express": 4,
     "Liberty": 4,
     "Speedway": 4,
+    "Ampol Foodary": 3,
     "EG Ampol": 3,
-    "Ampol Foodary": 2,
     "U-Go": 2,
     "Budget": 2,
     "Puma Energy": 2,
@@ -2249,6 +2249,15 @@
       "state": "NSW",
       "lat": -29.919141,
       "lng": 153.06953
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:17356",
+      "name": "Ampol Foodary Kyogle",
+      "address": "24-26 Summerland Way, KYOGLE NSW 2474",
+      "state": "NSW",
+      "lat": -28.618106,
+      "lng": 153.003848
     },
     {
       "brand": "Ampol",
@@ -10981,24 +10990,6 @@
       ]
     },
     {
-      "brand": "United",
-      "code": "QLD:61402300",
-      "name": "United Tinana",
-      "address": "211- 215 Gympie Rd, QLD 4650",
-      "state": "QLD",
-      "lat": -25.557013,
-      "lng": 152.670286,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "E85",
-        "LPG",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "QLD:61477869",
       "name": "Yarrabah Service Station",
@@ -11095,6 +11086,19 @@
       "state": "SA",
       "lat": -33.822688,
       "lng": 138.601716,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91"
+      ]
+    },
+    {
+      "brand": "Independent",
+      "code": "SA:61577297",
+      "name": "Edithburgh Deli & Newsagency",
+      "address": "32 Blanche Street, SA 5583",
+      "state": "SA",
+      "lat": -35.086505,
+      "lng": 137.745459,
       "unavailable_fuels": [
         "Diesel",
         "U91"
@@ -11302,38 +11306,6 @@
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:lCCBTriW2VlVcd0MJwMvOwFPi6y2VP0semd3GpnOF1o=",
-      "name": "7-Eleven Craigieburn South",
-      "address": "275-283 Hume Highway, Craigieburn, 3064",
-      "state": "VIC",
-      "lat": -37.61865748,
-      "lng": 144.94701989,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:ycQ6AnSOOUE2wrGNET75Zh0xAHQzBgX5zl+FSFzrUQA=",
-      "name": "7-Eleven Craigieburn South Inbound",
-      "address": "280 Hume Highway, Craigieburn, 3064",
-      "state": "VIC",
-      "lat": -37.61902701,
-      "lng": 144.94800392,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },

@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-07T01:23:04Z",
+  "fetched_at": "2026-12-07T05:53:06Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1265,
+  "station_count": 1264,
   "by_state": {
     "ACT": 8,
-    "NSW": 1165,
-    "NT": 8,
-    "QLD": 35,
+    "NSW": 1162,
+    "NT": 9,
+    "QLD": 36,
     "SA": 24,
     "VIC": 25
   },
@@ -23,22 +23,22 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
+    "Ampol": 15,
     "Shell": 14,
     "Caltex": 13,
     "Metro Fuel": 11,
     "EVUp": 9,
-    "Mobil": 9,
+    "Mobil": 8,
     "Evie Networks": 7,
     "United": 6,
     "Everty": 4,
     "Shell Express": 4,
     "EG Ampol": 4,
-    "Budget": 4,
     "Pearl Energy": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "U-Go": 2,
+    "U-Go": 3,
+    "Budget": 3,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
@@ -47,6 +47,7 @@
     "Astron": 1,
     "Ampol Foodary": 1,
     "Arko Energy": 1,
+    "Solo": 1,
     "Freedom Fuels": 1,
     "Pacific Fuel Solutions": 1,
     "X Convenience": 1,
@@ -404,15 +405,6 @@
       "state": "NSW",
       "lat": -33.907829,
       "lng": 150.865922
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "NSW:17134",
-      "name": "7-Eleven Greenacre",
-      "address": "301 Hume HWY, Greenacre NSW 2190",
-      "state": "NSW",
-      "lat": -33.905247,
-      "lng": 151.041867
     },
     {
       "brand": "7-Eleven",
@@ -3491,15 +3483,6 @@
       "state": "NSW",
       "lat": -33.880537,
       "lng": 150.948533
-    },
-    {
-      "brand": "Budget",
-      "code": "NSW:1519",
-      "name": "Budget Petrol Eastlakes",
-      "address": "102 Maloney St, Eastlakes NSW 2018",
-      "state": "NSW",
-      "lat": -33.930997,
-      "lng": 151.205569
     },
     {
       "brand": "Budget",
@@ -6749,15 +6732,6 @@
       "state": "NSW",
       "lat": -34.449934,
       "lng": 150.451961
-    },
-    {
-      "brand": "Mobil",
-      "code": "NSW:1502",
-      "name": "Mobil 1 Carlingford Car Care",
-      "address": "482 North Rocks Rd, Carlingford NSW 2118",
-      "state": "NSW",
-      "lat": -33.765073,
-      "lng": 151.057902
     },
     {
       "brand": "Independent",
@@ -10675,6 +10649,15 @@
       "lng": 134.528786
     },
     {
+      "brand": "Solo",
+      "code": "NT:08100041",
+      "name": "Solo Casuarina",
+      "address": "247 Trower Road, Cnr Dripstone Casuarina 0810, CASUARINA, 0810, NT",
+      "state": "NT",
+      "lat": -12.376822,
+      "lng": 130.882005
+    },
+    {
       "brand": "Independent",
       "code": "NT:48250198",
       "name": "Tobermorey Roadhouse",
@@ -10700,6 +10683,22 @@
       ]
     },
     {
+      "brand": "7-Eleven",
+      "code": "QLD:61402231",
+      "name": "7-Eleven Silkstone",
+      "address": "120 Blackstone Rd & South Station Rd, QLD 4304",
+      "state": "QLD",
+      "lat": -27.621151,
+      "lng": 152.787974,
+      "unavailable_fuels": [
+        "E10",
+        "LPG",
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -10720,22 +10719,6 @@
       "state": "QLD",
       "lat": -25.232672,
       "lng": 152.270958
-    },
-    {
-      "brand": "Ampol",
-      "code": "QLD:61402890",
-      "name": "Ampol Foodary Upper Coomera",
-      "address": "28 Coomera Grand Dr, QLD 4209",
-      "state": "QLD",
-      "lat": -27.8495443927681,
-      "lng": 153.29979779629517,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "Ampol",
@@ -11049,6 +11032,21 @@
       "state": "QLD",
       "lat": -18.290183,
       "lng": 143.549026
+    },
+    {
+      "brand": "U-Go",
+      "code": "QLD:61401696",
+      "name": "U-Go Mt Warren Park",
+      "address": "40-42 Rochester Drive, QLD 4207",
+      "state": "QLD",
+      "lat": -27.728179,
+      "lng": 153.208767,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "United",

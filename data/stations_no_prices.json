@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-07T18:15:58Z",
+  "fetched_at": "2026-12-07T23:56:25Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1261,
+  "station_count": 1266,
   "by_state": {
     "ACT": 8,
-    "NSW": 1161,
+    "NSW": 1165,
     "NT": 8,
-    "QLD": 34,
-    "SA": 24,
-    "VIC": 26
+    "QLD": 36,
+    "SA": 22,
+    "VIC": 27
   },
   "by_brand": {
     "Exploren": 236,
@@ -17,8 +17,8 @@
     "Independent EV": 99,
     "Reddy Express": 78,
     "Chargefox": 72,
-    "Independent": 67,
     "7-Eleven": 66,
+    "Independent": 65,
     "BP": 55,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -26,32 +26,33 @@
     "Ampol": 14,
     "Shell": 14,
     "Caltex": 13,
-    "Metro Fuel": 11,
+    "Metro Fuel": 12,
     "EVUp": 9,
     "Mobil": 8,
     "Evie Networks": 7,
-    "United": 6,
+    "United": 7,
+    "EG Ampol": 5,
     "Everty": 4,
     "Shell Express": 4,
-    "EG Ampol": 4,
     "Pearl Energy": 4,
     "Liberty": 4,
     "Speedway": 4,
     "U-Go": 3,
+    "Ampol Foodary": 3,
     "Budget": 3,
     "Puma Energy": 2,
+    "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Freedom Fuels": 1,
-    "Pacific Fuel Solutions": 1,
     "X Convenience": 1,
     "MILDURA SERVO": 1,
-    "Texan Petroleum": 1
+    "Texan Petroleum": 1,
+    "Endeavour Energy Fuels": 1
   },
   "stations": [
     {
@@ -2225,12 +2226,30 @@
     },
     {
       "brand": "Ampol Foodary",
+      "code": "NSW:18340",
+      "name": "Ampol Foodary Coolongolook",
+      "address": "Corner Pacific Highway and Midge Street, Coolongolook NSW 2423",
+      "state": "NSW",
+      "lat": -32.216448,
+      "lng": 152.322777
+    },
+    {
+      "brand": "Ampol Foodary",
       "code": "NSW:20046",
       "name": "Ampol Foodary Halfway Creek",
       "address": "50 Kungala RD, Halfway Creek NSW 2460",
       "state": "NSW",
       "lat": -29.919141,
       "lng": 153.06953
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:18284",
+      "name": "Ampol Foodary Merimbula",
+      "address": "19-25 Merimbula DR, Merimbula NSW 2548",
+      "state": "NSW",
+      "lat": -36.887578,
+      "lng": 149.908918
     },
     {
       "brand": "Ampol",
@@ -6608,6 +6627,15 @@
     },
     {
       "brand": "Metro Fuel",
+      "code": "NSW:20993",
+      "name": "Metro Petroleum Goulburn",
+      "address": "62 Clinton ST, Goulburn NSW 2580",
+      "state": "NSW",
+      "lat": -34.75757,
+      "lng": 149.714006
+    },
+    {
+      "brand": "Metro Fuel",
       "code": "NSW:20031",
       "name": "Metro Petroleum Redhead",
       "address": "100 Collier ST, Redhead NSW 2290",
@@ -10091,6 +10119,15 @@
     },
     {
       "brand": "U-Go",
+      "code": "NSW:17147",
+      "name": "U-Go Baulkham Hills (Unmanned)",
+      "address": "117 Seven Hills Rd, BAULKHAM HILLS NSW 2153",
+      "state": "NSW",
+      "lat": -33.761395,
+      "lng": 150.975073
+    },
+    {
+      "brand": "U-Go",
       "code": "NSW:17322",
       "name": "U-Go Raymond Terrace (Unmanned)",
       "address": "136-138 Adelaide ST, Raymond Terrace NSW 2324",
@@ -10902,6 +10939,18 @@
       "lng": 151.225169
     },
     {
+      "brand": "Pacific Fuel Solutions",
+      "code": "QLD:61477985",
+      "name": "Pacific Fuel Solutions Thabeban",
+      "address": "38 Charlie Triggs Cres, QLD 4670",
+      "state": "QLD",
+      "lat": -24.90499462704451,
+      "lng": 152.3483697613075,
+      "unavailable_fuels": [
+        "Diesel"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "QLD:61478300",
       "name": "Peachester Fuel & General Store",
@@ -11022,6 +11071,22 @@
       ]
     },
     {
+      "brand": "United",
+      "code": "QLD:61402867",
+      "name": "United Etonvale",
+      "address": "13649 New England Hwy, QLD 4358",
+      "state": "QLD",
+      "lat": -27.715008,
+      "lng": 151.911645,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "LPG",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "QLD:61477869",
       "name": "Yarrabah Service Station",
@@ -11112,19 +11177,6 @@
     },
     {
       "brand": "Independent",
-      "code": "SA:61577297",
-      "name": "Edithburgh Deli & Newsagency",
-      "address": "32 Blanche Street, SA 5583",
-      "state": "SA",
-      "lat": -35.086505,
-      "lng": 137.745459,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91"
-      ]
-    },
-    {
-      "brand": "Independent",
       "code": "SA:61577292",
       "name": "Emmetts Parndana",
       "address": "62 Wedgewood Road, SA 5220",
@@ -11182,21 +11234,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Independent",
-      "code": "SA:61501260",
-      "name": "Leroys Kensington Park",
-      "address": "382 Magill Rd, SA 5068",
-      "state": "SA",
-      "lat": -34.914374793251525,
-      "lng": 138.65649714821575,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95",
-        "U98"
       ]
     },
     {
@@ -11475,6 +11512,34 @@
       ]
     },
     {
+      "brand": "EG Ampol",
+      "code": "VIC:DLUKr/YDtDMaEPkNOTmRy4D3Re4QA25664l+tcQDnQ4=",
+      "name": "EG Ampol Lakes Entrance",
+      "address": "371 The Esplanade, Lakes Entrance, 3909",
+      "state": "VIC",
+      "lat": -37.87974260615437,
+      "lng": 147.98632156123372,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95"
+      ]
+    },
+    {
+      "brand": "Endeavour Energy Fuels",
+      "code": "VIC:CpRoNfOq1TfWOIQD7eCRP4HcMTfNMto0//VgBmGppgk=",
+      "name": "Endeavour Camperdown",
+      "address": "04 Thornton Street, Camperdown, 3260",
+      "state": "VIC",
+      "lat": -38.22824303,
+      "lng": 143.1468385,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "VIC:cpaeNjrUj+sNmDLLeUBBIWO2PQhTfnzbTctRUUw7EVA=",
       "name": "Food Plus Fuel",
@@ -11669,21 +11734,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "VIC:rLIVsaVU98Jc1YWX1zh6IXpiGo3iOuDpDp18c0DlYV0=",
-      "name": "U-Go Sandown",
-      "address": "754-768 Princes Highway, Springvale, 3171",
-      "state": "VIC",
-      "lat": -37.94125298682813,
-      "lng": 145.16679342589447,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },

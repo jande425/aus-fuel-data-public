@@ -2,7 +2,7 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-12-08T16:36:54Z",
+  "fetched_at": "2026-12-08T19:04:42Z",
   "station_count": 61,
   "fuel_types": [
     "E10",
@@ -23,7 +23,6 @@
       "state": "ACT",
       "prices": {
         "E10": 201.5,
-        "U98": 228.5,
         "Premium Diesel": 259.5,
         "U91": 203.5
       },
@@ -819,13 +818,13 @@
       "address": "Garage 116 Lysaght ST, Mitchell ACT 2911",
       "state": "ACT",
       "prices": {
-        "Diesel": 263.9,
+        "Diesel": 257.9,
         "LPG": 127.9,
-        "U98": 234.9,
-        "Premium Diesel": 265.9,
-        "U91": 207.9
+        "U98": 227.9,
+        "Premium Diesel": 259.9,
+        "U91": 203.9
       },
-      "updated": "2026-12-04T18:25:52Z",
+      "updated": "2026-12-08T18:34:53Z",
       "lat": -35.215024,
       "lng": 149.139903
     },
@@ -982,12 +981,12 @@
       "address": "Mobil Outlet 15 Barrier ST, Fyshwick ACT 2609",
       "state": "ACT",
       "prices": {
-        "E10": 190.9,
-        "U98": 214.9,
-        "Premium Diesel": 232.7,
-        "U91": 192.9
+        "E10": 195.9,
+        "U98": 219.9,
+        "Premium Diesel": 237.7,
+        "U91": 197.9
       },
-      "updated": "2026-12-08T08:12:54Z",
+      "updated": "2026-12-08T18:02:06Z",
       "lat": -35.329111,
       "lng": 149.172604
     },

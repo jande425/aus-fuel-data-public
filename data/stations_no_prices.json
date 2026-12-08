@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-08T03:29:18Z",
+  "fetched_at": "2026-12-08T06:15:32Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1266,
+  "station_count": 1264,
   "by_state": {
     "ACT": 8,
-    "NSW": 1164,
+    "NSW": 1165,
     "NT": 8,
-    "QLD": 37,
+    "QLD": 34,
     "SA": 24,
     "VIC": 25
   },
@@ -17,8 +17,8 @@
     "Independent EV": 99,
     "Reddy Express": 78,
     "Chargefox": 72,
-    "7-Eleven": 66,
-    "Independent": 65,
+    "Independent": 66,
+    "7-Eleven": 65,
     "BP": 55,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -37,11 +37,10 @@
     "Pearl Energy": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "U-Go": 3,
     "Ampol Foodary": 3,
     "Budget": 3,
+    "U-Go": 2,
     "Puma Energy": 2,
-    "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
     "Transwest Fuels": 1,
@@ -49,6 +48,7 @@
     "Astron": 1,
     "Arko Energy": 1,
     "Freedom Fuels": 1,
+    "Pacific Fuel Solutions": 1,
     "X Convenience": 1,
     "On the Run": 1,
     "MILDURA SERVO": 1,
@@ -5157,6 +5157,15 @@
       "state": "NSW",
       "lat": -33.875181,
       "lng": 151.199863
+    },
+    {
+      "brand": "Independent",
+      "code": "NSW:2074",
+      "name": "Independent Dalmeny",
+      "address": "69 Mort Avenue, Dalmeny NSW 2546",
+      "state": "NSW",
+      "lat": -36.164621,
+      "lng": 150.125813
     },
     {
       "brand": "Independent",
@@ -10677,22 +10686,6 @@
     },
     {
       "brand": "7-Eleven",
-      "code": "QLD:61477786",
-      "name": "7-Eleven Kallangur",
-      "address": "1 Ferrier Street, QLD 4503",
-      "state": "QLD",
-      "lat": -27.251764,
-      "lng": 152.991435,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
       "code": "QLD:61402231",
       "name": "7-Eleven Silkstone",
       "address": "120 Blackstone Rd & South Station Rd, QLD 4304",
@@ -10930,18 +10923,6 @@
       "lng": 151.225169
     },
     {
-      "brand": "Pacific Fuel Solutions",
-      "code": "QLD:61477985",
-      "name": "Pacific Fuel Solutions Thabeban",
-      "address": "38 Charlie Triggs Cres, QLD 4670",
-      "state": "QLD",
-      "lat": -24.90499462704451,
-      "lng": 152.3483697613075,
-      "unavailable_fuels": [
-        "Diesel"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "QLD:61478300",
       "name": "Peachester Fuel & General Store",
@@ -11044,22 +11025,6 @@
       "state": "QLD",
       "lat": -18.290183,
       "lng": 143.549026
-    },
-    {
-      "brand": "U-Go",
-      "code": "QLD:61401206",
-      "name": "U-Go Park Ridge",
-      "address": "3726-3730 Mt Lindesay Hwy, QLD 4125",
-      "state": "QLD",
-      "lat": -27.696645,
-      "lng": 153.038101,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "United",

@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-09T05:17:00Z",
+  "fetched_at": "2026-12-09T13:16:12Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1262,
+  "station_count": 1256,
   "by_state": {
     "ACT": 8,
-    "NSW": 1162,
+    "NSW": 1161,
     "NT": 8,
     "QLD": 33,
-    "SA": 25,
-    "VIC": 26
+    "SA": 21,
+    "VIC": 25
   },
   "by_brand": {
     "Exploren": 236,
@@ -23,9 +23,9 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
     "Shell": 15,
-    "Caltex": 14,
+    "Ampol": 14,
+    "Caltex": 13,
     "Metro Fuel": 11,
     "EVUp": 9,
     "Mobil": 8,
@@ -49,11 +49,8 @@
     "Arko Energy": 1,
     "Freedom Fuels": 1,
     "Pacific Fuel Solutions": 1,
-    "X Convenience": 1,
-    "On the Run": 1,
     "MILDURA SERVO": 1,
-    "Texan Petroleum": 1,
-    "Bowser Bean": 1
+    "Texan Petroleum": 1
   },
   "stations": [
     {
@@ -2242,15 +2239,6 @@
       "state": "NSW",
       "lat": -30.205971,
       "lng": 151.675722
-    },
-    {
-      "brand": "Ampol",
-      "code": "NSW:1075",
-      "name": "Ampol Nemingha",
-      "address": "428 Armidale Road, NEMINGHA NSW 2340",
-      "state": "NSW",
-      "lat": -31.122698,
-      "lng": 150.975591
     },
     {
       "brand": "Ampol",
@@ -11023,19 +11011,6 @@
       "lng": 145.871647
     },
     {
-      "brand": "Ampol",
-      "code": "SA:61577210",
-      "name": "Ampol Mount Gambier East Diesel Stop",
-      "address": "Rear 190 Jubilee Highway East, SA 5290",
-      "state": "SA",
-      "lat": -37.840097,
-      "lng": 140.814058,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel"
-      ]
-    },
-    {
       "brand": "BP",
       "code": "SA:61501499",
       "name": "BP Goolwa",
@@ -11061,21 +11036,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Caltex",
-      "code": "SA:61501050",
-      "name": "Caltex Windsor Gardens",
-      "address": "526 North East Rd & Sudholz Rd, SA 5087",
-      "state": "SA",
-      "lat": -34.857743,
-      "lng": 138.655199,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
       ]
     },
     {
@@ -11227,21 +11187,6 @@
       ]
     },
     {
-      "brand": "On the Run",
-      "code": "SA:61501680",
-      "name": "OTR Millicent",
-      "address": "80 Mt Gambier Rd, SA 5280",
-      "state": "SA",
-      "lat": -37.604934,
-      "lng": 140.360231,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "SA:61577334",
       "name": "One Tree Hill General Store and Dinner",
@@ -11320,20 +11265,6 @@
       "state": "SA",
       "lat": -34.568126,
       "lng": 139.597512
-    },
-    {
-      "brand": "X Convenience",
-      "code": "SA:61501450",
-      "name": "X Convenience Port Adelaide",
-      "address": "Lot 12 Grand Junction Road, SA 5015",
-      "state": "SA",
-      "lat": -34.852745,
-      "lng": 138.504511,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
     },
     {
       "brand": "7-Eleven",
@@ -11631,22 +11562,6 @@
       "lng": 145.26602929713368,
       "unavailable_fuels": [
         "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Bowser Bean",
-      "code": "VIC:di2kyfWrhitYv8Gi09Ig95t1RcB1bcDm3M2npAAFpQ8=",
-      "name": "Shell Violet Town",
-      "address": "2 Cowslip  Street, Violet Town, 3669",
-      "state": "VIC",
-      "lat": -36.63891658,
-      "lng": 145.72210567,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "LPG",
         "U91",
         "U98"
       ]

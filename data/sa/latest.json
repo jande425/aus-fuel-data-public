@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-09T02:32:37Z",
-  "station_count": 700,
+  "fetched_at": "2026-12-09T05:17:00Z",
+  "station_count": 699,
   "fuel_types": [
     "E10",
     "U91",
@@ -333,9 +333,9 @@
         "U91": 181.0,
         "U95": 197.9,
         "U98": 201.8,
-        "Premium Diesel": 231.4
+        "Premium Diesel": 232.9
       },
-      "updated": "2026-12-08T22:22:10Z",
+      "updated": "2026-12-09T03:27:07Z",
       "lat": -34.876228,
       "lng": 138.619101
     },
@@ -405,24 +405,6 @@
       "lng": 138.644999
     },
     {
-      "brand": "Caltex",
-      "code": "SA:61501050",
-      "name": "Caltex Windsor Gardens",
-      "address": "526 North East Rd & Sudholz Rd, SA 5087",
-      "state": "SA",
-      "prices": {
-        "U91": 179.9,
-        "U98": 202.9,
-        "Premium Diesel": 230.9
-      },
-      "updated": "2026-12-08T04:12:39Z",
-      "lat": -34.857743,
-      "lng": 138.655199,
-      "unavailable_fuels": [
-        "U95"
-      ]
-    },
-    {
       "brand": "On the Run",
       "code": "SA:61501056",
       "name": "OTR Newton",
@@ -484,14 +466,12 @@
       "prices": {
         "U91": 179.9,
         "U95": 196.9,
-        "U98": 202.9
+        "U98": 202.9,
+        "Premium Diesel": 224.9
       },
-      "updated": "2026-12-07T05:22:44Z",
+      "updated": "2026-12-09T04:23:41Z",
       "lat": -34.888625,
-      "lng": 138.673655,
-      "unavailable_fuels": [
-        "Premium Diesel"
-      ]
+      "lng": 138.673655
     },
     {
       "brand": "AM/PM",
@@ -757,12 +737,12 @@
       "address": "1003 North East Rd & Montague Rd, SA 5092",
       "state": "SA",
       "prices": {
-        "U91": 182.9,
-        "U95": 198.4,
-        "U98": 202.9,
-        "Premium Diesel": 239.4
+        "U91": 183.4,
+        "U95": 197.9,
+        "U98": 203.4,
+        "Premium Diesel": 239.9
       },
-      "updated": "2026-12-08T22:27:10Z",
+      "updated": "2026-12-09T04:12:07Z",
       "lat": -34.828314,
       "lng": 138.692099
     },
@@ -1106,14 +1086,12 @@
       "prices": {
         "U91": 177.5,
         "U95": 194.5,
-        "U98": 200.5
+        "U98": 200.5,
+        "Premium Diesel": 225.9
       },
-      "updated": "2026-12-08T03:02:09Z",
+      "updated": "2026-12-09T04:47:07Z",
       "lat": -34.77163309445199,
-      "lng": 138.6325431226845,
-      "unavailable_fuels": [
-        "Premium Diesel"
-      ]
+      "lng": 138.6325431226845
     },
     {
       "brand": "On the Run",
@@ -1630,12 +1608,12 @@
       "address": "Findon Rd & Grange Rd, SA 5023",
       "state": "SA",
       "prices": {
-        "U91": 188.9,
-        "U95": 205.9,
-        "U98": 213.9,
+        "U91": 184.9,
+        "U95": 201.9,
+        "U98": 209.9,
         "Premium Diesel": 243.9
       },
-      "updated": "2026-12-06T00:46:43Z",
+      "updated": "2026-12-09T04:47:10Z",
       "lat": -34.905093,
       "lng": 138.532671
     },
@@ -1693,12 +1671,12 @@
       "address": "522 Port Rd, SA 5007",
       "state": "SA",
       "prices": {
-        "U91": 188.9,
-        "U95": 206.4,
-        "U98": 211.9,
+        "U91": 182.9,
+        "U95": 200.4,
+        "U98": 205.9,
         "Premium Diesel": 245.9
       },
-      "updated": "2026-11-30T08:00:36Z",
+      "updated": "2026-12-09T04:30:35Z",
       "lat": -34.896246,
       "lng": 138.557849,
       "unavailable_fuels": [
@@ -1712,12 +1690,12 @@
       "address": "563 Port Rd, SA 5008",
       "state": "SA",
       "prices": {
-        "U91": 188.9,
-        "U95": 206.4,
-        "U98": 211.9,
+        "U91": 182.9,
+        "U95": 200.4,
+        "U98": 205.9,
         "Premium Diesel": 243.9
       },
-      "updated": "2026-11-30T07:35:22Z",
+      "updated": "2026-12-09T04:05:21Z",
       "lat": -34.89351621470617,
       "lng": 138.555170682209,
       "unavailable_fuels": [
@@ -2217,11 +2195,11 @@
       "address": "465 Glynburn Rd & Knightsbridge Rd, SA 5066",
       "state": "SA",
       "prices": {
-        "U91": 195.9,
-        "U98": 218.9,
-        "Premium Diesel": 256.9
+        "U91": 189.9,
+        "U98": 212.9,
+        "Premium Diesel": 249.9
       },
-      "updated": "2026-12-01T05:20:23Z",
+      "updated": "2026-12-09T03:45:24Z",
       "lat": -34.933263,
       "lng": 138.659332,
       "unavailable_fuels": [
@@ -2317,13 +2295,13 @@
       "address": "411 Glen Osmond Rd, SA 5064",
       "state": "SA",
       "prices": {
-        "U91": 189.9,
+        "U91": 183.9,
         "LPG": 104.4,
-        "U95": 207.4,
-        "U98": 212.9,
-        "Premium Diesel": 254.9
+        "U95": 201.4,
+        "U98": 206.9,
+        "Premium Diesel": 248.9
       },
-      "updated": "2026-11-27T02:50:20Z",
+      "updated": "2026-12-09T03:50:23Z",
       "lat": -34.962802,
       "lng": 138.643957
     },
@@ -2669,12 +2647,12 @@
       "address": "1A Woodville Rd, SA 5011",
       "state": "SA",
       "prices": {
-        "U91": 189.9,
-        "U95": 207.4,
-        "U98": 212.9,
+        "U91": 183.9,
+        "U95": 201.4,
+        "U98": 206.9,
         "Premium Diesel": 245.9
       },
-      "updated": "2026-12-06T00:20:21Z",
+      "updated": "2026-12-09T04:05:21Z",
       "lat": -34.8847512102332,
       "lng": 138.53144012516594
     },
@@ -2953,7 +2931,7 @@
         "U98": 206.9,
         "Premium Diesel": 237.9
       },
-      "updated": "2026-12-09T02:25:18Z",
+      "updated": "2026-12-09T05:10:18Z",
       "lat": -34.848907,
       "lng": 138.570275
     },
@@ -3189,12 +3167,12 @@
       "address": "664-668 South Rd, SA 5013",
       "state": "SA",
       "prices": {
-        "U91": 191.9,
+        "U91": 188.9,
         "Diesel": 234.8,
-        "U95": 208.9,
-        "U98": 214.9
+        "U95": 205.9,
+        "U98": 211.9
       },
-      "updated": "2026-12-08T12:57:10Z",
+      "updated": "2026-12-09T04:42:07Z",
       "lat": -34.846977,
       "lng": 138.564169
     },
@@ -3276,11 +3254,11 @@
       "address": "32 Dukes Highway, SA 5267",
       "state": "SA",
       "prices": {
-        "U91": 201.9,
-        "Diesel": 235.9,
-        "U98": 226.9
+        "U91": 199.9,
+        "Diesel": 233.9,
+        "U98": 225.9
       },
-      "updated": "2026-12-03T06:40:49Z",
+      "updated": "2026-12-09T03:13:22Z",
       "lat": -36.092683,
       "lng": 140.349225
     },
@@ -3518,9 +3496,9 @@
         "U91": 187.9,
         "U95": 203.9,
         "U98": 210.9,
-        "Premium Diesel": 245.9
+        "Premium Diesel": 248.9
       },
-      "updated": "2026-12-07T23:18:12Z",
+      "updated": "2026-12-09T02:35:13Z",
       "lat": -34.789245,
       "lng": 138.697576
     },
@@ -4026,9 +4004,9 @@
       "address": "99 Old Tarcoola Rd, SA 5700",
       "state": "SA",
       "prices": {
-        "Diesel": 239.5
+        "Diesel": 237.5
       },
-      "updated": "2026-12-04T02:08:07Z",
+      "updated": "2026-12-09T03:13:22Z",
       "lat": -32.47069784548801,
       "lng": 137.73773572988125
     },
@@ -4511,12 +4489,12 @@
       "address": "Aeolian Dr, SA 5125",
       "state": "SA",
       "prices": {
-        "U91": 190.9,
-        "U95": 207.9,
-        "U98": 213.9,
-        "Premium Diesel": 249.9
+        "U91": 187.9,
+        "U95": 204.9,
+        "U98": 210.9,
+        "Premium Diesel": 250.9
       },
-      "updated": "2026-12-09T02:02:07Z",
+      "updated": "2026-12-09T03:32:10Z",
       "lat": -34.789291,
       "lng": 138.695197
     },
@@ -5319,12 +5297,14 @@
         "U91": 183.9,
         "Diesel": 255.4,
         "U98": 208.9,
-        "E10": 181.9,
         "Premium Diesel": 257.4
       },
-      "updated": "2026-12-08T20:58:30Z",
+      "updated": "2026-12-09T03:05:20Z",
       "lat": -35.53867770525654,
-      "lng": 138.6382512711639
+      "lng": 138.6382512711639,
+      "unavailable_fuels": [
+        "E10"
+      ]
     },
     {
       "brand": "Perrys",
@@ -5433,7 +5413,7 @@
         "U98": 215.9,
         "Premium Diesel": 242.9
       },
-      "updated": "2026-12-09T02:25:18Z",
+      "updated": "2026-12-09T05:10:18Z",
       "lat": -32.508998,
       "lng": 137.796545
     },
@@ -5950,15 +5930,13 @@
       "address": "1 Barwell St, SA 5374",
       "state": "SA",
       "prices": {
-        "U91": 199.0,
+        "U91": 205.0,
+        "Diesel": 245.0,
         "U98": 221.0
       },
-      "updated": "2026-12-02T02:58:40Z",
+      "updated": "2026-12-09T03:57:33Z",
       "lat": -34.172557,
-      "lng": 139.083574,
-      "unavailable_fuels": [
-        "Diesel"
-      ]
+      "lng": 139.083574
     },
     {
       "brand": "Mobil",
@@ -6059,12 +6037,12 @@
       "address": "610-612 South Rd, SA 5010",
       "state": "SA",
       "prices": {
-        "U91": 186.9,
-        "U95": 204.4,
-        "U98": 209.9,
-        "Premium Diesel": 244.9
+        "U91": 181.9,
+        "U95": 199.4,
+        "U98": 204.9,
+        "Premium Diesel": 239.9
       },
-      "updated": "2026-12-06T00:20:21Z",
+      "updated": "2026-12-09T03:35:20Z",
       "lat": -34.855772,
       "lng": 138.564832,
       "unavailable_fuels": [
@@ -7784,12 +7762,12 @@
       "address": "392 Churchill Road, SA 5084",
       "state": "SA",
       "prices": {
-        "U91": 186.9,
-        "U95": 203.9,
-        "U98": 209.9,
+        "U91": 183.9,
+        "U95": 200.9,
+        "U98": 206.9,
         "Premium Diesel": 235.9
       },
-      "updated": "2026-12-09T00:22:10Z",
+      "updated": "2026-12-09T04:29:44Z",
       "lat": -34.86465198796067,
       "lng": 138.58312848005534
     },
@@ -7831,10 +7809,10 @@
       "address": "2-8 Railway Terrace, SA 5631",
       "state": "SA",
       "prices": {
-        "U91": 217.0,
-        "Diesel": 258.0
+        "U91": 214.0,
+        "Diesel": 253.0
       },
-      "updated": "2026-12-04T06:12:18Z",
+      "updated": "2026-12-09T03:23:41Z",
       "lat": -34.26126951423701,
       "lng": 135.72903568589646
     },
@@ -8032,10 +8010,10 @@
       "address": "1 Beerworth Avenue, SA 5600",
       "state": "SA",
       "prices": {
-        "U91": 212.9,
-        "Diesel": 258.9
+        "U91": 209.4,
+        "Diesel": 253.4
       },
-      "updated": "2026-12-08T21:17:48Z",
+      "updated": "2026-12-09T02:57:14Z",
       "lat": -33.022515,
       "lng": 137.565206
     },
@@ -8419,7 +8397,7 @@
         "U98": 201.0,
         "Premium Diesel": 229.4
       },
-      "updated": "2026-12-09T02:22:07Z",
+      "updated": "2026-12-09T04:12:08Z",
       "lat": -34.854245,
       "lng": 138.662346
     },
@@ -9396,9 +9374,9 @@
       "address": "364 Renmark Avenue, SA 5341",
       "state": "SA",
       "prices": {
-        "Diesel": 252.9
+        "Diesel": 249.9
       },
-      "updated": "2026-12-04T02:08:07Z",
+      "updated": "2026-12-09T03:13:22Z",
       "lat": -34.185411,
       "lng": 140.732525
     },
@@ -9495,10 +9473,10 @@
       "address": "4 Gill Street, SA 5604",
       "state": "SA",
       "prices": {
-        "U91": 199.0,
-        "Diesel": 244.0
+        "U91": 204.0,
+        "Diesel": 246.0
       },
-      "updated": "2026-12-03T20:08:02Z",
+      "updated": "2026-12-09T03:05:08Z",
       "lat": -34.117667,
       "lng": 136.347566
     },
@@ -9874,10 +9852,10 @@
       "address": "323 Ral Ral Avenue, SA 5341",
       "state": "SA",
       "prices": {
-        "U91": 219.9,
-        "Diesel": 262.9
+        "U91": 217.9,
+        "Diesel": 260.9
       },
-      "updated": "2026-11-27T04:59:07Z",
+      "updated": "2026-12-09T03:19:27Z",
       "lat": -34.150039,
       "lng": 140.727308
     },
@@ -10289,17 +10267,15 @@
       "prices": {
         "U91": 175.5,
         "Diesel": 226.9,
+        "LPG": 99.9,
         "U95": 189.5,
         "U98": 198.5,
         "E10": 171.5,
         "Premium Diesel": 228.9
       },
-      "updated": "2026-12-07T21:00:09Z",
+      "updated": "2026-12-09T02:55:10Z",
       "lat": -34.75075838835483,
-      "lng": 138.6567932539673,
-      "unavailable_fuels": [
-        "LPG"
-      ]
+      "lng": 138.6567932539673
     },
     {
       "brand": "Perrys",
@@ -10812,12 +10788,12 @@
       "address": "91 Tapleys Hill Road, SA 5014",
       "state": "SA",
       "prices": {
-        "U91": 183.9,
-        "U95": 201.4,
-        "U98": 206.9,
-        "Premium Diesel": 241.9
+        "U91": 179.9,
+        "U95": 197.4,
+        "U98": 202.9,
+        "Premium Diesel": 237.9
       },
-      "updated": "2026-12-06T00:15:23Z",
+      "updated": "2026-12-09T04:30:35Z",
       "lat": -34.87435399514424,
       "lng": 138.51255368313528
     },

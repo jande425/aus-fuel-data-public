@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-09T02:32:37Z",
+  "fetched_at": "2026-12-09T05:17:00Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1265,
+  "station_count": 1262,
   "by_state": {
     "ACT": 8,
-    "NSW": 1164,
-    "NT": 9,
-    "QLD": 36,
-    "SA": 24,
-    "VIC": 24
+    "NSW": 1162,
+    "NT": 8,
+    "QLD": 33,
+    "SA": 25,
+    "VIC": 26
   },
   "by_brand": {
     "Exploren": 236,
@@ -19,25 +19,25 @@
     "Chargefox": 72,
     "Independent": 65,
     "7-Eleven": 65,
-    "BP": 56,
+    "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 17,
+    "Ampol": 16,
     "Shell": 15,
-    "Caltex": 13,
+    "Caltex": 14,
     "Metro Fuel": 11,
     "EVUp": 9,
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
-    "U-Go": 4,
     "Everty": 4,
     "Shell Express": 4,
     "EG Ampol": 4,
     "Pearl Energy": 4,
     "Liberty": 4,
     "Speedway": 4,
+    "U-Go": 3,
     "Budget": 3,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -52,7 +52,8 @@
     "X Convenience": 1,
     "On the Run": 1,
     "MILDURA SERVO": 1,
-    "Texan Petroleum": 1
+    "Texan Petroleum": 1,
+    "Bowser Bean": 1
   },
   "stations": [
     {
@@ -2748,30 +2749,12 @@
     },
     {
       "brand": "BP",
-      "code": "NSW:340",
-      "name": "BP Ozigo",
-      "address": "Corner Ewingsdale Rd and, Bayshore Dr, Byron Bay NSW 2481",
-      "state": "NSW",
-      "lat": -28.63715,
-      "lng": 153.58148
-    },
-    {
-      "brand": "BP",
       "code": "NSW:375",
       "name": "BP Penrith",
       "address": "Cnr Castlereagh & Coreen Ave, Penrith NSW 2750",
       "state": "NSW",
       "lat": -33.743757,
       "lng": 150.692323
-    },
-    {
-      "brand": "BP",
-      "code": "NSW:20961",
-      "name": "BP Port Macquarie",
-      "address": "Cnr Pacific &, Oxley Hwy Port Macquarie NSW 2444",
-      "state": "NSW",
-      "lat": -31.463348,
-      "lng": 152.821536
     },
     {
       "brand": "BP",
@@ -4332,12 +4315,12 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:562",
-      "name": "EG Ampol Moorebank",
-      "address": "Cnr Dredge & Stockton Avenue, Moorebank NSW 2170",
+      "code": "NSW:516",
+      "name": "EG Ampol Kempsey",
+      "address": "77 Smith Street, Kempsey NSW 2440",
       "state": "NSW",
-      "lat": -33.931329,
-      "lng": 150.948838
+      "lat": -31.077739,
+      "lng": 152.843013
     },
     {
       "brand": "EG Ampol",
@@ -10604,15 +10587,6 @@
       "lng": 150.946945
     },
     {
-      "brand": "BP",
-      "code": "NT:08700158",
-      "name": "BP Alice Springs Truckstop",
-      "address": "44a (North) Stuart Hwy, ALICE SPRINGS, 0870, NT",
-      "state": "NT",
-      "lat": -23.693574,
-      "lng": 133.878276
-    },
-    {
       "brand": "Puma Energy",
       "code": "NT:08220174",
       "name": "Daly River Inn",
@@ -10685,22 +10659,6 @@
       "lng": 137.973541
     },
     {
-      "brand": "7-Eleven",
-      "code": "QLD:61477928",
-      "name": "7-Eleven Caboolture East",
-      "address": "103-107 Lower King Street, QLD 4510",
-      "state": "QLD",
-      "lat": -27.086517,
-      "lng": 152.965723,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -10739,19 +10697,6 @@
       "state": "QLD",
       "lat": -27.790458,
       "lng": 151.411238
-    },
-    {
-      "brand": "Ampol",
-      "code": "QLD:61402873",
-      "name": "Ampol Parkinson Diesel Stop",
-      "address": "49 Resource Street, QLD 4115",
-      "state": "QLD",
-      "lat": -27.656947,
-      "lng": 153.033884,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel"
-      ]
     },
     {
       "brand": "BP",
@@ -11053,22 +10998,6 @@
       "lng": 143.549026
     },
     {
-      "brand": "U-Go",
-      "code": "QLD:61401206",
-      "name": "U-Go Park Ridge",
-      "address": "3726-3730 Mt Lindesay Hwy, QLD 4125",
-      "state": "QLD",
-      "lat": -27.696645,
-      "lng": 153.038101,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11132,6 +11061,21 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
+      ]
+    },
+    {
+      "brand": "Caltex",
+      "code": "SA:61501050",
+      "name": "Caltex Windsor Gardens",
+      "address": "526 North East Rd & Sudholz Rd, SA 5087",
+      "state": "SA",
+      "lat": -34.857743,
+      "lng": 138.655199,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {
@@ -11407,6 +11351,22 @@
       ]
     },
     {
+      "brand": "7-Eleven",
+      "code": "VIC:Q+88llD+P8JT0NH0KK4rlGgteMFASPaYuOSkKm5htkk=",
+      "name": "7-Eleven Pakenham",
+      "address": "1280 Koo Wee Rup Road, Pakenham, 3810",
+      "state": "VIC",
+      "lat": -38.08529755,
+      "lng": 145.49146362,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "VIC:mCLy5LVa9a0SixEFe/OR+X+ByeAARLmlUYE3eNnzwMs=",
       "name": "Birchip Motel & Caravan Park",
@@ -11671,6 +11631,22 @@
       "lng": 145.26602929713368,
       "unavailable_fuels": [
         "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Bowser Bean",
+      "code": "VIC:di2kyfWrhitYv8Gi09Ig95t1RcB1bcDm3M2npAAFpQ8=",
+      "name": "Shell Violet Town",
+      "address": "2 Cowslip  Street, Violet Town, 3669",
+      "state": "VIC",
+      "lat": -36.63891658,
+      "lng": 145.72210567,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "LPG",
         "U91",
         "U98"
       ]

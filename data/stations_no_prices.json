@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-09T00:14:06Z",
+  "fetched_at": "2026-12-09T02:32:37Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1264,
+  "station_count": 1265,
   "by_state": {
     "ACT": 8,
     "NSW": 1164,
     "NT": 9,
-    "QLD": 35,
+    "QLD": 36,
     "SA": 24,
     "VIC": 24
   },
@@ -15,11 +15,11 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 99,
-    "Reddy Express": 78,
+    "Reddy Express": 77,
     "Chargefox": 72,
     "Independent": 65,
     "7-Eleven": 65,
-    "BP": 55,
+    "BP": 56,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -30,7 +30,7 @@
     "EVUp": 9,
     "Mobil": 8,
     "Evie Networks": 7,
-    "United": 6,
+    "United": 7,
     "U-Go": 4,
     "Everty": 4,
     "Shell Express": 4,
@@ -4332,6 +4332,15 @@
     },
     {
       "brand": "EG Ampol",
+      "code": "NSW:562",
+      "name": "EG Ampol Moorebank",
+      "address": "Cnr Dredge & Stockton Avenue, Moorebank NSW 2170",
+      "state": "NSW",
+      "lat": -33.931329,
+      "lng": 150.948838
+    },
+    {
+      "brand": "EG Ampol",
       "code": "NSW:605",
       "name": "EG Ampol North Narrabeen",
       "address": "1412-1414 Pittwater Road, North Narrabeen NSW 2101",
@@ -8184,15 +8193,6 @@
     },
     {
       "brand": "Reddy Express",
-      "code": "NSW:746",
-      "name": "Shell Reddy Express Avalon",
-      "address": "2 Avalon Pde (Cnr Barrenjoey Rd), Avalon Beach NSW 2107",
-      "state": "NSW",
-      "lat": -33.636355,
-      "lng": 151.330203
-    },
-    {
-      "brand": "Reddy Express",
       "code": "NSW:91",
       "name": "Shell Reddy Express Bathurst",
       "address": "59 Durham Street, Bathurst NSW 2795",
@@ -10604,6 +10604,15 @@
       "lng": 150.946945
     },
     {
+      "brand": "BP",
+      "code": "NT:08700158",
+      "name": "BP Alice Springs Truckstop",
+      "address": "44a (North) Stuart Hwy, ALICE SPRINGS, 0870, NT",
+      "state": "NT",
+      "lat": -23.693574,
+      "lng": 133.878276
+    },
+    {
       "brand": "Puma Energy",
       "code": "NT:08220174",
       "name": "Daly River Inn",
@@ -10629,15 +10638,6 @@
       "state": "NT",
       "lat": -13.546532,
       "lng": 131.370842
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NT:08500052",
-      "name": "EG Ampol Katherine",
-      "address": "Corner Lindsay and First Streets, Katherine, 0850, NT",
-      "state": "NT",
-      "lat": -14.465399,
-      "lng": 132.26618
     },
     {
       "brand": "Puma Energy",
@@ -10770,6 +10770,19 @@
       "state": "QLD",
       "lat": -28.697669,
       "lng": 151.906026
+    },
+    {
+      "brand": "United",
+      "code": "QLD:61478260",
+      "name": "Browns Slipway",
+      "address": "10 Parkyn Parade, QLD 4557",
+      "state": "QLD",
+      "lat": -26.684709674029918,
+      "lng": 153.13071546211486,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91"
+      ]
     },
     {
       "brand": "Independent",
@@ -11041,15 +11054,17 @@
     },
     {
       "brand": "U-Go",
-      "code": "QLD:61402082",
-      "name": "U-Go Toowoomba Central",
-      "address": "646 Ruthven St, QLD 4350",
+      "code": "QLD:61401206",
+      "name": "U-Go Park Ridge",
+      "address": "3726-3730 Mt Lindesay Hwy, QLD 4125",
       "state": "QLD",
-      "lat": -27.56865298781202,
-      "lng": 151.9527145042992,
+      "lat": -27.696645,
+      "lng": 153.038101,
       "unavailable_fuels": [
+        "E10",
         "Premium Diesel",
         "U91",
+        "U95",
         "U98"
       ]
     },

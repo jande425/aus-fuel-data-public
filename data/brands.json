@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-09T19:52:12Z",
-  "brand_count": 152,
+  "fetched_at": "2026-12-10T04:24:55Z",
+  "brand_count": 168,
   "brands": [
     {
       "name": "24Xpress",
@@ -19,12 +19,13 @@
     },
     {
       "name": "7-Eleven",
-      "station_count": 553,
+      "station_count": 613,
       "states": [
         "ACT",
         "NSW",
         "QLD",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -64,7 +65,7 @@
     },
     {
       "name": "Ampol",
-      "station_count": 696,
+      "station_count": 844,
       "states": [
         "ACT",
         "NSW",
@@ -72,7 +73,8 @@
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -122,22 +124,24 @@
     },
     {
       "name": "Astron",
-      "station_count": 72,
+      "station_count": 77,
       "states": [
         "NSW",
         "NT",
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
       "name": "Atlas Fuel",
-      "station_count": 7,
+      "station_count": 25,
       "states": [
         "QLD",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -169,6 +173,13 @@
       ]
     },
     {
+      "name": "BOC",
+      "station_count": 1,
+      "states": [
+        "WA"
+      ]
+    },
+    {
       "name": "BOOST FUEL BERMAGUI",
       "station_count": 1,
       "states": [
@@ -177,7 +188,7 @@
     },
     {
       "name": "BP",
-      "station_count": 944,
+      "station_count": 1149,
       "states": [
         "ACT",
         "NSW",
@@ -185,7 +196,8 @@
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -211,7 +223,7 @@
     },
     {
       "name": "Bennetts Petroleum",
-      "station_count": 10,
+      "station_count": 11,
       "states": [
         "TAS"
       ]
@@ -225,9 +237,10 @@
     },
     {
       "name": "Better Choice",
-      "station_count": 2,
+      "station_count": 10,
       "states": [
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -252,6 +265,13 @@
       ]
     },
     {
+      "name": "Broome Diesel",
+      "station_count": 1,
+      "states": [
+        "WA"
+      ]
+    },
+    {
       "name": "Budget",
       "station_count": 29,
       "states": [
@@ -260,9 +280,10 @@
     },
     {
       "name": "Burk",
-      "station_count": 3,
+      "station_count": 17,
       "states": [
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -280,6 +301,13 @@
       ]
     },
     {
+      "name": "CGL Fuel",
+      "station_count": 1,
+      "states": [
+        "WA"
+      ]
+    },
+    {
       "name": "Caledonian Garage",
       "station_count": 4,
       "states": [
@@ -288,14 +316,15 @@
     },
     {
       "name": "Caltex",
-      "station_count": 250,
+      "station_count": 340,
       "states": [
         "NSW",
         "NT",
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -328,13 +357,14 @@
     },
     {
       "name": "Costco",
-      "station_count": 12,
+      "station_count": 14,
       "states": [
         "ACT",
         "NSW",
         "QLD",
         "SA",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -352,6 +382,13 @@
       ]
     },
     {
+      "name": "Dunning's",
+      "station_count": 5,
+      "states": [
+        "WA"
+      ]
+    },
+    {
       "name": "EBM Ampol",
       "station_count": 1,
       "states": [
@@ -360,7 +397,7 @@
     },
     {
       "name": "EG Ampol",
-      "station_count": 430,
+      "station_count": 463,
       "states": [
         "ACT",
         "NSW",
@@ -368,7 +405,8 @@
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -383,6 +421,13 @@
       "station_count": 1,
       "states": [
         "NSW"
+      ]
+    },
+    {
+      "name": "Eagle",
+      "station_count": 6,
+      "states": [
+        "WA"
       ]
     },
     {
@@ -422,6 +467,13 @@
       ]
     },
     {
+      "name": "FDWA",
+      "station_count": 2,
+      "states": [
+        "WA"
+      ]
+    },
+    {
       "name": "FTR",
       "station_count": 1,
       "states": [
@@ -447,6 +499,13 @@
       "station_count": 1,
       "states": [
         "VIC"
+      ]
+    },
+    {
+      "name": "FastFuel 24/7",
+      "station_count": 1,
+      "states": [
+        "WA"
       ]
     },
     {
@@ -492,6 +551,13 @@
       ]
     },
     {
+      "name": "Gull",
+      "station_count": 2,
+      "states": [
+        "WA"
+      ]
+    },
+    {
       "name": "Harrison's Fuel & Cafe",
       "station_count": 1,
       "states": [
@@ -521,24 +587,26 @@
     },
     {
       "name": "IOR",
-      "station_count": 97,
+      "station_count": 99,
       "states": [
         "NSW",
         "QLD",
         "SA",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
       "name": "Independent",
-      "station_count": 695,
+      "station_count": 773,
       "states": [
         "NSW",
         "NT",
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -592,13 +660,14 @@
     },
     {
       "name": "Liberty",
-      "station_count": 197,
+      "station_count": 243,
       "states": [
         "NSW",
         "NT",
         "QLD",
         "SA",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -668,6 +737,13 @@
       ]
     },
     {
+      "name": "Maisey Fuels",
+      "station_count": 2,
+      "states": [
+        "WA"
+      ]
+    },
+    {
       "name": "Metco Petroleum",
       "station_count": 1,
       "states": [
@@ -686,9 +762,10 @@
     },
     {
       "name": "Metro Petroleum",
-      "station_count": 39,
+      "station_count": 47,
       "states": [
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -699,16 +776,18 @@
         "NT",
         "QLD",
         "SA",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
       "name": "Mogas",
-      "station_count": 23,
+      "station_count": 29,
       "states": [
         "NT",
         "SA",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -751,6 +830,20 @@
       "station_count": 1,
       "states": [
         "VIC"
+      ]
+    },
+    {
+      "name": "OMG",
+      "station_count": 6,
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "name": "OMG Nexa",
+      "station_count": 1,
+      "states": [
+        "WA"
       ]
     },
     {
@@ -801,7 +894,7 @@
     },
     {
       "name": "Pearl Energy",
-      "station_count": 94,
+      "station_count": 93,
       "states": [
         "NSW",
         "QLD",
@@ -818,11 +911,26 @@
     },
     {
       "name": "Perrys",
-      "station_count": 28,
+      "station_count": 30,
       "states": [
         "QLD",
         "SA",
-        "VIC"
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "name": "Petro Fuels",
+      "station_count": 17,
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "name": "Phoenix",
+      "station_count": 3,
+      "states": [
+        "WA"
       ]
     },
     {
@@ -842,10 +950,18 @@
     },
     {
       "name": "Puma Energy",
-      "station_count": 48,
+      "station_count": 49,
       "states": [
         "NT",
-        "QLD"
+        "QLD",
+        "WA"
+      ]
+    },
+    {
+      "name": "Quest Fuel",
+      "station_count": 1,
+      "states": [
+        "WA"
       ]
     },
     {
@@ -864,9 +980,17 @@
     },
     {
       "name": "RR Fuels",
+      "station_count": 3,
+      "states": [
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "name": "RTA",
       "station_count": 1,
       "states": [
-        "VIC"
+        "WA"
       ]
     },
     {
@@ -878,7 +1002,7 @@
     },
     {
       "name": "Reddy Express",
-      "station_count": 438,
+      "station_count": 519,
       "states": [
         "ACT",
         "NSW",
@@ -886,7 +1010,8 @@
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -940,24 +1065,26 @@
     },
     {
       "name": "Shell",
-      "station_count": 272,
+      "station_count": 316,
       "states": [
         "NSW",
         "NT",
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
       "name": "Shell Express",
-      "station_count": 10,
+      "station_count": 12,
       "states": [
         "NSW",
         "QLD",
         "SA",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -983,13 +1110,14 @@
     },
     {
       "name": "Solo",
-      "station_count": 30,
+      "station_count": 33,
       "states": [
         "NSW",
         "NT",
         "QLD",
         "SA",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -1072,13 +1200,14 @@
     },
     {
       "name": "U-Go",
-      "station_count": 50,
+      "station_count": 52,
       "states": [
         "NSW",
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
@@ -1090,7 +1219,7 @@
     },
     {
       "name": "United",
-      "station_count": 360,
+      "station_count": 393,
       "states": [
         "ACT",
         "NSW",
@@ -1098,14 +1227,16 @@
         "QLD",
         "SA",
         "TAS",
-        "VIC"
+        "VIC",
+        "WA"
       ]
     },
     {
       "name": "Vibe",
-      "station_count": 2,
+      "station_count": 53,
       "states": [
-        "TAS"
+        "TAS",
+        "WA"
       ]
     },
     {
@@ -1120,6 +1251,13 @@
       "station_count": 2,
       "states": [
         "NSW"
+      ]
+    },
+    {
+      "name": "WA Fuels",
+      "station_count": 6,
+      "states": [
+        "WA"
       ]
     },
     {
@@ -1146,9 +1284,10 @@
     },
     {
       "name": "X Convenience",
-      "station_count": 45,
+      "station_count": 47,
       "states": [
-        "SA"
+        "SA",
+        "WA"
       ]
     },
     {

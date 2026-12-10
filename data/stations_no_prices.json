@@ -1,43 +1,43 @@
 {
-  "fetched_at": "2026-12-09T19:52:12Z",
+  "fetched_at": "2026-12-10T04:24:55Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1256,
+  "station_count": 1275,
   "by_state": {
-    "ACT": 8,
-    "NSW": 1162,
-    "NT": 8,
-    "QLD": 32,
-    "SA": 21,
+    "ACT": 16,
+    "NSW": 1167,
+    "NT": 9,
+    "QLD": 36,
+    "SA": 22,
     "VIC": 25
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
-    "Independent EV": 99,
+    "Independent EV": 111,
     "Reddy Express": 77,
-    "Chargefox": 72,
+    "Chargefox": 71,
     "Independent": 65,
     "7-Eleven": 65,
-    "BP": 53,
+    "BP": 54,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
     "Shell": 15,
     "Ampol": 14,
     "Caltex": 13,
-    "Metro Fuel": 10,
+    "Metro Fuel": 12,
+    "Mobil": 11,
     "EVUp": 9,
-    "Mobil": 8,
+    "United": 8,
     "Evie Networks": 7,
-    "United": 7,
-    "U-Go": 4,
+    "Shell Express": 5,
+    "Pearl Energy": 5,
     "Everty": 4,
-    "Shell Express": 4,
     "EG Ampol": 4,
-    "Pearl Energy": 4,
     "Liberty": 4,
     "Speedway": 4,
+    "U-Go": 3,
     "Budget": 3,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -63,6 +63,15 @@
       "lng": 149.122506
     },
     {
+      "brand": "Independent EV",
+      "code": "ACT:20999",
+      "name": "Australian War Memorial (Poppy cafe underground car park)",
+      "address": "Treloar Crescent Campbell ACT 2612",
+      "state": "ACT",
+      "lat": -35.28194,
+      "lng": 149.150075
+    },
+    {
       "brand": "Chargefox",
       "code": "ACT:20527",
       "name": "ENGIE ANU Fulton Muir car park",
@@ -81,6 +90,15 @@
       "lng": 149.12861
     },
     {
+      "brand": "Independent EV",
+      "code": "ACT:21001",
+      "name": "Equinox Business Park AC Charger",
+      "address": "70 Kent ST, Deakin ACT 2600",
+      "state": "ACT",
+      "lat": -35.320533,
+      "lng": 149.09796
+    },
+    {
       "brand": "Evie Networks",
       "code": "ACT:20582",
       "name": "Evie Networks",
@@ -88,6 +106,24 @@
       "state": "ACT",
       "lat": -35.247797,
       "lng": 149.132756
+    },
+    {
+      "brand": "Independent EV",
+      "code": "ACT:21004",
+      "name": "Lakeview Square DC Charger",
+      "address": "Lake View Square & 153 Emu Bank, Belconnen ACT 2617",
+      "state": "ACT",
+      "lat": -35.236643,
+      "lng": 149.068327
+    },
+    {
+      "brand": "Independent EV",
+      "code": "ACT:21000",
+      "name": "Linq Apartments AC Charger",
+      "address": "99 Eastern Valley WAY, Belconnen ACT 2617",
+      "state": "ACT",
+      "lat": -35.24218,
+      "lng": 149.073324
     },
     {
       "brand": "Chargefox",
@@ -117,6 +153,15 @@
       "lng": 149.041228
     },
     {
+      "brand": "Independent EV",
+      "code": "ACT:20995",
+      "name": "National Museum of Australia AC Charger",
+      "address": "Lawson Crescent, Acton Peninsula Acton ACT 2601",
+      "state": "ACT",
+      "lat": -35.2924,
+      "lng": 149.119482
+    },
+    {
       "brand": "Chargefox",
       "code": "ACT:20121",
       "name": "Royal Australian Mint",
@@ -124,6 +169,33 @@
       "state": "ACT",
       "lat": -35.318535,
       "lng": 149.092857
+    },
+    {
+      "brand": "Independent EV",
+      "code": "ACT:20997",
+      "name": "SolarHub Charge Lakeview Square",
+      "address": "Lake View Square & 21 Benjamin WAY, Belconnen ACT 2617",
+      "state": "ACT",
+      "lat": -35.236562,
+      "lng": 149.067802
+    },
+    {
+      "brand": "Independent EV",
+      "code": "ACT:21007",
+      "name": "SolarHub HQ Mitchell AC Charger",
+      "address": "Unit 2 157 Flemington RD, Mitchell ACT 2911",
+      "state": "ACT",
+      "lat": -35.217999,
+      "lng": 149.144841
+    },
+    {
+      "brand": "Independent EV",
+      "code": "ACT:21005",
+      "name": "The RUC @ Turner AC Charger",
+      "address": "Canberra North Bowling Club 54 Mccaughey ST, Turner ACT 2612",
+      "state": "ACT",
+      "lat": -35.268305,
+      "lng": 149.124317
     },
     {
       "brand": "Exploren",
@@ -3438,6 +3510,15 @@
       "lng": 151.299607
     },
     {
+      "brand": "Independent EV",
+      "code": "NSW:21006",
+      "name": "Broulee Brewhouse AC Charger",
+      "address": "71 Coronation DR, Broulee NSW 2537",
+      "state": "NSW",
+      "lat": -35.848375,
+      "lng": 150.175825
+    },
+    {
       "brand": "Tesla",
       "code": "NSW:19149",
       "name": "Brunswick River Inn",
@@ -3987,6 +4068,15 @@
       "lng": 150.998836
     },
     {
+      "brand": "Independent EV",
+      "code": "NSW:21002",
+      "name": "Cobargo Hotel AC Charger",
+      "address": "39-41 Princes HWY, Cobargo NSW 2550",
+      "state": "NSW",
+      "lat": -36.386903,
+      "lng": 149.889608
+    },
+    {
       "brand": "Chargefox",
       "code": "NSW:19178",
       "name": "Coffs Harbour",
@@ -4303,21 +4393,21 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:516",
-      "name": "EG Ampol Kempsey",
-      "address": "77 Smith Street, Kempsey NSW 2440",
-      "state": "NSW",
-      "lat": -31.077739,
-      "lng": 152.843013
-    },
-    {
-      "brand": "EG Ampol",
       "code": "NSW:605",
       "name": "EG Ampol North Narrabeen",
       "address": "1412-1414 Pittwater Road, North Narrabeen NSW 2101",
       "state": "NSW",
       "lat": -33.700918,
       "lng": 151.299765
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:527",
+      "name": "EG Ampol Wellington",
+      "address": "79 Lee Street, Wellington NSW 2820",
+      "state": "NSW",
+      "lat": -32.548637,
+      "lng": 148.94087
     },
     {
       "brand": "EVUp",
@@ -6750,6 +6840,15 @@
       "lng": 146.054109
     },
     {
+      "brand": "Mobil",
+      "code": "NSW:21008",
+      "name": "Mobil Lake Cargelligo",
+      "address": "44 Foster ST, Lake Cargelligo NSW 2672",
+      "state": "NSW",
+      "lat": -33.299258,
+      "lng": 146.370078
+    },
+    {
       "brand": "Independent",
       "code": "NSW:2339",
       "name": "Mogas - Dales Highway Store",
@@ -7507,6 +7606,15 @@
     },
     {
       "brand": "Pearl Energy",
+      "code": "NSW:20093",
+      "name": "Pearl Energy Queanbeyan",
+      "address": "46 Lowe ST, Queanbeyan NSW 2620",
+      "state": "NSW",
+      "lat": -35.354969,
+      "lng": 149.232854
+    },
+    {
+      "brand": "Pearl Energy",
       "code": "NSW:20028",
       "name": "Pearl Energy Sturt Hwy",
       "address": "106 Edward ST, Wagga Wagga NSW 2650",
@@ -8152,6 +8260,15 @@
       "state": "NSW",
       "lat": -33.03322,
       "lng": 151.660617
+    },
+    {
+      "brand": "Shell Express",
+      "code": "NSW:946",
+      "name": "Shell Express Charlestown",
+      "address": "128 Pacific Hwy, Charlestown NSW 2290",
+      "state": "NSW",
+      "lat": -32.965372,
+      "lng": 151.695065
     },
     {
       "brand": "Shell",
@@ -8892,6 +9009,15 @@
       "lng": 150.843991
     },
     {
+      "brand": "Independent EV",
+      "code": "NSW:20998",
+      "name": "Snowpony (Wildbrumby) AC Charger",
+      "address": "195 Snowy Mountains HWY, Cooma NSW 2630",
+      "state": "NSW",
+      "lat": -36.240222,
+      "lng": 149.105778
+    },
+    {
       "brand": "Chargefox",
       "code": "NSW:19426",
       "name": "Snowy Hydro Discovery Centre",
@@ -8908,6 +9034,15 @@
       "state": "NSW",
       "lat": -33.926815,
       "lng": 151.18675
+    },
+    {
+      "brand": "Independent EV",
+      "code": "NSW:21003",
+      "name": "SolarHub Batemans Bay AC Charger",
+      "address": "25 Vesper ST, Batemans Bay NSW 2536",
+      "state": "NSW",
+      "lat": -35.711919,
+      "lng": 150.174386
     },
     {
       "brand": "Tesla",
@@ -9331,15 +9466,6 @@
       "state": "NSW",
       "lat": -28.639897,
       "lng": 153.607668
-    },
-    {
-      "brand": "Chargefox",
-      "code": "NSW:19463",
-      "name": "Suttons City Nissan",
-      "address": "118-130 Epsom Rd, Zetland NSW 2017",
-      "state": "NSW",
-      "lat": -33.911222,
-      "lng": 151.210644
     },
     {
       "brand": "Exploren",
@@ -10090,15 +10216,6 @@
     },
     {
       "brand": "U-Go",
-      "code": "NSW:17297",
-      "name": "U-Go Mount Colah",
-      "address": "603 Pacific Hwy, MOUNT COLAH NSW 2079",
-      "state": "NSW",
-      "lat": -33.670381,
-      "lng": 151.115192
-    },
-    {
-      "brand": "U-Go",
       "code": "NSW:17322",
       "name": "U-Go Raymond Terrace (Unmanned)",
       "address": "136-138 Adelaide ST, Raymond Terrace NSW 2324",
@@ -10647,6 +10764,15 @@
       "lng": 134.528786
     },
     {
+      "brand": "BP",
+      "code": "NT:08220219",
+      "name": "The Bark Hut Inn",
+      "address": "3737 Arnhem Highway, Mount Bundey, 0822, NT",
+      "state": "NT",
+      "lat": -12.9001,
+      "lng": 131.67569
+    },
+    {
       "brand": "Independent",
       "code": "NT:48250198",
       "name": "Tobermorey Roadhouse",
@@ -10654,6 +10780,22 @@
       "state": "NT",
       "lat": -22.274359,
       "lng": 137.973541
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "QLD:61478320",
+      "name": "7-Eleven Morayfield South",
+      "address": "192 Oakey Flat Rd, QLD 4506",
+      "state": "QLD",
+      "lat": -27.12728230310888,
+      "lng": 152.94200808207015,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Ampol",
@@ -10798,12 +10940,30 @@
     },
     {
       "brand": "Metro Fuel",
+      "code": "QLD:61402223",
+      "name": "Metro Burpengary",
+      "address": "Shop T45/183 Station Rd, QLD 4505",
+      "state": "QLD",
+      "lat": -27.154255341973062,
+      "lng": 152.97447275704306
+    },
+    {
+      "brand": "Metro Fuel",
       "code": "QLD:61402881",
       "name": "Metro Petroleum Gracemere",
       "address": "19 McLaughlin St, QLD 4702",
       "state": "QLD",
       "lat": -23.432922960111444,
       "lng": 150.45413245656968
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "QLD:61477079",
+      "name": "Metro Warana",
+      "address": "196-198 Nicklin Way, QLD 4575",
+      "state": "QLD",
+      "lat": -26.721413,
+      "lng": 153.129037
     },
     {
       "brand": "Mobil",
@@ -10828,6 +10988,15 @@
         "U91",
         "U95"
       ]
+    },
+    {
+      "brand": "Mobil",
+      "code": "QLD:61402321",
+      "name": "Mobil Kingaroy",
+      "address": "91-93 Youngman St, QLD 4610",
+      "state": "QLD",
+      "lat": -26.541301,
+      "lng": 151.835681
     },
     {
       "brand": "Mobil",
@@ -11039,6 +11208,20 @@
       ]
     },
     {
+      "brand": "Mobil",
+      "code": "SA:61501922",
+      "name": "Cadney Homestead Roadhouse",
+      "address": "69 Stuart Highway, SA 5723",
+      "state": "SA",
+      "lat": -27.905191,
+      "lng": 134.056677,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "SA:61501546",
       "name": "Cape Jervis Tavern And General Store",
@@ -11069,8 +11252,8 @@
       "name": "Coffin Bay Supermarket",
       "address": "149-151 Esplanade, SA 5607",
       "state": "SA",
-      "lat": -34.621756,
-      "lng": 135.466371,
+      "lat": -34.621946,
+      "lng": 135.466611,
       "unavailable_fuels": [
         "Diesel",
         "U91",
@@ -11275,22 +11458,6 @@
       "lat": -37.86298282,
       "lng": 144.68437998,
       "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:Q+88llD+P8JT0NH0KK4rlGgteMFASPaYuOSkKm5htkk=",
-      "name": "7-Eleven Pakenham",
-      "address": "1280 Koo Wee Rup Road, Pakenham, 3810",
-      "state": "VIC",
-      "lat": -38.08529755,
-      "lng": 145.49146362,
-      "unavailable_fuels": [
-        "E10",
         "Premium Diesel",
         "U91",
         "U95",
@@ -11607,6 +11774,22 @@
         "Premium Diesel",
         "U91",
         "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "United",
+      "code": "VIC:Ya5c3rOHeFJeaMtTKBpS1pYIkCB4GaNXCSPe0OqFcQw=",
+      "name": "United  Beaufort Roadhouse",
+      "address": "4932 Western Highway, Beaufort, 3373",
+      "state": "VIC",
+      "lat": -37.42478999,
+      "lng": 143.35437451,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "LPG",
+        "U91",
         "U98"
       ]
     },

@@ -1,21 +1,21 @@
 {
-  "fetched_at": "2026-12-10T04:24:55Z",
+  "fetched_at": "2026-12-10T08:48:28Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1275,
+  "station_count": 1272,
   "by_state": {
     "ACT": 16,
-    "NSW": 1167,
+    "NSW": 1165,
     "NT": 9,
-    "QLD": 36,
-    "SA": 22,
-    "VIC": 25
+    "QLD": 37,
+    "SA": 21,
+    "VIC": 24
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 111,
-    "Reddy Express": 77,
+    "Reddy Express": 76,
     "Chargefox": 71,
     "Independent": 65,
     "7-Eleven": 65,
@@ -27,17 +27,17 @@
     "Ampol": 14,
     "Caltex": 13,
     "Metro Fuel": 12,
-    "Mobil": 11,
     "EVUp": 9,
     "United": 8,
+    "Mobil": 8,
     "Evie Networks": 7,
-    "Shell Express": 5,
+    "U-Go": 5,
     "Pearl Energy": 5,
     "Everty": 4,
+    "Shell Express": 4,
     "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "U-Go": 3,
     "Budget": 3,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -6840,15 +6840,6 @@
       "lng": 146.054109
     },
     {
-      "brand": "Mobil",
-      "code": "NSW:21008",
-      "name": "Mobil Lake Cargelligo",
-      "address": "44 Foster ST, Lake Cargelligo NSW 2672",
-      "state": "NSW",
-      "lat": -33.299258,
-      "lng": 146.370078
-    },
-    {
       "brand": "Independent",
       "code": "NSW:2339",
       "name": "Mogas - Dales Highway Store",
@@ -8260,15 +8251,6 @@
       "state": "NSW",
       "lat": -33.03322,
       "lng": 151.660617
-    },
-    {
-      "brand": "Shell Express",
-      "code": "NSW:946",
-      "name": "Shell Express Charlestown",
-      "address": "128 Pacific Hwy, Charlestown NSW 2290",
-      "state": "NSW",
-      "lat": -32.965372,
-      "lng": 151.695065
     },
     {
       "brand": "Shell",
@@ -10976,21 +10958,6 @@
     },
     {
       "brand": "Mobil",
-      "code": "QLD:61451588",
-      "name": "Mobil Childers",
-      "address": "154 Churchill St, QLD 4660",
-      "state": "QLD",
-      "lat": -25.235309885245105,
-      "lng": 152.27440050429917,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "U91",
-        "U95"
-      ]
-    },
-    {
-      "brand": "Mobil",
       "code": "QLD:61402321",
       "name": "Mobil Kingaroy",
       "address": "91-93 Youngman St, QLD 4610",
@@ -11155,6 +11122,37 @@
       "lng": 143.549026
     },
     {
+      "brand": "U-Go",
+      "code": "QLD:61401157",
+      "name": "U-Go Birkdale",
+      "address": "118 Birkdale Rd, QLD 4159",
+      "state": "QLD",
+      "lat": -27.494761,
+      "lng": 153.212972,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "U-Go",
+      "code": "QLD:61401411",
+      "name": "U-Go Jindalee",
+      "address": "61 Yallambee Rd, QLD 4074",
+      "state": "QLD",
+      "lat": -27.53652255708178,
+      "lng": 152.941938,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11205,20 +11203,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Mobil",
-      "code": "SA:61501922",
-      "name": "Cadney Homestead Roadhouse",
-      "address": "69 Stuart Highway, SA 5723",
-      "state": "SA",
-      "lat": -27.905191,
-      "lng": 134.056677,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
       ]
     },
     {
@@ -11716,20 +11700,6 @@
         "Diesel",
         "U91",
         "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Reddy Express",
-      "code": "VIC:+oXCTLbP7MwLnafwRqqBGNaMH2ZX31puDUHnUOfyYdA=",
-      "name": "Shell Reddy Express Rowville",
-      "address": "1201 Wellington RD, ROWVILLE, 3178",
-      "state": "VIC",
-      "lat": -37.92845482178121,
-      "lng": 145.26602929713368,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
         "U98"
       ]
     },

@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-10T19:59:42Z",
+  "fetched_at": "2026-12-11T02:53:38Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1270,
+  "station_count": 1266,
   "by_state": {
     "ACT": 16,
-    "NSW": 1166,
+    "NSW": 1164,
     "NT": 9,
-    "QLD": 34,
+    "QLD": 32,
     "SA": 21,
     "VIC": 24
   },
@@ -23,15 +23,14 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
+    "Ampol": 15,
     "Shell": 15,
     "Caltex": 13,
-    "Ampol": 13,
     "Metro Fuel": 9,
     "EVUp": 9,
-    "United": 8,
     "Mobil": 8,
     "Evie Networks": 7,
-    "U-Go": 7,
+    "United": 7,
     "Pearl Energy": 5,
     "Everty": 4,
     "Shell Express": 4,
@@ -39,6 +38,7 @@
     "Liberty": 4,
     "Speedway": 4,
     "Budget": 3,
+    "U-Go": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
@@ -47,7 +47,7 @@
     "Astron": 1,
     "Ampol Foodary": 1,
     "Arko Energy": 1,
-    "Freedom Fuels": 1,
+    "Solo": 1,
     "Pacific Fuel Solutions": 1,
     "MILDURA SERVO": 1,
     "Texan Petroleum": 1
@@ -4384,6 +4384,15 @@
     },
     {
       "brand": "EG Ampol",
+      "code": "NSW:683",
+      "name": "EG Ampol Byron Bay",
+      "address": "76-78 Shirley Street, Byron Bay NSW 2481",
+      "state": "NSW",
+      "lat": -28.640009,
+      "lng": 153.603377
+    },
+    {
+      "brand": "EG Ampol",
       "code": "NSW:543",
       "name": "EG Ampol Forster",
       "address": "16 Breese Parade, Forster NSW 2428",
@@ -4399,15 +4408,6 @@
       "state": "NSW",
       "lat": -33.700918,
       "lng": 151.299765
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:527",
-      "name": "EG Ampol Wellington",
-      "address": "79 Lee Street, Wellington NSW 2820",
-      "state": "NSW",
-      "lat": -32.548637,
-      "lng": 148.94087
     },
     {
       "brand": "EVUp",
@@ -10189,24 +10189,6 @@
     },
     {
       "brand": "U-Go",
-      "code": "NSW:582",
-      "name": "U-GO Chester Hill",
-      "address": "35 Woodville Road (cnr Alpha), Chester Hill NSW 2162",
-      "state": "NSW",
-      "lat": -33.866702,
-      "lng": 150.98867
-    },
-    {
-      "brand": "U-Go",
-      "code": "NSW:2465",
-      "name": "U-Go Carlingford Court (Self- serve)",
-      "address": "797 Pennant Hills Road, CARLINGFORD NSW 2118",
-      "state": "NSW",
-      "lat": -33.775823,
-      "lng": 151.051729
-    },
-    {
-      "brand": "U-Go",
       "code": "NSW:17322",
       "name": "U-Go Raymond Terrace (Unmanned)",
       "address": "136-138 Adelaide ST, Raymond Terrace NSW 2324",
@@ -10803,6 +10785,19 @@
     },
     {
       "brand": "Ampol",
+      "code": "QLD:61402916",
+      "name": "Ampol Gracemere Diesel Stop",
+      "address": "63 Sommerset Road, QLD 4702",
+      "state": "QLD",
+      "lat": -23.447002,
+      "lng": 150.437431,
+      "unavailable_fuels": [
+        "Diesel",
+        "Premium Diesel"
+      ]
+    },
+    {
+      "brand": "Ampol",
       "code": "QLD:61402302",
       "name": "Ampol John St",
       "address": "184 John Street, QLD 4650",
@@ -10867,22 +10862,6 @@
       "state": "QLD",
       "lat": -24.865276497096275,
       "lng": 151.1198653325062
-    },
-    {
-      "brand": "Freedom Fuels",
-      "code": "QLD:61401156",
-      "name": "Freedom Fuels Thorneside",
-      "address": "187-191 Quarry Road, QLD 4158",
-      "state": "QLD",
-      "lat": -27.488687,
-      "lng": 153.194782,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "Independent",
@@ -11074,6 +11053,20 @@
       ]
     },
     {
+      "brand": "Solo",
+      "code": "QLD:61402129",
+      "name": "Solo Southport",
+      "address": "64 Ferry Rd, QLD 4215",
+      "state": "QLD",
+      "lat": -27.976853,
+      "lng": 153.411357,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "QLD:61402672",
       "name": "The Post Office Roadhouse",
@@ -11093,51 +11086,6 @@
       "state": "QLD",
       "lat": -18.290183,
       "lng": 143.549026
-    },
-    {
-      "brand": "U-Go",
-      "code": "QLD:61401157",
-      "name": "U-Go Birkdale",
-      "address": "118 Birkdale Rd, QLD 4159",
-      "state": "QLD",
-      "lat": -27.494761,
-      "lng": 153.212972,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "QLD:61401411",
-      "name": "U-Go Jindalee",
-      "address": "61 Yallambee Rd, QLD 4074",
-      "state": "QLD",
-      "lat": -27.53652255708178,
-      "lng": 152.941938,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "QLD:61401292",
-      "name": "U-Go West Chermside",
-      "address": "644 Webster Rd Cnr Milburn St, QLD 4032",
-      "state": "QLD",
-      "lat": -27.37991815990408,
-      "lng": 153.02246784540367,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
     },
     {
       "brand": "United",
@@ -11428,6 +11376,21 @@
       "state": "VIC",
       "lat": -37.86298282,
       "lng": 144.68437998,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Ampol",
+      "code": "VIC:Yw2z5aP79w6veKvaSGRbQ0njezIlCts6UZb8rmtCJCo=",
+      "name": "Ampol Yarrawonga",
+      "address": "53 TELFORD STREET, Yarrawonga, 3730",
+      "state": "VIC",
+      "lat": -36.01802411,
+      "lng": 146.00426279,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",
@@ -11731,22 +11694,6 @@
         "Premium Diesel",
         "U91",
         "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "United",
-      "code": "VIC:Ya5c3rOHeFJeaMtTKBpS1pYIkCB4GaNXCSPe0OqFcQw=",
-      "name": "United  Beaufort Roadhouse",
-      "address": "4932 Western Highway, Beaufort, 3373",
-      "state": "VIC",
-      "lat": -37.42478999,
-      "lng": 143.35437451,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "LPG",
-        "U91",
         "U98"
       ]
     },

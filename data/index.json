@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T02:53:38Z",
-  "total_stations": 7911,
+  "last_updated": "2026-12-11T04:21:35Z",
+  "total_stations": 7912,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -21,56 +21,56 @@
       "station_count": 61,
       "price_count": 260,
       "file": "act/latest.json",
-      "checksum": "2db70c13",
+      "checksum": "6115614c",
       "size_bytes": 24902
     },
     "NSW": {
       "station_count": 2117,
-      "price_count": 8470,
+      "price_count": 8469,
       "file": "nsw/latest.json",
-      "checksum": "93eb1ba9",
-      "size_bytes": 841439
+      "checksum": "b52142fc",
+      "size_bytes": 841425
     },
     "NT": {
-      "station_count": 206,
-      "price_count": 557,
+      "station_count": 207,
+      "price_count": 560,
       "file": "nt/latest.json",
-      "checksum": "9d561d25",
-      "size_bytes": 77916
+      "checksum": "80e33fb6",
+      "size_bytes": 78280
     },
     "QLD": {
       "station_count": 1782,
-      "price_count": 6931,
+      "price_count": 6930,
       "file": "qld/latest.json",
-      "checksum": "a4d4d219",
-      "size_bytes": 703673
+      "checksum": "6462643e",
+      "size_bytes": 703640
     },
     "SA": {
       "station_count": 703,
-      "price_count": 2494,
+      "price_count": 2493,
       "file": "sa/latest.json",
-      "checksum": "a42a9931",
-      "size_bytes": 272264
+      "checksum": "4acee3c9",
+      "size_bytes": 272295
     },
     "TAS": {
       "station_count": 297,
       "price_count": 1439,
       "file": "tas/latest.json",
-      "checksum": "9e487860",
+      "checksum": "8ed300f9",
       "size_bytes": 125132
     },
     "VIC": {
       "station_count": 1741,
       "price_count": 7107,
       "file": "vic/latest.json",
-      "checksum": "70af35bd",
+      "checksum": "d3c564dd",
       "size_bytes": 781760
     },
     "WA": {
       "station_count": 1004,
       "price_count": 3409,
       "file": "wa/latest.json",
-      "checksum": "eac51c69",
+      "checksum": "b6f90ced",
       "size_bytes": 514548
     }
   },

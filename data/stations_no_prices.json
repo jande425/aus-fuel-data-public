@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-11T02:53:38Z",
+  "fetched_at": "2026-12-11T04:21:35Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1266,
+  "station_count": 1265,
   "by_state": {
     "ACT": 16,
     "NSW": 1164,
-    "NT": 9,
+    "NT": 8,
     "QLD": 32,
     "SA": 21,
     "VIC": 24
@@ -19,7 +19,7 @@
     "Chargefox": 71,
     "Independent": 65,
     "7-Eleven": 65,
-    "BP": 54,
+    "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -2899,15 +2899,6 @@
     },
     {
       "brand": "BP",
-      "code": "NSW:20990",
-      "name": "BP West Hoxton",
-      "address": "104 Fifteenth Av, West Hoxton NSW 2171",
-      "state": "NSW",
-      "lat": -33.922785,
-      "lng": 150.838834
-    },
-    {
-      "brand": "BP",
       "code": "NSW:379",
       "name": "BP West Ryde",
       "address": "1233 Victoria Road (Cnr Marsden Rd), West Ryde NSW 2114",
@@ -3409,6 +3400,15 @@
       "state": "NSW",
       "lat": -33.419261,
       "lng": 149.60764
+    },
+    {
+      "brand": "BP",
+      "code": "NSW:20964",
+      "name": "Bp Kingsford",
+      "address": "368 Anzac PDE, Kingsford NSW 2032",
+      "state": "NSW",
+      "lat": -33.919706,
+      "lng": 151.226723
     },
     {
       "brand": "BP",
@@ -10735,15 +10735,6 @@
       "state": "NT",
       "lat": -14.735076,
       "lng": 134.528786
-    },
-    {
-      "brand": "BP",
-      "code": "NT:08220219",
-      "name": "The Bark Hut Inn",
-      "address": "3737 Arnhem Highway, Mount Bundey, 0822, NT",
-      "state": "NT",
-      "lat": -12.9001,
-      "lng": 131.67569
     },
     {
       "brand": "Independent",

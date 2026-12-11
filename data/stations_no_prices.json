@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-11T04:21:35Z",
+  "fetched_at": "2026-12-11T11:40:22Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1265,
+  "station_count": 1264,
   "by_state": {
     "ACT": 16,
-    "NSW": 1164,
+    "NSW": 1163,
     "NT": 8,
     "QLD": 32,
     "SA": 21,
@@ -19,12 +19,12 @@
     "Chargefox": 71,
     "Independent": 65,
     "7-Eleven": 65,
-    "BP": 53,
+    "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 15,
     "Shell": 15,
+    "Ampol": 14,
     "Caltex": 13,
     "Metro Fuel": 9,
     "EVUp": 9,
@@ -32,10 +32,10 @@
     "Evie Networks": 7,
     "United": 7,
     "Pearl Energy": 5,
+    "Liberty": 5,
     "Everty": 4,
     "Shell Express": 4,
     "EG Ampol": 4,
-    "Liberty": 4,
     "Speedway": 4,
     "Budget": 3,
     "U-Go": 2,
@@ -3400,15 +3400,6 @@
       "state": "NSW",
       "lat": -33.419261,
       "lng": 149.60764
-    },
-    {
-      "brand": "BP",
-      "code": "NSW:20964",
-      "name": "Bp Kingsford",
-      "address": "368 Anzac PDE, Kingsford NSW 2032",
-      "state": "NSW",
-      "lat": -33.919706,
-      "lng": 151.226723
     },
     {
       "brand": "BP",
@@ -11052,9 +11043,9 @@
       "lat": -27.976853,
       "lng": 153.411357,
       "unavailable_fuels": [
-        "E10",
         "Premium Diesel",
-        "U91"
+        "U91",
+        "U95"
       ]
     },
     {
@@ -11375,21 +11366,6 @@
       ]
     },
     {
-      "brand": "Ampol",
-      "code": "VIC:Yw2z5aP79w6veKvaSGRbQ0njezIlCts6UZb8rmtCJCo=",
-      "name": "Ampol Yarrawonga",
-      "address": "53 TELFORD STREET, Yarrawonga, 3730",
-      "state": "VIC",
-      "lat": -36.01802411,
-      "lng": 146.00426279,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "VIC:mCLy5LVa9a0SixEFe/OR+X+ByeAARLmlUYE3eNnzwMs=",
       "name": "Birchip Motel & Caravan Park",
@@ -11502,6 +11478,20 @@
         "E10",
         "U91",
         "U98"
+      ]
+    },
+    {
+      "brand": "Liberty",
+      "code": "VIC:q0ZDVB2DzQfwVyp7ktR+dDrSAKuqCQtqwmcwqq5OheQ=",
+      "name": "LIberty Stanhope",
+      "address": "86 Midland Highway, STANHOPE, 3623",
+      "state": "VIC",
+      "lat": -36.44672091,
+      "lng": 144.99345538,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "U91"
       ]
     },
     {

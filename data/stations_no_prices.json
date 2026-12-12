@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T12:17:59Z",
+  "fetched_at": "2026-12-12T23:16:48Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1270,
   "by_state": {
@@ -7,8 +7,8 @@
     "NSW": 1163,
     "NT": 8,
     "QLD": 32,
-    "SA": 22,
-    "VIC": 29
+    "SA": 23,
+    "VIC": 28
   },
   "by_brand": {
     "Exploren": 236,
@@ -19,7 +19,7 @@
     "Chargefox": 71,
     "Independent": 65,
     "7-Eleven": 65,
-    "BP": 53,
+    "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -29,8 +29,8 @@
     "Mobil": 10,
     "Metro Fuel": 9,
     "EVUp": 9,
+    "United": 8,
     "Evie Networks": 7,
-    "United": 7,
     "EG Ampol": 6,
     "Pearl Energy": 5,
     "Liberty": 5,
@@ -11366,6 +11366,24 @@
       "lng": 139.597512
     },
     {
+      "brand": "United",
+      "code": "SA:61577240",
+      "name": "United Queenstown",
+      "address": "1-7 Port Road, SA 5014",
+      "state": "SA",
+      "lat": -34.868322,
+      "lng": 138.517112,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "E85",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "7-Eleven",
       "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
       "name": "7-Eleven Hoppers Crossing Central",
@@ -11377,20 +11395,6 @@
         "Premium Diesel",
         "U91",
         "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "BP",
-      "code": "VIC:xo21jK4etTzsRzqhsrD+YgsgZ0PUVvL2S+WRxur3V+k=",
-      "name": "BP Tremont",
-      "address": "100 Mount Dandenong Tourist Road, tremont, 3785",
-      "state": "VIC",
-      "lat": -37.88654729,
-      "lng": 145.32778884,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
         "U98"
       ]
     },

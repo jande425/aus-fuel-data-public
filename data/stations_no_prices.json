@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-11T21:54:25Z",
+  "fetched_at": "2026-12-12T06:40:20Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1266,
+  "station_count": 1270,
   "by_state": {
     "ACT": 16,
     "NSW": 1164,
     "NT": 8,
     "QLD": 32,
     "SA": 21,
-    "VIC": 25
+    "VIC": 29
   },
   "by_brand": {
     "Exploren": 236,
@@ -19,7 +19,7 @@
     "Chargefox": 71,
     "Independent": 65,
     "7-Eleven": 65,
-    "BP": 52,
+    "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -31,14 +31,14 @@
     "Mobil": 9,
     "Evie Networks": 7,
     "United": 7,
-    "Pearl Energy": 5,
+    "Pearl Energy": 6,
+    "EG Ampol": 6,
     "Liberty": 5,
     "Everty": 4,
     "Shell Express": 4,
-    "EG Ampol": 4,
     "Speedway": 4,
-    "U-Go": 3,
     "Budget": 3,
+    "U-Go": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
@@ -49,6 +49,7 @@
     "Arko Energy": 1,
     "Solo": 1,
     "Pacific Fuel Solutions": 1,
+    "IOR": 1,
     "MILDURA SERVO": 1,
     "Texan Petroleum": 1
   },
@@ -7605,6 +7606,15 @@
       "lng": 147.368241
     },
     {
+      "brand": "Pearl Energy",
+      "code": "NSW:19701",
+      "name": "Pearl Energy Thornton",
+      "address": "5 Glenwood DR, Thornton NSW 2322",
+      "state": "NSW",
+      "lat": -32.790016,
+      "lng": 151.634999
+    },
+    {
       "brand": "Independent EV",
       "code": "NSW:19376",
       "name": "Pennant Hills Market Place",
@@ -10180,15 +10190,6 @@
     },
     {
       "brand": "U-Go",
-      "code": "NSW:17297",
-      "name": "U-Go Mount Colah",
-      "address": "603 Pacific Hwy, MOUNT COLAH NSW 2079",
-      "state": "NSW",
-      "lat": -33.670381,
-      "lng": 151.115192
-    },
-    {
-      "brand": "U-Go",
       "code": "NSW:17322",
       "name": "U-Go Raymond Terrace (Unmanned)",
       "address": "136-138 Adelaide ST, Raymond Terrace NSW 2324",
@@ -11375,6 +11376,20 @@
       ]
     },
     {
+      "brand": "BP",
+      "code": "VIC:xo21jK4etTzsRzqhsrD+YgsgZ0PUVvL2S+WRxur3V+k=",
+      "name": "BP Tremont",
+      "address": "100 Mount Dandenong Tourist Road, tremont, 3785",
+      "state": "VIC",
+      "lat": -37.88654729,
+      "lng": 145.32778884,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "VIC:mCLy5LVa9a0SixEFe/OR+X+ByeAARLmlUYE3eNnzwMs=",
       "name": "Birchip Motel & Caravan Park",
@@ -11461,6 +11476,36 @@
     },
     {
       "brand": "EG Ampol",
+      "code": "VIC:o5+Hb4hNFYeOCcA0AUFR+lAXau/DA7MwFVM9bTThr/E=",
+      "name": "EG Ampol Benalla",
+      "address": "135 Bridge Street east, Benalla, 3672",
+      "state": "VIC",
+      "lat": -36.549740249087066,
+      "lng": 145.98856243829982,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "VIC:MxlJkbIEi0E+HgCny20T4wENgCJ2yXc2QAE7ypQQjsw=",
+      "name": "EG Ampol Bulleen",
+      "address": "15-17 Manningham Road, Bulleen, 3105",
+      "state": "VIC",
+      "lat": -37.76246464,
+      "lng": 145.083967,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "EG Ampol",
       "code": "VIC:kdema6y0mxy1seszYclAiWs215UTN8/fUnil5DBgxao=",
       "name": "EG Ampol Camberwell",
       "address": "550 Riversdale Road, Camberwell, 3124",
@@ -11487,6 +11532,18 @@
         "E10",
         "U91",
         "U98"
+      ]
+    },
+    {
+      "brand": "IOR",
+      "code": "VIC:X+n0FYTVctveYga3vvveRwerzsJaG8mk1g4S+TzJGKo=",
+      "name": "IOR Shepparton",
+      "address": "11 Enterprise Drive, SHEPPARTON, 3630",
+      "state": "VIC",
+      "lat": -36.38562113,
+      "lng": 145.4297932,
+      "unavailable_fuels": [
+        "Diesel"
       ]
     },
     {

@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-13T20:48:05Z",
+  "fetched_at": "2026-12-13T23:43:55Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1270,
+  "station_count": 1268,
   "by_state": {
     "ACT": 16,
-    "NSW": 1164,
+    "NSW": 1165,
     "NT": 8,
     "QLD": 32,
-    "SA": 22,
-    "VIC": 28
+    "SA": 21,
+    "VIC": 26
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
-    "Independent EV": 111,
+    "Independent EV": 100,
     "Reddy Express": 76,
     "Chargefox": 71,
-    "Independent": 66,
+    "Independent": 67,
     "7-Eleven": 65,
     "BP": 52,
     "NRMA": 45,
@@ -26,17 +26,18 @@
     "Shell": 15,
     "Ampol": 14,
     "Caltex": 13,
+    "Solar Hub Charge": 11,
     "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 9,
-    "United": 8,
     "Evie Networks": 7,
+    "United": 7,
     "EG Ampol": 6,
     "Pearl Energy": 5,
     "Liberty": 5,
     "Everty": 4,
-    "Shell Express": 4,
     "Speedway": 4,
+    "Shell Express": 3,
     "Budget": 3,
     "U-Go": 2,
     "Puma Energy": 2,
@@ -49,9 +50,8 @@
     "Arko Energy": 1,
     "Solo": 1,
     "Pacific Fuel Solutions": 1,
-    "MILDURA SERVO": 1,
-    "Texan Petroleum": 1,
-    "IOR": 1
+    "IOR": 1,
+    "Texan Petroleum": 1
   },
   "stations": [
     {
@@ -64,7 +64,7 @@
       "lng": 149.122506
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "ACT:20999",
       "name": "Australian War Memorial (Poppy cafe underground car park)",
       "address": "Treloar Crescent Campbell ACT 2612",
@@ -91,7 +91,7 @@
       "lng": 149.12861
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "ACT:21001",
       "name": "Equinox Business Park AC Charger",
       "address": "70 Kent ST, Deakin ACT 2600",
@@ -118,7 +118,7 @@
       "lng": 149.068327
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "ACT:21000",
       "name": "Linq Apartments AC Charger",
       "address": "99 Eastern Valley WAY, Belconnen ACT 2617",
@@ -154,7 +154,7 @@
       "lng": 149.041228
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "ACT:20995",
       "name": "National Museum of Australia AC Charger",
       "address": "Lawson Crescent, Acton Peninsula Acton ACT 2601",
@@ -172,7 +172,7 @@
       "lng": 149.092857
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "ACT:20997",
       "name": "SolarHub Charge Lakeview Square",
       "address": "Lake View Square & 21 Benjamin WAY, Belconnen ACT 2617",
@@ -181,7 +181,7 @@
       "lng": 149.067802
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "ACT:21007",
       "name": "SolarHub HQ Mitchell AC Charger",
       "address": "Unit 2 157 Flemington RD, Mitchell ACT 2911",
@@ -190,13 +190,13 @@
       "lng": 149.144841
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "ACT:21005",
       "name": "The RUC @ Turner AC Charger",
       "address": "Canberra North Bowling Club 54 Mccaughey ST, Turner ACT 2612",
       "state": "ACT",
-      "lat": -35.268305,
-      "lng": 149.124317
+      "lat": -35.26781,
+      "lng": 149.123868
     },
     {
       "brand": "Exploren",
@@ -3502,13 +3502,13 @@
       "lng": 151.299607
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "NSW:21006",
       "name": "Broulee Brewhouse AC Charger",
       "address": "71 Coronation DR, Broulee NSW 2537",
       "state": "NSW",
       "lat": -35.848375,
-      "lng": 150.175825
+      "lng": 150.175798
     },
     {
       "brand": "Tesla",
@@ -4060,7 +4060,7 @@
       "lng": 150.998836
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "NSW:21002",
       "name": "Cobargo Hotel AC Charger",
       "address": "39-41 Princes HWY, Cobargo NSW 2550",
@@ -8992,13 +8992,13 @@
       "lng": 150.843991
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "NSW:20998",
       "name": "Snowpony (Wildbrumby) AC Charger",
       "address": "195 Snowy Mountains HWY, Cooma NSW 2630",
       "state": "NSW",
-      "lat": -36.240222,
-      "lng": 149.105778
+      "lat": -36.240513,
+      "lng": 149.106261
     },
     {
       "brand": "Chargefox",
@@ -9019,7 +9019,7 @@
       "lng": 151.18675
     },
     {
-      "brand": "Independent EV",
+      "brand": "Solar Hub Charge",
       "code": "NSW:21003",
       "name": "SolarHub Batemans Bay AC Charger",
       "address": "25 Vesper ST, Batemans Bay NSW 2536",
@@ -9584,6 +9584,15 @@
       "state": "NSW",
       "lat": -31.101257,
       "lng": 150.916899
+    },
+    {
+      "brand": "Independent",
+      "code": "NSW:20837",
+      "name": "Tanilba Bay Service Station",
+      "address": "46 President Wilson Walk, Tanilba Bay NSW 2319",
+      "state": "NSW",
+      "lat": -32.73381,
+      "lng": 152.001782
     },
     {
       "brand": "Evie Networks",
@@ -11361,24 +11370,6 @@
       "lng": 139.597512
     },
     {
-      "brand": "United",
-      "code": "SA:61577240",
-      "name": "United Queenstown",
-      "address": "1-7 Port Road, SA 5014",
-      "state": "SA",
-      "lat": -34.868322,
-      "lng": 138.517112,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "E85",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "7-Eleven",
       "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
       "name": "7-Eleven Hoppers Crossing Central",
@@ -11579,20 +11570,6 @@
       ]
     },
     {
-      "brand": "MILDURA SERVO",
-      "code": "VIC:Pb7TP79UazYROMgv0aE1yfvRkdU/RxhScX9EqjvUf3o=",
-      "name": "Mobil Brownhill",
-      "address": "350 Humffray Street North, BROWN HILL, 3350",
-      "state": "VIC",
-      "lat": -37.55178187,
-      "lng": 143.90276176,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "Mobil",
       "code": "VIC:48uNyjO54QYEYnL9tZ7MUrzHqnu7qN/vCIY85kwctno=",
       "name": "Mobil Cowes",
@@ -11684,21 +11661,6 @@
       "lng": 142.80341229,
       "unavailable_fuels": [
         "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Shell Express",
-      "code": "VIC:SDX9E9DBp4vu67reeU00fbrxsOiGwER8DxMERw7kR0U=",
-      "name": "Shell Express Pleasant Corner",
-      "address": "1319 Sturt ST, Ballarat, 3350",
-      "state": "VIC",
-      "lat": -37.56019409390253,
-      "lng": 143.8394595121875,
-      "unavailable_fuels": [
-        "Diesel",
-        "LPG",
         "U91",
         "U98"
       ]

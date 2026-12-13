@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-13T03:48:20Z",
+  "fetched_at": "2026-12-13T05:36:01Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1272,
+  "station_count": 1273,
   "by_state": {
     "ACT": 16,
-    "NSW": 1163,
+    "NSW": 1164,
     "NT": 8,
     "QLD": 33,
     "SA": 23,
@@ -17,7 +17,7 @@
     "Independent EV": 111,
     "Reddy Express": 76,
     "Chargefox": 71,
-    "Independent": 65,
+    "Independent": 66,
     "7-Eleven": 65,
     "BP": 52,
     "NRMA": 45,
@@ -7883,6 +7883,15 @@
       "state": "NSW",
       "lat": -33.913849,
       "lng": 151.239336
+    },
+    {
+      "brand": "Independent",
+      "code": "NSW:17341",
+      "name": "Randwick Petroleum",
+      "address": "88 Clovelly Rd, RANDWICK NSW 2031",
+      "state": "NSW",
+      "lat": -33.909141,
+      "lng": 151.248626
     },
     {
       "brand": "Exploren",

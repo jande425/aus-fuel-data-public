@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-13T03:48:20Z",
+  "fetched_at": "2026-12-13T05:36:01Z",
   "station_count": 701,
   "fuel_types": [
     "E10",
@@ -2953,7 +2953,7 @@
         "U98": 206.9,
         "Premium Diesel": 238.9
       },
-      "updated": "2026-12-13T03:40:18Z",
+      "updated": "2026-12-13T05:25:18Z",
       "lat": -34.848907,
       "lng": 138.570275
     },
@@ -5472,7 +5472,7 @@
         "U98": 215.9,
         "Premium Diesel": 244.9
       },
-      "updated": "2026-12-13T03:40:18Z",
+      "updated": "2026-12-13T05:25:18Z",
       "lat": -32.508998,
       "lng": 137.796545
     },
@@ -5886,13 +5886,15 @@
       "address": "5 Charles Tce, SA 5556",
       "state": "SA",
       "prices": {
-        "U91": 213.9,
-        "U98": 235.9,
-        "Premium Diesel": 249.9
+        "U98": 235.9
       },
-      "updated": "2026-12-04T23:40:51Z",
+      "updated": "2026-12-13T05:26:04Z",
       "lat": -33.929323,
-      "lng": 137.631827
+      "lng": 137.631827,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91"
+      ]
     },
     {
       "brand": "Perrys",

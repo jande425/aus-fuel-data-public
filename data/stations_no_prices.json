@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-13T14:46:39Z",
+  "fetched_at": "2026-12-13T20:48:05Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1274,
+  "station_count": 1270,
   "by_state": {
     "ACT": 16,
     "NSW": 1164,
     "NT": 8,
-    "QLD": 34,
-    "SA": 23,
-    "VIC": 29
+    "QLD": 32,
+    "SA": 22,
+    "VIC": 28
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,20 +18,20 @@
     "Reddy Express": 76,
     "Chargefox": 71,
     "Independent": 66,
-    "7-Eleven": 66,
+    "7-Eleven": 65,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 16,
+    "Shell": 15,
     "Ampol": 14,
     "Caltex": 13,
-    "Mobil": 10,
     "Metro Fuel": 9,
     "EVUp": 9,
+    "Mobil": 9,
     "United": 8,
     "Evie Networks": 7,
-    "EG Ampol": 7,
+    "EG Ampol": 6,
     "Pearl Energy": 5,
     "Liberty": 5,
     "Everty": 4,
@@ -49,9 +49,9 @@
     "Arko Energy": 1,
     "Solo": 1,
     "Pacific Fuel Solutions": 1,
-    "IOR": 1,
     "MILDURA SERVO": 1,
-    "Texan Petroleum": 1
+    "Texan Petroleum": 1,
+    "IOR": 1
   },
   "stations": [
     {
@@ -10748,22 +10748,6 @@
     },
     {
       "brand": "7-Eleven",
-      "code": "QLD:61477672",
-      "name": "7-Eleven Harristown",
-      "address": "Cnr Drayton Road and South Street, QLD 4350",
-      "state": "QLD",
-      "lat": -27.575953,
-      "lng": 151.939448,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
       "code": "QLD:61478320",
       "name": "7-Eleven Morayfield South",
       "address": "192 Oakey Flat Rd, QLD 4506",
@@ -11019,20 +11003,6 @@
       "lng": 149.797847
     },
     {
-      "brand": "Shell",
-      "code": "QLD:61401607",
-      "name": "Shell Currumbin",
-      "address": "59 Currumbin Creek Rd, QLD 4223",
-      "state": "QLD",
-      "lat": -28.14482582221764,
-      "lng": 153.47158649570085,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "Shell Express",
       "code": "QLD:61477716",
       "name": "Shell Express Bremer",
@@ -11160,20 +11130,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Mobil",
-      "code": "SA:61501922",
-      "name": "Cadney Homestead Roadhouse",
-      "address": "69 Stuart Highway, SA 5723",
-      "state": "SA",
-      "lat": -27.905191,
-      "lng": 134.056677,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
       ]
     },
     {
@@ -11560,21 +11516,6 @@
       "state": "VIC",
       "lat": -37.83176184,
       "lng": 145.0588319,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "VIC:1IaaLzzp2mTnL8kg2gfyAMj25i4qYg8KQfMEVbPUR6I=",
-      "name": "EG Ampol Templestowe",
-      "address": "323 Manningham Road, Templestowe lower, 3107",
-      "state": "VIC",
-      "lat": -37.77329185,
-      "lng": 145.11253692,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",

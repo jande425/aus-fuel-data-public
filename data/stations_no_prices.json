@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-14T09:18:37Z",
+  "fetched_at": "2026-12-14T17:17:35Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1271,
+  "station_count": 1272,
   "by_state": {
     "ACT": 16,
-    "NSW": 1167,
+    "NSW": 1166,
     "NT": 8,
-    "QLD": 32,
+    "QLD": 33,
     "SA": 22,
-    "VIC": 26
+    "VIC": 27
   },
   "by_brand": {
     "Exploren": 236,
@@ -33,14 +33,13 @@
     "Evie Networks": 7,
     "United": 7,
     "EG Ampol": 6,
+    "Liberty": 6,
     "Pearl Energy": 5,
-    "Liberty": 5,
     "Everty": 4,
     "Speedway": 4,
+    "U-Go": 3,
     "Shell Express": 3,
     "Budget": 3,
-    "U-Go": 2,
-    "Ampol Foodary": 2,
     "IOR": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -48,6 +47,7 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
+    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Solo": 1,
     "Pacific Fuel Solutions": 1,
@@ -2303,15 +2303,6 @@
       "state": "NSW",
       "lat": -32.719967,
       "lng": 152.135661
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:17359",
-      "name": "Ampol Foodary Cobar",
-      "address": "99 Barrier Hwy, COBAR NSW 2835",
-      "state": "NSW",
-      "lat": -31.496461,
-      "lng": 145.827497
     },
     {
       "brand": "Ampol Foodary",
@@ -10919,6 +10910,20 @@
       "lng": 145.543411
     },
     {
+      "brand": "Liberty",
+      "code": "QLD:61451576",
+      "name": "Liberty Rockhampton",
+      "address": "49 Gladstone Rd, QLD 4700",
+      "state": "QLD",
+      "lat": -23.389561,
+      "lng": 150.506979,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95"
+      ]
+    },
+    {
       "brand": "Mobil",
       "code": "QLD:61402654",
       "name": "Mobil Barcaldine",
@@ -11747,6 +11752,21 @@
       "state": "VIC",
       "lat": -37.940833216040616,
       "lng": 145.10204423925694,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "U-Go",
+      "code": "VIC:68PeYi9ledxMlwPMXc0RzVOUgNhAfYVN2jquJm8kiGU=",
+      "name": "U-Go Coburg",
+      "address": "114-116 Sydney Road, Coburg, 3058",
+      "state": "VIC",
+      "lat": -37.751959064305034,
+      "lng": 144.9650125970521,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",

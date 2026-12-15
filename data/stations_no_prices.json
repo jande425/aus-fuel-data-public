@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-14T17:17:35Z",
+  "fetched_at": "2026-12-15T03:56:45Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1272,
   "by_state": {
     "ACT": 16,
-    "NSW": 1166,
+    "NSW": 1168,
     "NT": 8,
-    "QLD": 33,
+    "QLD": 31,
     "SA": 22,
     "VIC": 27
   },
@@ -17,14 +17,14 @@
     "Independent EV": 100,
     "Reddy Express": 76,
     "Chargefox": 71,
-    "Independent": 66,
+    "Independent": 67,
     "7-Eleven": 66,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 15,
     "Shell": 15,
+    "Ampol": 14,
     "Caltex": 13,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
@@ -32,17 +32,18 @@
     "Mobil": 9,
     "Evie Networks": 7,
     "United": 7,
-    "EG Ampol": 6,
     "Liberty": 6,
+    "EG Ampol": 5,
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
-    "U-Go": 3,
     "Shell Express": 3,
     "Budget": 3,
+    "Metro Petroleum": 3,
+    "U-Go": 2,
     "IOR": 2,
     "Puma Energy": 2,
-    "Metro Petroleum": 2,
+    "Lowes": 1,
     "Westside": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
@@ -5032,6 +5033,15 @@
       "lng": 150.204197
     },
     {
+      "brand": "Ampol",
+      "code": "NSW:1508",
+      "name": "Hastings Co-op",
+      "address": "4 High Street, Wauchope NSW 2446",
+      "state": "NSW",
+      "lat": -31.457996,
+      "lng": 152.735295
+    },
+    {
       "brand": "Tesla",
       "code": "NSW:19249",
       "name": "Heatherbrae Supercharger",
@@ -6398,6 +6408,15 @@
       "state": "NSW",
       "lat": -34.311796,
       "lng": 148.294912
+    },
+    {
+      "brand": "Lowes",
+      "code": "NSW:16896",
+      "name": "Lowes Petroleum Service",
+      "address": "13 Midkin St, GARAH NSW 2405",
+      "state": "NSW",
+      "lat": -29.07392,
+      "lng": 149.633614
     },
     {
       "brand": "NRMA",
@@ -10765,22 +10784,6 @@
       "lng": 137.973541
     },
     {
-      "brand": "7-Eleven",
-      "code": "QLD:61478320",
-      "name": "7-Eleven Morayfield South",
-      "address": "192 Oakey Flat Rd, QLD 4506",
-      "state": "QLD",
-      "lat": -27.12728230310888,
-      "lng": 152.94200808207015,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -10788,19 +10791,6 @@
       "state": "QLD",
       "lat": -23.585442,
       "lng": 148.886781,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel"
-      ]
-    },
-    {
-      "brand": "Ampol",
-      "code": "QLD:61402916",
-      "name": "Ampol Gracemere Diesel Stop",
-      "address": "63 Sommerset Road, QLD 4702",
-      "state": "QLD",
-      "lat": -23.447002,
-      "lng": 150.437431,
       "unavailable_fuels": [
         "Diesel",
         "Premium Diesel"
@@ -11137,18 +11127,6 @@
       "lng": 145.871647
     },
     {
-      "brand": "Ampol",
-      "code": "SA:61501593",
-      "name": "Ampol Port Augusta Diesel Stop",
-      "address": "Old Tarcoola Rd, SA 5700",
-      "state": "SA",
-      "lat": -32.47148531740156,
-      "lng": 137.7378382109756,
-      "unavailable_fuels": [
-        "Diesel"
-      ]
-    },
-    {
       "brand": "BP",
       "code": "SA:61501499",
       "name": "BP Goolwa",
@@ -11397,6 +11375,19 @@
     },
     {
       "brand": "Independent",
+      "code": "SA:61501813",
+      "name": "Sutton Ford",
+      "address": "14 Ian Oliver Drive, SA 5330",
+      "state": "SA",
+      "lat": -34.183221,
+      "lng": 139.991695,
+      "unavailable_fuels": [
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Independent",
       "code": "SA:61577389",
       "name": "Swan Reach General Store",
       "address": "47-49 Anzac Avenue, SA 5354",
@@ -11413,6 +11404,22 @@
       "lat": -37.86298282,
       "lng": 144.68437998,
       "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "VIC:Q+88llD+P8JT0NH0KK4rlGgteMFASPaYuOSkKm5htkk=",
+      "name": "7-Eleven Pakenham",
+      "address": "1280 Koo Wee Rup Road, Pakenham, 3810",
+      "state": "VIC",
+      "lat": -38.08529755,
+      "lng": 145.49146362,
+      "unavailable_fuels": [
+        "E10",
         "Premium Diesel",
         "U91",
         "U95",
@@ -11506,21 +11513,6 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "VIC:o5+Hb4hNFYeOCcA0AUFR+lAXau/DA7MwFVM9bTThr/E=",
-      "name": "EG Ampol Benalla",
-      "address": "135 Bridge Street east, Benalla, 3672",
-      "state": "VIC",
-      "lat": -36.549740249087066,
-      "lng": 145.98856243829982,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
       "code": "VIC:MxlJkbIEi0E+HgCny20T4wENgCJ2yXc2QAE7ypQQjsw=",
       "name": "EG Ampol Bulleen",
       "address": "15-17 Manningham Road, Bulleen, 3105",
@@ -11567,7 +11559,7 @@
     {
       "brand": "IOR",
       "code": "VIC:X+n0FYTVctveYga3vvveRwerzsJaG8mk1g4S+TzJGKo=",
-      "name": "IOR Shepparton",
+      "name": "IOR Shepparton - Temporarily Closed",
       "address": "11 Enterprise Drive, SHEPPARTON, 3630",
       "state": "VIC",
       "lat": -36.38562113,
@@ -11588,6 +11580,21 @@
         "Diesel",
         "E10",
         "U91"
+      ]
+    },
+    {
+      "brand": "Metro Petroleum",
+      "code": "VIC:PQQ7driG12Os+qrcuTYVEZvs8DO5aNGeXtGzqhdUuPg=",
+      "name": "Metro Morwell",
+      "address": "134 George Street, Morwell, 3875",
+      "state": "VIC",
+      "lat": -38.23902734,
+      "lng": 146.39959197,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {
@@ -11752,21 +11759,6 @@
       "state": "VIC",
       "lat": -37.940833216040616,
       "lng": 145.10204423925694,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "VIC:68PeYi9ledxMlwPMXc0RzVOUgNhAfYVN2jquJm8kiGU=",
-      "name": "U-Go Coburg",
-      "address": "114-116 Sydney Road, Coburg, 3058",
-      "state": "VIC",
-      "lat": -37.751959064305034,
-      "lng": 144.9650125970521,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",

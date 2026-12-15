@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-15T03:56:45Z",
+  "fetched_at": "2026-12-15T07:03:46Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1272,
   "by_state": {
     "ACT": 16,
-    "NSW": 1168,
+    "NSW": 1169,
     "NT": 8,
     "QLD": 31,
-    "SA": 22,
+    "SA": 21,
     "VIC": 27
   },
   "by_brand": {
@@ -18,23 +18,23 @@
     "Reddy Express": 76,
     "Chargefox": 71,
     "Independent": 67,
-    "7-Eleven": 66,
+    "7-Eleven": 65,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 15,
+    "Shell": 16,
     "Ampol": 14,
     "Caltex": 13,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 9,
+    "United": 8,
     "Evie Networks": 7,
-    "United": 7,
-    "Liberty": 6,
-    "EG Ampol": 5,
+    "EG Ampol": 6,
     "Pearl Energy": 5,
+    "Liberty": 5,
     "Everty": 4,
     "Speedway": 4,
     "Shell Express": 3,
@@ -43,7 +43,6 @@
     "U-Go": 2,
     "IOR": 2,
     "Puma Energy": 2,
-    "Lowes": 1,
     "Westside": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
@@ -477,15 +476,6 @@
       "state": "NSW",
       "lat": -33.907829,
       "lng": 150.865922
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "NSW:17134",
-      "name": "7-Eleven Greenacre",
-      "address": "301 Hume HWY, Greenacre NSW 2190",
-      "state": "NSW",
-      "lat": -33.905247,
-      "lng": 151.041867
     },
     {
       "brand": "7-Eleven",
@@ -4404,6 +4394,15 @@
     },
     {
       "brand": "EG Ampol",
+      "code": "NSW:682",
+      "name": "EG Ampol Greenacre",
+      "address": "51 Roberts Road (Cnr Amarina St), Greenacre NSW 2190",
+      "state": "NSW",
+      "lat": -33.90031,
+      "lng": 151.065549
+    },
+    {
+      "brand": "EG Ampol",
       "code": "NSW:605",
       "name": "EG Ampol North Narrabeen",
       "address": "1412-1414 Pittwater Road, North Narrabeen NSW 2101",
@@ -6408,15 +6407,6 @@
       "state": "NSW",
       "lat": -34.311796,
       "lng": 148.294912
-    },
-    {
-      "brand": "Lowes",
-      "code": "NSW:16896",
-      "name": "Lowes Petroleum Service",
-      "address": "13 Midkin St, GARAH NSW 2405",
-      "state": "NSW",
-      "lat": -29.07392,
-      "lng": 149.633614
     },
     {
       "brand": "NRMA",
@@ -10245,6 +10235,15 @@
     },
     {
       "brand": "United",
+      "code": "NSW:457",
+      "name": "United Petroleum Kemps Creek",
+      "address": "1465-1467 Elizabeth Drive, Kemps Creek NSW 2178",
+      "state": "NSW",
+      "lat": -33.879605,
+      "lng": 150.788879
+    },
+    {
+      "brand": "United",
       "code": "NSW:2218",
       "name": "United Petroleum Pty Ltd",
       "address": "7 Merinee Rd, WEST GOSFORD NSW 2250",
@@ -10359,6 +10358,15 @@
       "state": "NSW",
       "lat": -35.115316,
       "lng": 147.357268
+    },
+    {
+      "brand": "Shell",
+      "code": "NSW:18477",
+      "name": "Wagga Fuel (Leeton)",
+      "address": "98 Kurrajong Av, Leeton NSW 2705",
+      "state": "NSW",
+      "lat": -34.55486,
+      "lng": 146.408893
     },
     {
       "brand": "NRMA",
@@ -11177,20 +11185,6 @@
       "lng": 137.776586,
       "unavailable_fuels": [
         "U91"
-      ]
-    },
-    {
-      "brand": "Liberty",
-      "code": "SA:61501536",
-      "name": "Coffin Bay Supermarket",
-      "address": "149-151 Esplanade, SA 5607",
-      "state": "SA",
-      "lat": -34.621946,
-      "lng": 135.466611,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U98"
       ]
     },
     {

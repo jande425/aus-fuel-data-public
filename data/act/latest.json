@@ -2,7 +2,7 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-12-15T07:03:46Z",
+  "fetched_at": "2026-12-15T14:57:42Z",
   "station_count": 61,
   "fuel_types": [
     "E10",
@@ -23,9 +23,11 @@
       "state": "ACT",
       "prices": {
         "E10": 199.5,
-        "Premium Diesel": 259.5
+        "U98": 226.5,
+        "Premium Diesel": 259.5,
+        "U91": 201.5
       },
-      "updated": "2026-12-14T01:37:17Z",
+      "updated": "2026-12-15T11:00:03Z",
       "lat": -35.19353,
       "lng": 149.086935
     },
@@ -979,12 +981,12 @@
       "address": "Mobil Outlet 15 Barrier ST, Fyshwick ACT 2609",
       "state": "ACT",
       "prices": {
-        "E10": 189.9,
-        "U98": 214.9,
-        "Premium Diesel": 236.9,
-        "U91": 194.9
+        "E10": 184.9,
+        "U98": 209.9,
+        "Premium Diesel": 231.9,
+        "U91": 189.9
       },
-      "updated": "2026-12-14T18:01:45Z",
+      "updated": "2026-12-15T08:13:40Z",
       "lat": -35.329111,
       "lng": 149.172604
     },

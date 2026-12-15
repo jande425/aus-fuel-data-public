@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-15T07:03:46Z",
+  "fetched_at": "2026-12-15T14:57:42Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1272,
   "by_state": {
     "ACT": 16,
     "NSW": 1169,
     "NT": 8,
-    "QLD": 31,
-    "SA": 21,
+    "QLD": 32,
+    "SA": 20,
     "VIC": 27
   },
   "by_brand": {
@@ -19,7 +19,7 @@
     "Chargefox": 71,
     "Independent": 67,
     "7-Eleven": 65,
-    "BP": 52,
+    "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -30,24 +30,24 @@
     "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 9,
-    "United": 8,
     "Evie Networks": 7,
+    "United": 7,
     "EG Ampol": 6,
     "Pearl Energy": 5,
     "Liberty": 5,
     "Everty": 4,
     "Speedway": 4,
+    "U-Go": 3,
     "Shell Express": 3,
     "Budget": 3,
     "Metro Petroleum": 3,
-    "U-Go": 2,
+    "Ampol Foodary": 2,
     "IOR": 2,
     "Puma Energy": 2,
     "Westside": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Solo": 1,
     "Pacific Fuel Solutions": 1,
@@ -2303,6 +2303,15 @@
       "state": "NSW",
       "lat": -29.919141,
       "lng": 153.06953
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:2697",
+      "name": "Ampol Foodary Swansea",
+      "address": "126 Pacific Hwy, SWANSEA NSW 2281",
+      "state": "NSW",
+      "lat": -33.088127,
+      "lng": 151.638255
     },
     {
       "brand": "Ampol",
@@ -10235,15 +10244,6 @@
     },
     {
       "brand": "United",
-      "code": "NSW:457",
-      "name": "United Petroleum Kemps Creek",
-      "address": "1465-1467 Elizabeth Drive, Kemps Creek NSW 2178",
-      "state": "NSW",
-      "lat": -33.879605,
-      "lng": 150.788879
-    },
-    {
-      "brand": "United",
       "code": "NSW:2218",
       "name": "United Petroleum Pty Ltd",
       "address": "7 Merinee Rd, WEST GOSFORD NSW 2250",
@@ -11110,6 +11110,21 @@
       "lng": 143.549026
     },
     {
+      "brand": "U-Go",
+      "code": "QLD:61401411",
+      "name": "U-Go Jindalee",
+      "address": "61 Yallambee Rd, QLD 4074",
+      "state": "QLD",
+      "lat": -27.53652255708178,
+      "lng": 152.941938,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11133,21 +11148,6 @@
       "state": "QLD",
       "lat": -16.916483,
       "lng": 145.871647
-    },
-    {
-      "brand": "BP",
-      "code": "SA:61501499",
-      "name": "BP Goolwa",
-      "address": "36 Cadell St, SA 5214",
-      "state": "SA",
-      "lat": -35.499684,
-      "lng": 138.781024,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
     },
     {
       "brand": "Independent",

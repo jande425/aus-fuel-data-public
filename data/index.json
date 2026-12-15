@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T07:03:46Z",
+  "last_updated": "2026-12-15T14:57:42Z",
   "total_stations": 7911,
   "total_states": 8,
   "fuel_types": [
@@ -19,58 +19,58 @@
   "states": {
     "ACT": {
       "station_count": 61,
-      "price_count": 257,
+      "price_count": 259,
       "file": "act/latest.json",
-      "checksum": "d8ddd843",
-      "size_bytes": 24833
+      "checksum": "80cbb476",
+      "size_bytes": 24877
     },
     "NSW": {
       "station_count": 2115,
-      "price_count": 8457,
+      "price_count": 8451,
       "file": "nsw/latest.json",
-      "checksum": "a4321ce3",
-      "size_bytes": 840551
+      "checksum": "cb8cb9d2",
+      "size_bytes": 840388
     },
     "NT": {
       "station_count": 207,
       "price_count": 560,
       "file": "nt/latest.json",
-      "checksum": "2227637e",
+      "checksum": "07be07bc",
       "size_bytes": 78280
     },
     "QLD": {
-      "station_count": 1782,
-      "price_count": 6921,
+      "station_count": 1781,
+      "price_count": 6916,
       "file": "qld/latest.json",
-      "checksum": "b14237e1",
-      "size_bytes": 704080
+      "checksum": "74eb3831",
+      "size_bytes": 703722
     },
     "SA": {
-      "station_count": 704,
-      "price_count": 2495,
+      "station_count": 705,
+      "price_count": 2499,
       "file": "sa/latest.json",
-      "checksum": "172489f4",
-      "size_bytes": 272796
+      "checksum": "1e927a72",
+      "size_bytes": 273167
     },
     "TAS": {
       "station_count": 297,
       "price_count": 1443,
       "file": "tas/latest.json",
-      "checksum": "9a98b3f9",
+      "checksum": "123c2731",
       "size_bytes": 125239
     },
     "VIC": {
       "station_count": 1741,
       "price_count": 7110,
       "file": "vic/latest.json",
-      "checksum": "327ae013",
+      "checksum": "2792908a",
       "size_bytes": 781821
     },
     "WA": {
       "station_count": 1004,
       "price_count": 3409,
       "file": "wa/latest.json",
-      "checksum": "c0f995de",
+      "checksum": "ccffa152",
       "size_bytes": 630887
     }
   },

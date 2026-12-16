@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-16T04:02:56Z",
+  "fetched_at": "2026-12-16T08:00:29Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1275,
+  "station_count": 1276,
   "by_state": {
     "ACT": 16,
-    "NSW": 1172,
+    "NSW": 1171,
     "NT": 7,
-    "QLD": 33,
+    "QLD": 35,
     "SA": 20,
     "VIC": 27
   },
@@ -23,8 +23,8 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 18,
-    "Ampol": 14,
+    "Shell": 17,
+    "Ampol": 15,
     "Caltex": 13,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
@@ -33,9 +33,9 @@
     "Evie Networks": 7,
     "United": 7,
     "EG Ampol": 6,
+    "U-Go": 5,
     "Pearl Energy": 5,
     "Liberty": 5,
-    "U-Go": 4,
     "Everty": 4,
     "Speedway": 4,
     "Shell Express": 3,
@@ -7391,15 +7391,6 @@
     },
     {
       "brand": "Shell",
-      "code": "NSW:20994",
-      "name": "OTR Cooranbong M1 Northbound",
-      "address": "266 Newport RD, Cooranbong NSW 2265",
-      "state": "NSW",
-      "lat": -33.06816,
-      "lng": 151.475472
-    },
-    {
-      "brand": "Shell",
       "code": "NSW:20074",
       "name": "OTR Hamilton Tudor Street",
       "address": "56 Tudor ST, Hamilton NSW 2303",
@@ -10840,6 +10831,19 @@
     },
     {
       "brand": "Ampol",
+      "code": "QLD:61402872",
+      "name": "Ampol Bundamba (Citiswich) Diesel Stop",
+      "address": "1  Hawkins Crescent, QLD 4304",
+      "state": "QLD",
+      "lat": -27.588499,
+      "lng": 152.818139,
+      "unavailable_fuels": [
+        "Diesel",
+        "Premium Diesel"
+      ]
+    },
+    {
+      "brand": "Ampol",
       "code": "QLD:61402302",
       "name": "Ampol John St",
       "address": "184 John Street, QLD 4650",
@@ -11150,6 +11154,22 @@
       "state": "QLD",
       "lat": -18.290183,
       "lng": 143.549026
+    },
+    {
+      "brand": "U-Go",
+      "code": "QLD:61401756",
+      "name": "U-Go Brassall",
+      "address": "60 Hunter Street, QLD 4305",
+      "state": "QLD",
+      "lat": -27.596451,
+      "lng": 152.745693,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "U-Go",

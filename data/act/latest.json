@@ -2,7 +2,7 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-12-16T04:02:56Z",
+  "fetched_at": "2026-12-16T08:00:29Z",
   "station_count": 62,
   "fuel_types": [
     "E10",
@@ -172,9 +172,9 @@
         "U95": 223.4,
         "U98": 229.9,
         "Premium Diesel": 261.9,
-        "U91": 204.9
+        "U91": 204.4
       },
-      "updated": "2026-12-15T22:07:25Z",
+      "updated": "2026-12-16T04:32:24Z",
       "lat": -35.378878,
       "lng": 149.057528
     },
@@ -318,9 +318,9 @@
         "E10": 201.9,
         "U95": 220.9,
         "U98": 229.9,
-        "Premium Diesel": 259.9
+        "Premium Diesel": 255.9
       },
-      "updated": "2026-12-13T20:22:23Z",
+      "updated": "2026-12-16T04:18:25Z",
       "lat": -35.252979,
       "lng": 149.073175
     },
@@ -350,9 +350,9 @@
         "E10": 198.9,
         "U95": 217.9,
         "U98": 226.9,
-        "Premium Diesel": 259.9
+        "Premium Diesel": 255.9
       },
-      "updated": "2026-12-14T21:22:28Z",
+      "updated": "2026-12-16T04:18:25Z",
       "lat": -35.224985,
       "lng": 149.165864
     },
@@ -737,10 +737,10 @@
         "E10": 199.9,
         "LPG": 120.9,
         "U98": 227.9,
-        "Premium Diesel": 259.9,
+        "Premium Diesel": 258.9,
         "U91": 201.9
       },
-      "updated": "2026-12-16T03:48:19Z",
+      "updated": "2026-12-16T06:06:37Z",
       "lat": -35.365,
       "lng": 149.094
     },
@@ -962,7 +962,7 @@
     {
       "brand": "Metro Fuel",
       "code": "ACT:20984",
-      "name": "Metro Petroleum Tuggeranong (Self-serve)",
+      "name": "Metro Petroleum Tuggeranong",
       "address": "185 Scollay ST, Greenway ACT 2900",
       "state": "ACT",
       "prices": {

@@ -1,21 +1,21 @@
 {
-  "fetched_at": "2026-12-16T21:52:30Z",
+  "fetched_at": "2026-12-16T23:43:17Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1274,
+  "station_count": 1276,
   "by_state": {
     "ACT": 16,
     "NSW": 1171,
     "NT": 7,
     "QLD": 32,
-    "SA": 20,
-    "VIC": 28
+    "SA": 21,
+    "VIC": 29
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 77,
+    "Reddy Express": 76,
     "Chargefox": 71,
     "7-Eleven": 67,
     "Independent": 64,
@@ -44,13 +44,15 @@
     "Ampol Foodary": 2,
     "IOR": 2,
     "Puma Energy": 2,
+    "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
     "Westside": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
     "Arko Energy": 1,
-    "Pacific Fuel Solutions": 1,
+    "On the Run": 1,
+    "Jamo Central": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -8137,6 +8139,15 @@
       "lng": 151.207495
     },
     {
+      "brand": "Shell",
+      "code": "NSW:18708",
+      "name": "S24 Broken Hill Blende Street",
+      "address": "1 Blende ST, Broken Hill NSW 2880",
+      "state": "NSW",
+      "lat": -31.964603,
+      "lng": 141.453491
+    },
+    {
       "brand": "Exploren",
       "code": "NSW:20473",
       "name": "SP103806 - LPC House",
@@ -10378,15 +10389,6 @@
       "lng": 147.357268
     },
     {
-      "brand": "Shell",
-      "code": "NSW:18477",
-      "name": "Wagga Fuel (Leeton)",
-      "address": "98 Kurrajong Av, Leeton NSW 2705",
-      "state": "NSW",
-      "lat": -34.55486,
-      "lng": 146.408893
-    },
-    {
       "brand": "NRMA",
       "code": "NSW:19527",
       "name": "Wagga Wagga Cross St Car Park",
@@ -11330,6 +11332,21 @@
       ]
     },
     {
+      "brand": "On the Run",
+      "code": "SA:61501910",
+      "name": "OTR Moana",
+      "address": "52 Babbacombe Dr, SA 5169",
+      "state": "SA",
+      "lat": -35.21410057413337,
+      "lng": 138.4791344490738,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "SA:61577334",
       "name": "One Tree Hill General Store and Dinner",
@@ -11567,6 +11584,19 @@
       ]
     },
     {
+      "brand": "Jamo Central",
+      "code": "VIC:ggZk2pgE1tUOBbc6zf70DN0SoCETslnm7sUpm12bbuc=",
+      "name": "Jamo Central",
+      "address": "9 Perkins Street, JAMIESON, 3723",
+      "state": "VIC",
+      "lat": -37.30149807,
+      "lng": 146.1371324,
+      "unavailable_fuels": [
+        "Diesel",
+        "U98"
+      ]
+    },
+    {
       "brand": "Liberty",
       "code": "VIC:q0ZDVB2DzQfwVyp7ktR+dDrSAKuqCQtqwmcwqq5OheQ=",
       "name": "LIberty Stanhope",
@@ -11617,6 +11647,21 @@
       "lng": 147.5926446,
       "unavailable_fuels": [
         "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Pacific Fuel Solutions",
+      "code": "VIC:bZ6qLLIs7762mMByYbTSKd4LPmoki9noWk1kglnclZg=",
+      "name": "Pacific Fuel Solutions Ferntree Gully",
+      "address": "962 Burwood Highway, Ferntree Gully, 3156",
+      "state": "VIC",
+      "lat": -37.88683268,
+      "lng": 145.28493661,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
         "U91",
         "U98"
       ]
@@ -11703,21 +11748,6 @@
       "lng": 142.49125854992366,
       "unavailable_fuels": [
         "Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Reddy Express",
-      "code": "VIC:O9yiqHm1l9/8xSFHcF1nAZeeaIgTFXKucY31afgpBBE=",
-      "name": "Shell Reddy Express ST Kilda",
-      "address": "120-134 Barkly ST, ST KILDA, 3182",
-      "state": "VIC",
-      "lat": -37.865520433998554,
-      "lng": 144.98175149520932,
-      "unavailable_fuels": [
-        "Premium Diesel",
         "U91",
         "U95",
         "U98"

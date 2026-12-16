@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T00:36:59Z",
-  "total_stations": 7909,
+  "last_updated": "2026-12-16T04:02:56Z",
+  "total_stations": 7916,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -21,56 +21,56 @@
       "station_count": 62,
       "price_count": 264,
       "file": "act/latest.json",
-      "checksum": "7ef60c59",
-      "size_bytes": 25295
+      "checksum": "2bd9db8e",
+      "size_bytes": 25282
     },
     "NSW": {
-      "station_count": 2111,
-      "price_count": 8436,
+      "station_count": 2113,
+      "price_count": 8441,
       "file": "nsw/latest.json",
-      "checksum": "a2b65e88",
-      "size_bytes": 838865
+      "checksum": "57cebeaa",
+      "size_bytes": 839558
     },
     "NT": {
       "station_count": 208,
-      "price_count": 560,
+      "price_count": 561,
       "file": "nt/latest.json",
-      "checksum": "096393be",
-      "size_bytes": 78608
+      "checksum": "df468cc0",
+      "size_bytes": 78630
     },
     "QLD": {
       "station_count": 1781,
-      "price_count": 6911,
+      "price_count": 6913,
       "file": "qld/latest.json",
-      "checksum": "68442e98",
-      "size_bytes": 703515
+      "checksum": "ccd34163",
+      "size_bytes": 703615
     },
     "SA": {
-      "station_count": 703,
-      "price_count": 2492,
+      "station_count": 706,
+      "price_count": 2503,
       "file": "sa/latest.json",
-      "checksum": "88b51c5d",
-      "size_bytes": 272406
+      "checksum": "0edb5d35",
+      "size_bytes": 273485
     },
     "TAS": {
       "station_count": 297,
       "price_count": 1442,
       "file": "tas/latest.json",
-      "checksum": "2f792c7b",
-      "size_bytes": 125206
+      "checksum": "32836008",
+      "size_bytes": 125219
     },
     "VIC": {
-      "station_count": 1743,
-      "price_count": 7116,
+      "station_count": 1745,
+      "price_count": 7125,
       "file": "vic/latest.json",
-      "checksum": "56af6382",
-      "size_bytes": 782743
+      "checksum": "695d31ae",
+      "size_bytes": 783569
     },
     "WA": {
       "station_count": 1004,
       "price_count": 3410,
       "file": "wa/latest.json",
-      "checksum": "3fb87fb5",
+      "checksum": "312c987d",
       "size_bytes": 514652
     }
   },

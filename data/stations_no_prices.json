@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-16T00:36:59Z",
+  "fetched_at": "2026-12-16T04:02:56Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1279,
+  "station_count": 1275,
   "by_state": {
     "ACT": 16,
-    "NSW": 1173,
+    "NSW": 1172,
     "NT": 7,
     "QLD": 33,
-    "SA": 22,
-    "VIC": 28
+    "SA": 20,
+    "VIC": 27
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 77,
+    "Reddy Express": 76,
     "Chargefox": 71,
     "7-Eleven": 68,
-    "Independent": 65,
-    "BP": 52,
+    "Independent": 64,
+    "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -30,18 +30,17 @@
     "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 9,
-    "EG Ampol": 8,
     "Evie Networks": 7,
     "United": 7,
+    "EG Ampol": 6,
     "Pearl Energy": 5,
     "Liberty": 5,
+    "U-Go": 4,
     "Everty": 4,
     "Speedway": 4,
     "Shell Express": 3,
     "Budget": 3,
     "Solo": 3,
-    "U-Go": 2,
-    "Ampol Foodary": 2,
     "IOR": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -49,6 +48,7 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
+    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
@@ -620,6 +620,15 @@
       "state": "NSW",
       "lat": -33.782515,
       "lng": 150.82857
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "NSW:17140",
+      "name": "7-Eleven Moorebank",
+      "address": "98-102 Heathcote Rd, MOOREBANK NSW 2170",
+      "state": "NSW",
+      "lat": -33.938082,
+      "lng": 150.939552
     },
     {
       "brand": "7-Eleven",
@@ -2314,15 +2323,6 @@
       "lng": 153.06953
     },
     {
-      "brand": "Ampol Foodary",
-      "code": "NSW:18284",
-      "name": "Ampol Foodary Merimbula",
-      "address": "19-25 Merimbula DR, Merimbula NSW 2548",
-      "state": "NSW",
-      "lat": -36.887578,
-      "lng": 149.908918
-    },
-    {
       "brand": "Ampol",
       "code": "NSW:20051",
       "name": "Ampol Guyra",
@@ -2897,15 +2897,6 @@
       "state": "NSW",
       "lat": -33.305782,
       "lng": 151.419808
-    },
-    {
-      "brand": "BP",
-      "code": "NSW:21010",
-      "name": "BP Tullamore",
-      "address": "23 Cardigan ST, Tullamore NSW 2874",
-      "state": "NSW",
-      "lat": -32.632844,
-      "lng": 147.564477
     },
     {
       "brand": "BP",
@@ -4436,15 +4427,6 @@
       "state": "NSW",
       "lat": -33.90031,
       "lng": 151.065549
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:590",
-      "name": "EG Ampol Liverpool",
-      "address": "67 Orange Grove Road, Liverpool NSW 2170",
-      "state": "NSW",
-      "lat": -33.907074,
-      "lng": 150.917878
     },
     {
       "brand": "EG Ampol",
@@ -10262,6 +10244,15 @@
     },
     {
       "brand": "U-Go",
+      "code": "NSW:559",
+      "name": "U-GO MORISSET (Unmanned)",
+      "address": "125 Dora Street, Morisset NSW 2264",
+      "state": "NSW",
+      "lat": -33.111578,
+      "lng": 151.481614
+    },
+    {
+      "brand": "U-Go",
       "code": "NSW:17322",
       "name": "U-Go Raymond Terrace (Unmanned)",
       "address": "136-138 Adelaide ST, Raymond Terrace NSW 2324",
@@ -10915,22 +10906,6 @@
       "lng": 151.1198653325062
     },
     {
-      "brand": "EG Ampol",
-      "code": "QLD:61402778",
-      "name": "EG Ampol Mountain Creek",
-      "address": "158-170 Karawatha Dr & Golf Links Rd, QLD 4557",
-      "state": "QLD",
-      "lat": -26.693819,
-      "lng": 153.090508,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "QLD:61402451",
       "name": "Independent Capella",
@@ -11177,6 +11152,21 @@
       "lng": 143.549026
     },
     {
+      "brand": "U-Go",
+      "code": "QLD:61401197",
+      "name": "U-Go Rocklea",
+      "address": "117 Sherwood Road, QLD 4106",
+      "state": "QLD",
+      "lat": -27.538641,
+      "lng": 153.005432,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11412,21 +11402,6 @@
       ]
     },
     {
-      "brand": "Reddy Express",
-      "code": "SA:61550250",
-      "name": "Shell Reddy Express Tailem Bend",
-      "address": "69-71 Princes Hwy, SA 5260",
-      "state": "SA",
-      "lat": -35.253944,
-      "lng": 139.452972,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Shell",
       "code": "SA:61577283",
       "name": "Shell Robe Wharf OPT",
@@ -11450,19 +11425,6 @@
     },
     {
       "brand": "Independent",
-      "code": "SA:61501813",
-      "name": "Sutton Ford",
-      "address": "14 Ian Oliver Drive, SA 5330",
-      "state": "SA",
-      "lat": -34.183221,
-      "lng": 139.991695,
-      "unavailable_fuels": [
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Independent",
       "code": "SA:61577389",
       "name": "Swan Reach General Store",
       "address": "47-49 Anzac Avenue, SA 5354",
@@ -11479,7 +11441,7 @@
       "lat": -38.45590586,
       "lng": 145.23924973,
       "unavailable_fuels": [
-        "Diesel",
+        "Premium Diesel",
         "U91",
         "U95",
         "U98"
@@ -11494,22 +11456,6 @@
       "lat": -37.86298282,
       "lng": 144.68437998,
       "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:Q+88llD+P8JT0NH0KK4rlGgteMFASPaYuOSkKm5htkk=",
-      "name": "7-Eleven Pakenham",
-      "address": "1280 Koo Wee Rup Road, Pakenham, 3810",
-      "state": "VIC",
-      "lat": -38.08529755,
-      "lng": 145.49146362,
-      "unavailable_fuels": [
-        "E10",
         "Premium Diesel",
         "U91",
         "U95",

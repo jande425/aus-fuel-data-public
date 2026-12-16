@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-16T16:38:06Z",
+  "fetched_at": "2026-12-16T18:54:05Z",
   "station_count": 706,
   "fuel_types": [
     "E10",
@@ -229,13 +229,13 @@
       "address": "369 Prospect Rd & Audrey Av, SA 5084",
       "state": "SA",
       "prices": {
-        "U91": 178.5,
+        "U91": 178.3,
         "Diesel": 219.9,
         "LPG": 109.9,
-        "U98": 201.5,
-        "E10": 174.5
+        "U98": 201.3,
+        "E10": 174.3
       },
-      "updated": "2026-12-14T21:45:17Z",
+      "updated": "2026-12-16T18:50:13Z",
       "lat": -34.861832,
       "lng": 138.592402
     },
@@ -11106,15 +11106,13 @@
       "state": "SA",
       "prices": {
         "U91": 179.5,
+        "Diesel": 232.5,
         "U95": 194.5,
         "U98": 202.5
       },
-      "updated": "2026-12-14T13:16:03Z",
+      "updated": "2026-12-16T18:50:44Z",
       "lat": -35.21642631049198,
-      "lng": 138.539397787069,
-      "unavailable_fuels": [
-        "Diesel"
-      ]
+      "lng": 138.539397787069
     },
     {
       "brand": "AM/PM",

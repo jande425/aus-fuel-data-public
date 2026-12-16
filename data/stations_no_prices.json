@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-16T12:43:07Z",
+  "fetched_at": "2026-12-16T16:38:06Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1277,
+  "station_count": 1276,
   "by_state": {
     "ACT": 16,
-    "NSW": 1172,
+    "NSW": 1173,
     "NT": 7,
     "QLD": 33,
     "SA": 20,
-    "VIC": 29
+    "VIC": 27
   },
   "by_brand": {
     "Exploren": 236,
@@ -24,7 +24,7 @@
     "ChargePoint": 23,
     "JOLT": 20,
     "Shell": 18,
-    "Ampol": 14,
+    "Ampol": 15,
     "Caltex": 13,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
@@ -32,11 +32,11 @@
     "Mobil": 9,
     "Evie Networks": 7,
     "United": 7,
-    "U-Go": 6,
-    "EG Ampol": 6,
+    "EG Ampol": 7,
     "Pearl Energy": 5,
-    "Liberty": 5,
+    "U-Go": 4,
     "Everty": 4,
+    "Liberty": 4,
     "Speedway": 4,
     "Shell Express": 3,
     "Budget": 3,
@@ -4427,6 +4427,15 @@
       "state": "NSW",
       "lat": -33.90031,
       "lng": 151.065549
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:672",
+      "name": "EG Ampol Hoxton Park",
+      "address": "490 Cowpasture Road, Hoxton Park NSW 2171",
+      "state": "NSW",
+      "lat": -33.915883,
+      "lng": 150.854738
     },
     {
       "brand": "EG Ampol",
@@ -10840,6 +10849,22 @@
     },
     {
       "brand": "Ampol",
+      "code": "QLD:61401134",
+      "name": "Ampol Foodary Camp Hill",
+      "address": "424 Old Cleveland Rd & Bennetts Rd, QLD 4152",
+      "state": "QLD",
+      "lat": -27.491978,
+      "lng": 153.064833,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Ampol",
       "code": "QLD:61402302",
       "name": "Ampol John St",
       "address": "184 John Street, QLD 4650",
@@ -10931,20 +10956,6 @@
       "state": "QLD",
       "lat": -17.215901,
       "lng": 145.543411
-    },
-    {
-      "brand": "Liberty",
-      "code": "QLD:61451576",
-      "name": "Liberty Rockhampton",
-      "address": "49 Gladstone Rd, QLD 4700",
-      "state": "QLD",
-      "lat": -23.389561,
-      "lng": 150.506979,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
-      ]
     },
     {
       "brand": "Mobil",
@@ -11804,35 +11815,6 @@
         "Premium Diesel",
         "U91",
         "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "VIC:68PeYi9ledxMlwPMXc0RzVOUgNhAfYVN2jquJm8kiGU=",
-      "name": "U-Go Coburg",
-      "address": "114-116 Sydney Road, Coburg, 3058",
-      "state": "VIC",
-      "lat": -37.751959064305034,
-      "lng": 144.9650125970521,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "VIC:1BunhMmV5hX07nGYdd2zpfsjhyguWFsoGzv5wNybGo4=",
-      "name": "U-Go Echuca",
-      "address": "200 Ogilvie Avenue, Echuca, 3564",
-      "state": "VIC",
-      "lat": -36.14029532,
-      "lng": 144.75306563,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
         "U98"
       ]
     },

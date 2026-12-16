@@ -1,55 +1,55 @@
 {
-  "fetched_at": "2026-12-15T14:57:42Z",
+  "fetched_at": "2026-12-16T00:36:59Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1272,
+  "station_count": 1279,
   "by_state": {
     "ACT": 16,
-    "NSW": 1169,
-    "NT": 8,
-    "QLD": 32,
-    "SA": 20,
-    "VIC": 27
+    "NSW": 1173,
+    "NT": 7,
+    "QLD": 33,
+    "SA": 22,
+    "VIC": 28
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 76,
+    "Reddy Express": 77,
     "Chargefox": 71,
-    "Independent": 67,
-    "7-Eleven": 65,
-    "BP": 51,
+    "7-Eleven": 68,
+    "Independent": 65,
+    "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 16,
+    "Shell": 18,
     "Ampol": 14,
     "Caltex": 13,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 9,
+    "EG Ampol": 8,
     "Evie Networks": 7,
     "United": 7,
-    "EG Ampol": 6,
     "Pearl Energy": 5,
     "Liberty": 5,
     "Everty": 4,
     "Speedway": 4,
-    "U-Go": 3,
     "Shell Express": 3,
     "Budget": 3,
-    "Metro Petroleum": 3,
+    "Solo": 3,
+    "U-Go": 2,
     "Ampol Foodary": 2,
     "IOR": 2,
     "Puma Energy": 2,
+    "Metro Petroleum": 2,
     "Westside": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
     "Arko Energy": 1,
-    "Solo": 1,
     "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
   },
@@ -674,6 +674,15 @@
       "state": "NSW",
       "lat": -34.877361,
       "lng": 150.604329
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "NSW:1933",
+      "name": "7-Eleven Orange",
+      "address": "90 Bathurst Road, Orange NSW 2800",
+      "state": "NSW",
+      "lat": -33.291793,
+      "lng": 149.110594
     },
     {
       "brand": "7-Eleven",
@@ -2306,12 +2315,12 @@
     },
     {
       "brand": "Ampol Foodary",
-      "code": "NSW:2697",
-      "name": "Ampol Foodary Swansea",
-      "address": "126 Pacific Hwy, SWANSEA NSW 2281",
+      "code": "NSW:18284",
+      "name": "Ampol Foodary Merimbula",
+      "address": "19-25 Merimbula DR, Merimbula NSW 2548",
       "state": "NSW",
-      "lat": -33.088127,
-      "lng": 151.638255
+      "lat": -36.887578,
+      "lng": 149.908918
     },
     {
       "brand": "Ampol",
@@ -2888,6 +2897,15 @@
       "state": "NSW",
       "lat": -33.305782,
       "lng": 151.419808
+    },
+    {
+      "brand": "BP",
+      "code": "NSW:21010",
+      "name": "BP Tullamore",
+      "address": "23 Cardigan ST, Tullamore NSW 2874",
+      "state": "NSW",
+      "lat": -32.632844,
+      "lng": 147.564477
     },
     {
       "brand": "BP",
@@ -4385,6 +4403,15 @@
     },
     {
       "brand": "EG Ampol",
+      "code": "NSW:692",
+      "name": "EG Ampol Albury",
+      "address": "515 Young Street, Albury NSW 2640",
+      "state": "NSW",
+      "lat": -36.080631,
+      "lng": 146.923522
+    },
+    {
+      "brand": "EG Ampol",
       "code": "NSW:683",
       "name": "EG Ampol Byron Bay",
       "address": "76-78 Shirley Street, Byron Bay NSW 2481",
@@ -4409,6 +4436,15 @@
       "state": "NSW",
       "lat": -33.90031,
       "lng": 151.065549
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:590",
+      "name": "EG Ampol Liverpool",
+      "address": "67 Orange Grove Road, Liverpool NSW 2170",
+      "state": "NSW",
+      "lat": -33.907074,
+      "lng": 150.917878
     },
     {
       "brand": "EG Ampol",
@@ -10783,13 +10819,20 @@
       "lng": 134.528786
     },
     {
-      "brand": "Independent",
-      "code": "NT:48250198",
-      "name": "Tobermorey Roadhouse",
-      "address": "1 Tobermorey Roadhouse, Plenty Highway, Urandangie, 4825, NT",
-      "state": "NT",
-      "lat": -22.274359,
-      "lng": 137.973541
+      "brand": "7-Eleven",
+      "code": "QLD:61478321",
+      "name": "7-Eleven Caboolture West",
+      "address": "1 Lilywood Bvd, QLD 4513",
+      "state": "QLD",
+      "lat": -27.10449773866071,
+      "lng": 152.9081364398326,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Ampol",
@@ -10872,13 +10915,20 @@
       "lng": 151.1198653325062
     },
     {
-      "brand": "Independent",
-      "code": "QLD:61478228",
-      "name": "Heathy's General Store",
-      "address": "19 Margaret St, QLD 4352",
+      "brand": "EG Ampol",
+      "code": "QLD:61402778",
+      "name": "EG Ampol Mountain Creek",
+      "address": "158-170 Karawatha Dr & Golf Links Rd, QLD 4557",
       "state": "QLD",
-      "lat": -27.08429424598368,
-      "lng": 151.634403285256
+      "lat": -26.693819,
+      "lng": 153.090508,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Independent",
@@ -10980,6 +11030,23 @@
         "Diesel",
         "U91",
         "U95"
+      ]
+    },
+    {
+      "brand": "Shell",
+      "code": "QLD:61401863",
+      "name": "NightOwl Shell Caboolture",
+      "address": "686 The Abbey Pl, QLD 4510",
+      "state": "QLD",
+      "lat": -27.072592,
+      "lng": 153.025312,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {
@@ -11110,21 +11177,6 @@
       "lng": 143.549026
     },
     {
-      "brand": "U-Go",
-      "code": "QLD:61401411",
-      "name": "U-Go Jindalee",
-      "address": "61 Yallambee Rd, QLD 4074",
-      "state": "QLD",
-      "lat": -27.53652255708178,
-      "lng": 152.941938,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11160,6 +11212,20 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
+      ]
+    },
+    {
+      "brand": "Mobil",
+      "code": "SA:61501922",
+      "name": "Cadney Homestead Roadhouse",
+      "address": "69 Stuart Highway, SA 5723",
+      "state": "SA",
+      "lat": -27.905191,
+      "lng": 134.056677,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95"
       ]
     },
     {
@@ -11346,6 +11412,21 @@
       ]
     },
     {
+      "brand": "Reddy Express",
+      "code": "SA:61550250",
+      "name": "Shell Reddy Express Tailem Bend",
+      "address": "69-71 Princes Hwy, SA 5260",
+      "state": "SA",
+      "lat": -35.253944,
+      "lng": 139.452972,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Shell",
       "code": "SA:61577283",
       "name": "Shell Robe Wharf OPT",
@@ -11388,6 +11469,21 @@
       "state": "SA",
       "lat": -34.568126,
       "lng": 139.597512
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "VIC:ALSchIC1whAe5YOWNziBbQFagbWdcvarmNsyEPhy/gA=",
+      "name": "7-Eleven Cowes",
+      "address": "157 Thompson Avenue, COWES, 3922",
+      "state": "VIC",
+      "lat": -38.45590586,
+      "lng": 145.23924973,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "7-Eleven",
@@ -11507,21 +11603,6 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "VIC:MxlJkbIEi0E+HgCny20T4wENgCJ2yXc2QAE7ypQQjsw=",
-      "name": "EG Ampol Bulleen",
-      "address": "15-17 Manningham Road, Bulleen, 3105",
-      "state": "VIC",
-      "lat": -37.76246464,
-      "lng": 145.083967,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
       "code": "VIC:kdema6y0mxy1seszYclAiWs215UTN8/fUnil5DBgxao=",
       "name": "EG Ampol Camberwell",
       "address": "550 Riversdale Road, Camberwell, 3124",
@@ -11578,21 +11659,6 @@
     },
     {
       "brand": "Metro Petroleum",
-      "code": "VIC:PQQ7driG12Os+qrcuTYVEZvs8DO5aNGeXtGzqhdUuPg=",
-      "name": "Metro Morwell",
-      "address": "134 George Street, Morwell, 3875",
-      "state": "VIC",
-      "lat": -38.23902734,
-      "lng": 146.39959197,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Metro Petroleum",
       "code": "VIC:DvE5Oe+jXXe7tgfQvCaMagoXzjXMmfCgQd3XTF5Zcxk=",
       "name": "Metro Petroleum Narbethong",
       "address": "264 Maroondah Highway, NARBETHONG, 3778",
@@ -11601,20 +11667,6 @@
       "lng": 145.63890948,
       "unavailable_fuels": [
         "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Mobil",
-      "code": "VIC:48uNyjO54QYEYnL9tZ7MUrzHqnu7qN/vCIY85kwctno=",
-      "name": "Mobil Cowes",
-      "address": "157 Thompson Avenue, COWES, 3922",
-      "state": "VIC",
-      "lat": -38.45590586,
-      "lng": 145.23924973,
-      "unavailable_fuels": [
-        "Diesel",
         "U91",
         "U98"
       ]
@@ -11702,6 +11754,23 @@
       ]
     },
     {
+      "brand": "Shell",
+      "code": "VIC:vMyaD2kBJkJ0TH0Q1Qg1lBNQHjqFJd1aLCNW98hYd5U=",
+      "name": "Shell Alfredton",
+      "address": "255 Dyson Drive, ALFREDTON, 3350",
+      "state": "VIC",
+      "lat": -37.56540341,
+      "lng": 143.78319966,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Reddy Express",
       "code": "VIC:/iriY+1pTxumQkrgSvKAcOhZ9+RLaMC2hYX+3jES3bI=",
       "name": "Shell Reddy Express Ponderosa",
@@ -11728,6 +11797,38 @@
         "Diesel",
         "E10",
         "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Solo",
+      "code": "VIC:nzJ8Wdlz0aywj/zIJP8obXnNDCO/y8s2rMY8K9BOCIk=",
+      "name": "Solo Grovedale",
+      "address": "294 Torquay Road, GROVEDALE, 3216",
+      "state": "VIC",
+      "lat": -38.20761953,
+      "lng": 144.34034879,
+      "unavailable_fuels": [
+        "Diesel",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Solo",
+      "code": "VIC:pVlEEjge7sbAP1GS8UrTaKs6c8AR/zMxlBi1x3KMMaY=",
+      "name": "Solo Keysborough",
+      "address": "511 Cheltenham Road, KEYSBOROUGH, 3173",
+      "state": "VIC",
+      "lat": -37.99111685,
+      "lng": 145.14929188,
+      "unavailable_fuels": [
+        "Diesel",
+        "Premium Diesel",
+        "U91",
+        "U95",
         "U98"
       ]
     },

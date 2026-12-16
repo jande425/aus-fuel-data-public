@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-16T18:54:05Z",
+  "fetched_at": "2026-12-16T21:52:30Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1276,
+  "station_count": 1274,
   "by_state": {
     "ACT": 16,
-    "NSW": 1173,
+    "NSW": 1171,
     "NT": 7,
-    "QLD": 33,
+    "QLD": 32,
     "SA": 20,
-    "VIC": 27
+    "VIC": 28
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 76,
+    "Reddy Express": 77,
     "Chargefox": 71,
-    "7-Eleven": 68,
+    "7-Eleven": 67,
     "Independent": 64,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 18,
+    "Shell": 17,
     "Ampol": 15,
     "Caltex": 13,
     "Solar Hub Charge": 11,
@@ -32,7 +32,7 @@
     "Mobil": 9,
     "Evie Networks": 7,
     "United": 7,
-    "EG Ampol": 7,
+    "EG Ampol": 5,
     "Pearl Energy": 5,
     "U-Go": 4,
     "Everty": 4,
@@ -41,6 +41,7 @@
     "Shell Express": 3,
     "Budget": 3,
     "Solo": 3,
+    "Ampol Foodary": 2,
     "IOR": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -48,7 +49,6 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
@@ -2323,6 +2323,15 @@
       "lng": 153.06953
     },
     {
+      "brand": "Ampol Foodary",
+      "code": "NSW:17973",
+      "name": "Ampol Foodary Wingham",
+      "address": "Cnr Isabella Street and Primrose Street, WINGHAM NSW 2429",
+      "state": "NSW",
+      "lat": -31.868026,
+      "lng": 152.371492
+    },
+    {
       "brand": "Ampol",
       "code": "NSW:20051",
       "name": "Ampol Guyra",
@@ -4394,15 +4403,6 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:692",
-      "name": "EG Ampol Albury",
-      "address": "515 Young Street, Albury NSW 2640",
-      "state": "NSW",
-      "lat": -36.080631,
-      "lng": 146.923522
-    },
-    {
-      "brand": "EG Ampol",
       "code": "NSW:683",
       "name": "EG Ampol Byron Bay",
       "address": "76-78 Shirley Street, Byron Bay NSW 2481",
@@ -4427,15 +4427,6 @@
       "state": "NSW",
       "lat": -33.90031,
       "lng": 151.065549
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:672",
-      "name": "EG Ampol Hoxton Park",
-      "address": "490 Cowpasture Road, Hoxton Park NSW 2171",
-      "state": "NSW",
-      "lat": -33.915883,
-      "lng": 150.854738
     },
     {
       "brand": "EG Ampol",
@@ -7397,15 +7388,6 @@
       "state": "NSW",
       "lat": -31.980979,
       "lng": 141.459057
-    },
-    {
-      "brand": "Shell",
-      "code": "NSW:20994",
-      "name": "OTR Cooranbong M1 Northbound",
-      "address": "266 Newport RD, Cooranbong NSW 2265",
-      "state": "NSW",
-      "lat": -33.06816,
-      "lng": 151.475472
     },
     {
       "brand": "Shell",
@@ -10819,22 +10801,6 @@
       "lng": 134.528786
     },
     {
-      "brand": "7-Eleven",
-      "code": "QLD:61478321",
-      "name": "7-Eleven Caboolture West",
-      "address": "1 Lilywood Bvd, QLD 4513",
-      "state": "QLD",
-      "lat": -27.10449773866071,
-      "lng": 152.9081364398326,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -11737,6 +11703,21 @@
       "lng": 142.49125854992366,
       "unavailable_fuels": [
         "Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Reddy Express",
+      "code": "VIC:O9yiqHm1l9/8xSFHcF1nAZeeaIgTFXKucY31afgpBBE=",
+      "name": "Shell Reddy Express ST Kilda",
+      "address": "120-134 Barkly ST, ST KILDA, 3182",
+      "state": "VIC",
+      "lat": -37.865520433998554,
+      "lng": 144.98175149520932,
+      "unavailable_fuels": [
+        "Premium Diesel",
         "U91",
         "U95",
         "U98"

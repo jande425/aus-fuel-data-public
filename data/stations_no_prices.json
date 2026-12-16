@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-16T08:00:29Z",
+  "fetched_at": "2026-12-16T12:43:07Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1276,
+  "station_count": 1277,
   "by_state": {
     "ACT": 16,
-    "NSW": 1171,
+    "NSW": 1172,
     "NT": 7,
-    "QLD": 35,
+    "QLD": 33,
     "SA": 20,
-    "VIC": 27
+    "VIC": 29
   },
   "by_brand": {
     "Exploren": 236,
@@ -23,8 +23,8 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 17,
-    "Ampol": 15,
+    "Shell": 18,
+    "Ampol": 14,
     "Caltex": 13,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
@@ -32,8 +32,8 @@
     "Mobil": 9,
     "Evie Networks": 7,
     "United": 7,
+    "U-Go": 6,
     "EG Ampol": 6,
-    "U-Go": 5,
     "Pearl Energy": 5,
     "Liberty": 5,
     "Everty": 4,
@@ -7391,6 +7391,15 @@
     },
     {
       "brand": "Shell",
+      "code": "NSW:20994",
+      "name": "OTR Cooranbong M1 Northbound",
+      "address": "266 Newport RD, Cooranbong NSW 2265",
+      "state": "NSW",
+      "lat": -33.06816,
+      "lng": 151.475472
+    },
+    {
+      "brand": "Shell",
       "code": "NSW:20074",
       "name": "OTR Hamilton Tudor Street",
       "address": "56 Tudor ST, Hamilton NSW 2303",
@@ -10831,19 +10840,6 @@
     },
     {
       "brand": "Ampol",
-      "code": "QLD:61402872",
-      "name": "Ampol Bundamba (Citiswich) Diesel Stop",
-      "address": "1  Hawkins Crescent, QLD 4304",
-      "state": "QLD",
-      "lat": -27.588499,
-      "lng": 152.818139,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel"
-      ]
-    },
-    {
-      "brand": "Ampol",
       "code": "QLD:61402302",
       "name": "Ampol John St",
       "address": "184 John Street, QLD 4650",
@@ -11157,32 +11153,16 @@
     },
     {
       "brand": "U-Go",
-      "code": "QLD:61401756",
-      "name": "U-Go Brassall",
-      "address": "60 Hunter Street, QLD 4305",
+      "code": "QLD:61401411",
+      "name": "U-Go Jindalee",
+      "address": "61 Yallambee Rd, QLD 4074",
       "state": "QLD",
-      "lat": -27.596451,
-      "lng": 152.745693,
+      "lat": -27.53652255708178,
+      "lng": 152.941938,
       "unavailable_fuels": [
-        "E10",
         "Premium Diesel",
         "U91",
         "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "QLD:61401197",
-      "name": "U-Go Rocklea",
-      "address": "117 Sherwood Road, QLD 4106",
-      "state": "QLD",
-      "lat": -27.538641,
-      "lng": 153.005432,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
         "U98"
       ]
     },
@@ -11824,6 +11804,35 @@
         "Premium Diesel",
         "U91",
         "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "U-Go",
+      "code": "VIC:68PeYi9ledxMlwPMXc0RzVOUgNhAfYVN2jquJm8kiGU=",
+      "name": "U-Go Coburg",
+      "address": "114-116 Sydney Road, Coburg, 3058",
+      "state": "VIC",
+      "lat": -37.751959064305034,
+      "lng": 144.9650125970521,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "U-Go",
+      "code": "VIC:1BunhMmV5hX07nGYdd2zpfsjhyguWFsoGzv5wNybGo4=",
+      "name": "U-Go Echuca",
+      "address": "200 Ogilvie Avenue, Echuca, 3564",
+      "state": "VIC",
+      "lat": -36.14029532,
+      "lng": 144.75306563,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
         "U98"
       ]
     },

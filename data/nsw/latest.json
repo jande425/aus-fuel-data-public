@@ -2,8 +2,8 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-16T08:00:29Z",
-  "station_count": 2114,
+  "fetched_at": "2026-12-16T12:43:07Z",
+  "station_count": 2113,
   "fuel_types": [
     "E10",
     "U91",
@@ -362,11 +362,11 @@
       "address": "140 Pacific Hwy, WYONG NSW 2259",
       "state": "NSW",
       "prices": {
-        "Diesel": 239.5,
-        "U98": 216.5,
-        "U91": 195.5
+        "Diesel": 227.5,
+        "U98": 215.5,
+        "U91": 194.5
       },
-      "updated": "2026-12-03T23:29:12Z",
+      "updated": "2026-12-16T09:36:27Z",
       "lat": -33.28211,
       "lng": 151.425623
     },
@@ -452,12 +452,12 @@
       "address": "122 High ST, Greta NSW 2334",
       "state": "NSW",
       "prices": {
-        "Diesel": 242.5,
-        "E10": 201.5,
-        "U95": 217.5,
-        "U91": 203.5
+        "Diesel": 241.5,
+        "E10": 197.5,
+        "U95": 213.5,
+        "U91": 199.5
       },
-      "updated": "2026-12-12T04:54:28Z",
+      "updated": "2026-12-16T11:38:12Z",
       "lat": -32.675933,
       "lng": 151.387434
     },
@@ -520,10 +520,10 @@
         "E10": 184.5,
         "U95": 204.5,
         "U98": 211.5,
-        "Premium Diesel": 220.5,
+        "Premium Diesel": 225.5,
         "U91": 186.5
       },
-      "updated": "2026-12-16T05:04:52Z",
+      "updated": "2026-12-16T11:09:01Z",
       "lat": -33.8889,
       "lng": 151.005411
     },
@@ -1949,13 +1949,13 @@
       "address": "585 Hume HWY, Yagoona NSW 2199",
       "state": "NSW",
       "prices": {
-        "E10": 185.5,
+        "E10": 180.5,
         "U95": 205.5,
         "U98": 212.5,
-        "Premium Diesel": 223.9,
+        "Premium Diesel": 218.9,
         "U91": 187.5
       },
-      "updated": "2026-12-15T19:27:30Z",
+      "updated": "2026-12-16T10:05:58Z",
       "lat": -33.906106,
       "lng": 151.014058
     },
@@ -2340,11 +2340,11 @@
       "address": "46-48 Kyogle Rd, BRAY PARK NSW 2484",
       "state": "NSW",
       "prices": {
-        "Diesel": 246,
+        "Diesel": 244,
         "U95": 222,
         "U91": 211
       },
-      "updated": "2026-12-15T08:06:43Z",
+      "updated": "2026-12-16T08:44:57Z",
       "lat": -28.340999,
       "lng": 153.374884
     },
@@ -2691,12 +2691,12 @@
       "address": "Cnr of Arthur Kaine Drive and Dunns Lane, MERIMBULA NSW 2548",
       "state": "NSW",
       "prices": {
-        "Diesel": 229.9,
-        "E10": 185.9,
-        "U98": 210.9,
-        "U91": 193.9
+        "Diesel": 232.9,
+        "E10": 190.9,
+        "U98": 218.9,
+        "U91": 192.9
       },
-      "updated": "2026-12-14T09:57:40Z",
+      "updated": "2026-12-16T11:25:50Z",
       "lat": -36.896457,
       "lng": 149.910851
     },
@@ -2789,13 +2789,13 @@
       "address": "861 Richmond Road, MARSDEN PARK NSW 2765",
       "state": "NSW",
       "prices": {
-        "E10": 197.9,
-        "U95": 216.9,
-        "U98": 225.9,
+        "E10": 196.9,
+        "U95": 215.9,
+        "U98": 224.9,
         "Premium Diesel": 247.4,
-        "U91": 199.9
+        "U91": 198.9
       },
-      "updated": "2026-12-15T02:24:14Z",
+      "updated": "2026-12-16T12:15:18Z",
       "lat": -33.718692,
       "lng": 150.846004
     },
@@ -3257,12 +3257,12 @@
       "address": "66-70 Regent Street, CHIPPENDALE NSW 2008",
       "state": "NSW",
       "prices": {
-        "U95": 217.7,
-        "U98": 223.7,
-        "Premium Diesel": 257.7,
-        "U91": 197.7
+        "U95": 207.7,
+        "U98": 213.7,
+        "Premium Diesel": 247.7,
+        "U91": 187.7
       },
-      "updated": "2026-12-11T09:36:47Z",
+      "updated": "2026-12-16T08:59:38Z",
       "lat": -33.8878,
       "lng": 151.201744
     },
@@ -3302,12 +3302,13 @@
       "address": "133 Cessnock RD, Neath NSW 2326",
       "state": "NSW",
       "prices": {
-        "E10": 189.9,
+        "E10": 179.9,
         "U95": 205.9,
         "U98": 215.9,
+        "Premium Diesel": 229.9,
         "U91": 192.9
       },
-      "updated": "2026-12-15T19:07:03Z",
+      "updated": "2026-12-16T10:08:03Z",
       "lat": -32.827006,
       "lng": 151.40701
     },
@@ -3428,13 +3429,13 @@
       "address": "198 Parramatta Rd, CAMPERDOWN NSW 2050",
       "state": "NSW",
       "prices": {
-        "E10": 197.9,
-        "U95": 216.9,
-        "U98": 225.9,
+        "E10": 196.9,
+        "U95": 215.9,
+        "U98": 224.9,
         "Premium Diesel": 247.9,
-        "U91": 199.9
+        "U91": 198.9
       },
-      "updated": "2026-12-15T20:54:14Z",
+      "updated": "2026-12-16T12:09:15Z",
       "lat": -33.886973,
       "lng": 151.174134
     },
@@ -3512,13 +3513,13 @@
       "address": "474-478 Rocky Point Rd, SANS SOUCI NSW 2219",
       "state": "NSW",
       "prices": {
-        "E10": 194.9,
-        "U95": 213.9,
-        "U98": 222.9,
+        "E10": 192.9,
+        "U95": 211.9,
+        "U98": 220.9,
         "Premium Diesel": 251.9,
-        "U91": 196.9
+        "U91": 194.9
       },
-      "updated": "2026-12-16T06:39:14Z",
+      "updated": "2026-12-16T12:15:18Z",
       "lat": -33.990878,
       "lng": 151.133385
     },
@@ -3630,13 +3631,13 @@
       "address": "1962 Camden Valley Way, EDMONDSON PARK NSW 2174",
       "state": "NSW",
       "prices": {
-        "E10": 187.9,
-        "U95": 206.9,
-        "U98": 215.9,
+        "E10": 188.9,
+        "U95": 207.9,
+        "U98": 216.9,
         "Premium Diesel": 235.9,
-        "U91": 189.9
+        "U91": 190.9
       },
-      "updated": "2026-12-15T21:09:14Z",
+      "updated": "2026-12-16T12:15:18Z",
       "lat": -33.95354,
       "lng": 150.85638
     },
@@ -3647,13 +3648,13 @@
       "address": "301 Hume HWY, Greenacre NSW 2190",
       "state": "NSW",
       "prices": {
-        "E10": 196.9,
-        "U95": 215.9,
-        "U98": 224.9,
+        "E10": 194.9,
+        "U95": 213.9,
+        "U98": 222.9,
         "Premium Diesel": 255.9,
-        "U91": 198.9
+        "U91": 196.9
       },
-      "updated": "2026-12-16T04:12:14Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.905247,
       "lng": 151.041867
     },
@@ -3767,11 +3768,11 @@
       "state": "NSW",
       "prices": {
         "LPG": 112.7,
-        "U98": 216.9,
+        "U98": 217.9,
         "Premium Diesel": 233.9,
         "U91": 191.9
       },
-      "updated": "2026-12-10T06:09:14Z",
+      "updated": "2026-12-16T12:18:16Z",
       "lat": -33.907609,
       "lng": 151.020773
     },
@@ -3798,13 +3799,13 @@
       "address": "515 Bunnerong Rd, MATRAVILLE NSW 2036",
       "state": "NSW",
       "prices": {
-        "E10": 191.9,
-        "U95": 210.9,
-        "U98": 219.9,
+        "E10": 192.9,
+        "U95": 211.9,
+        "U98": 220.9,
         "Premium Diesel": 243.9,
-        "U91": 193.9
+        "U91": 194.9
       },
-      "updated": "2026-12-15T02:30:39Z",
+      "updated": "2026-12-16T12:15:18Z",
       "lat": -33.959435,
       "lng": 151.231759
     },
@@ -3849,13 +3850,13 @@
       "address": "12 Hawkesbury Valley Way, WINDSOR NSW 2756",
       "state": "NSW",
       "prices": {
-        "E10": 195.9,
+        "E10": 191.9,
         "LPG": 117.9,
-        "U98": 223.9,
+        "U98": 219.9,
         "Premium Diesel": 249.9,
-        "U91": 197.9
+        "U91": 193.9
       },
-      "updated": "2026-12-15T19:18:16Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.611871,
       "lng": 150.812202
     },
@@ -4069,7 +4070,7 @@
         "Premium Diesel": 229.9,
         "U91": 189.5
       },
-      "updated": "2026-12-15T19:46:23Z",
+      "updated": "2026-12-16T10:33:29Z",
       "lat": -33.807511,
       "lng": 151.108604
     },
@@ -4701,11 +4702,11 @@
       "address": "22 Stanmore Street, Enmore NSW 2042",
       "state": "NSW",
       "prices": {
-        "E10": 198.9,
-        "U98": 226.9,
-        "U91": 200.9
+        "E10": 196.9,
+        "U98": 224.9,
+        "U91": 198.9
       },
-      "updated": "2026-12-15T09:09:14Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.898417,
       "lng": 151.169933
     },
@@ -5497,7 +5498,7 @@
         "Premium Diesel": 235.9,
         "U91": 187.9
       },
-      "updated": "2026-12-15T12:47:08Z",
+      "updated": "2026-12-16T11:43:54Z",
       "lat": -33.948554,
       "lng": 151.071512
     },
@@ -6350,13 +6351,13 @@
       "address": "246 Goonoo Goonoo Road, SOUTH TAMWORTH NSW 2340",
       "state": "NSW",
       "prices": {
-        "E10": 191.5,
+        "E10": 186.5,
         "U95": 206.5,
         "U98": 216.5,
-        "Premium Diesel": 232.5,
+        "Premium Diesel": 227.5,
         "U91": 193.5
       },
-      "updated": "2026-12-15T19:24:49Z",
+      "updated": "2026-12-16T10:08:53Z",
       "lat": -31.109618,
       "lng": 150.923571
     },
@@ -6416,12 +6417,12 @@
       "address": "94 Sturt HWY Balranald NSW 2715",
       "state": "NSW",
       "prices": {
-        "Diesel": 233.9,
-        "U98": 247.9,
-        "Premium Diesel": 236.9,
-        "U91": 224.9
+        "Diesel": 229.9,
+        "U98": 231.9,
+        "Premium Diesel": 232.9,
+        "U91": 208.9
       },
-      "updated": "2026-12-11T09:08:49Z",
+      "updated": "2026-12-16T09:36:29Z",
       "lat": -34.66705,
       "lng": 143.56526
     },
@@ -6558,13 +6559,13 @@
       "address": "1 Bridgman Road, DUNOLLY NSW 2330",
       "state": "NSW",
       "prices": {
-        "E10": 183.5,
-        "U95": 198.5,
-        "U98": 208.5,
-        "Premium Diesel": 235.5,
-        "U91": 185.5
+        "E10": 181.9,
+        "U95": 196.9,
+        "U98": 206.9,
+        "Premium Diesel": 233.9,
+        "U91": 183.9
       },
-      "updated": "2026-12-15T10:35:13Z",
+      "updated": "2026-12-16T11:17:49Z",
       "lat": -32.555948,
       "lng": 151.166897
     },
@@ -7041,12 +7042,12 @@
       "state": "NSW",
       "prices": {
         "Diesel": 237.5,
-        "E10": 201.5,
-        "U95": 217.5,
+        "E10": 196.5,
+        "U95": 212.5,
         "Premium Diesel": 239.5,
-        "U91": 203.5
+        "U91": 198.5
       },
-      "updated": "2026-12-15T12:35:01Z",
+      "updated": "2026-12-16T11:20:29Z",
       "lat": -31.5244,
       "lng": 150.678262
     },
@@ -7151,12 +7152,12 @@
       "address": "144 Beaconsfield Street, MILPERRA NSW 2214",
       "state": "NSW",
       "prices": {
-        "Diesel": 228.9,
-        "E10": 177.9,
+        "Diesel": 223.9,
+        "E10": 172.9,
         "U98": 205.9,
         "U91": 179.9
       },
-      "updated": "2026-12-16T04:59:47Z",
+      "updated": "2026-12-16T09:14:23Z",
       "lat": -33.94222,
       "lng": 150.998162
     },
@@ -8151,13 +8152,13 @@
       "address": "47-49 Northcote ST, Kurri Kurri NSW 2327",
       "state": "NSW",
       "prices": {
-        "E10": 189.9,
+        "E10": 179.9,
         "U95": 205.9,
         "U98": 215.9,
-        "Premium Diesel": 239.9,
+        "Premium Diesel": 229.9,
         "U91": 192.9
       },
-      "updated": "2026-12-15T18:47:36Z",
+      "updated": "2026-12-16T08:01:22Z",
       "lat": -32.81118,
       "lng": 151.479314
     },
@@ -8849,10 +8850,10 @@
       "prices": {
         "U95": 195.9,
         "U98": 205.9,
-        "Premium Diesel": 225.9,
-        "U91": 182.9
+        "Premium Diesel": 220.9,
+        "U91": 177.9
       },
-      "updated": "2026-12-15T19:02:54Z",
+      "updated": "2026-12-16T08:21:00Z",
       "lat": -33.926384,
       "lng": 151.127688
     },
@@ -9175,11 +9176,11 @@
       "prices": {
         "E10": 195.5,
         "U95": 210.5,
-        "U98": 220.5,
-        "Premium Diesel": 249.5,
+        "U98": 219.5,
+        "Premium Diesel": 247.5,
         "U91": 197.5
       },
-      "updated": "2026-12-08T10:13:02Z",
+      "updated": "2026-12-16T10:04:54Z",
       "lat": -31.933697,
       "lng": 152.467743
     },
@@ -9253,10 +9254,10 @@
       "state": "NSW",
       "prices": {
         "E10": 188.5,
-        "Premium Diesel": 239.5,
+        "Premium Diesel": 235.5,
         "U91": 190.5
       },
-      "updated": "2026-12-05T03:36:48Z",
+      "updated": "2026-12-16T10:34:43Z",
       "lat": -34.425799,
       "lng": 150.877609
     },
@@ -9521,10 +9522,10 @@
       "prices": {
         "U95": 218.9,
         "U98": 221.9,
-        "Premium Diesel": 251.9,
+        "Premium Diesel": 245.9,
         "U91": 204.9
       },
-      "updated": "2026-12-02T02:13:17Z",
+      "updated": "2026-12-16T11:01:14Z",
       "lat": -34.294969,
       "lng": 146.064353
     },
@@ -9687,7 +9688,7 @@
         "Premium Diesel": 239.9,
         "U91": 192.9
       },
-      "updated": "2026-12-15T10:47:33Z",
+      "updated": "2026-12-16T10:46:39Z",
       "lat": -32.82385,
       "lng": 151.486565
     },
@@ -9900,13 +9901,13 @@
       "address": "4613 Mitchell HWY, Lucknow NSW 2800",
       "state": "NSW",
       "prices": {
-        "E10": 193.5,
+        "E10": 192.5,
         "U95": 209.5,
         "U98": 219.5,
         "Premium Diesel": 228.5,
         "U91": 196.5
       },
-      "updated": "2026-12-14T23:43:38Z",
+      "updated": "2026-12-16T10:21:46Z",
       "lat": -33.346783,
       "lng": 149.162158
     },
@@ -10692,7 +10693,7 @@
         "Premium Diesel": 239.9,
         "U91": 192.9
       },
-      "updated": "2026-12-15T11:01:20Z",
+      "updated": "2026-12-16T11:01:25Z",
       "lat": -32.82039,
       "lng": 151.47686
     },
@@ -10861,13 +10862,13 @@
       "address": "2 Hawthorn ST, Dubbo NSW 2830",
       "state": "NSW",
       "prices": {
-        "E10": 195.5,
-        "U95": 210.5,
-        "U98": 218.5,
-        "Premium Diesel": 246.5,
-        "U91": 197.5
+        "E10": 194.5,
+        "U95": 209.5,
+        "U98": 217.5,
+        "Premium Diesel": 245.5,
+        "U91": 196.5
       },
-      "updated": "2026-12-15T10:53:41Z",
+      "updated": "2026-12-16T08:36:10Z",
       "lat": -32.256935,
       "lng": 148.62549
     },
@@ -10894,11 +10895,11 @@
       "address": "5 Manilla RD, Attunga NSW 2345",
       "state": "NSW",
       "prices": {
-        "Diesel": 241.9,
+        "Diesel": 235.9,
         "U95": 217.9,
         "U91": 201.9
       },
-      "updated": "2026-12-10T09:24:30Z",
+      "updated": "2026-12-16T09:20:51Z",
       "lat": -30.928946,
       "lng": 150.845498
     },
@@ -11035,12 +11036,12 @@
       "address": "928-930 King Georges RD, Blakehurst NSW 2221",
       "state": "NSW",
       "prices": {
-        "E10": 183.9,
+        "E10": 178.9,
         "U98": 207.9,
-        "Premium Diesel": 231.9,
+        "Premium Diesel": 226.9,
         "U91": 185.9
       },
-      "updated": "2026-12-15T21:59:36Z",
+      "updated": "2026-12-16T09:05:39Z",
       "lat": -33.981085,
       "lng": 151.108476
     },
@@ -11051,13 +11052,13 @@
       "address": "4 Lancaster ST, Ingleburn NSW 2565",
       "state": "NSW",
       "prices": {
-        "E10": 194.9,
-        "U95": 213.9,
-        "U98": 222.9,
-        "Premium Diesel": 246.9,
-        "U91": 196.9
+        "E10": 192.9,
+        "U95": 211.9,
+        "U98": 220.9,
+        "Premium Diesel": 244.9,
+        "U91": 194.9
       },
-      "updated": "2026-12-16T05:45:18Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.98962,
       "lng": 150.866728
     },
@@ -11956,7 +11957,7 @@
         "Premium Diesel": 245.9,
         "U91": 188.7
       },
-      "updated": "2026-12-15T11:53:54Z",
+      "updated": "2026-12-16T11:55:05Z",
       "lat": -33.724925,
       "lng": 151.088261
     },
@@ -12170,12 +12171,12 @@
       "address": "5 Glenwood DR, Thornton NSW 2322",
       "state": "NSW",
       "prices": {
-        "Diesel": 226.9,
+        "Diesel": 226.5,
         "E10": 187.5,
         "U98": 211.5,
         "U91": 189.5
       },
-      "updated": "2026-12-15T10:41:03Z",
+      "updated": "2026-12-16T08:58:34Z",
       "lat": -32.790016,
       "lng": 151.634999
     },
@@ -12564,12 +12565,12 @@
       "address": "62 Walters Road, Blacktown NSW 2148",
       "state": "NSW",
       "prices": {
-        "E10": 189.9,
-        "U98": 217.9,
+        "E10": 190.9,
+        "U98": 218.9,
         "Premium Diesel": 247.4,
-        "U91": 191.9
+        "U91": 192.9
       },
-      "updated": "2026-12-15T00:39:14Z",
+      "updated": "2026-12-16T12:15:18Z",
       "lat": -33.775908,
       "lng": 150.894749
     },
@@ -12860,13 +12861,13 @@
       "address": "693 Old Princes Highway (Retank Reopens 23 Jun'16), Sutherland NSW 2232",
       "state": "NSW",
       "prices": {
-        "E10": 197.9,
-        "U95": 216.9,
-        "U98": 225.9,
+        "E10": 194.9,
+        "U95": 213.9,
+        "U98": 222.9,
         "Premium Diesel": 249.4,
-        "U91": 199.9
+        "U91": 196.9
       },
-      "updated": "2026-12-16T04:12:14Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -34.029795,
       "lng": 151.058951
     },
@@ -12961,12 +12962,12 @@
       "address": "611-615  Mimosa Street (Corner Forest Road), Bexley NSW 2207",
       "state": "NSW",
       "prices": {
-        "E10": 189.9,
-        "U98": 217.9,
+        "E10": 186.9,
+        "U98": 214.9,
         "Premium Diesel": 248.9,
-        "U91": 191.9
+        "U91": 188.9
       },
-      "updated": "2026-12-15T20:45:17Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.955531,
       "lng": 151.118478
     },
@@ -13113,13 +13114,13 @@
       "address": "25 Parramatta Road, Haberfield NSW 2045",
       "state": "NSW",
       "prices": {
-        "E10": 196.9,
-        "U95": 215.9,
-        "U98": 224.9,
+        "E10": 194.9,
+        "U95": 213.9,
+        "U98": 222.9,
         "Premium Diesel": 252.9,
-        "U91": 198.9
+        "U91": 196.9
       },
-      "updated": "2026-12-16T02:27:17Z",
+      "updated": "2026-12-16T10:51:12Z",
       "lat": -33.887908,
       "lng": 151.142813
     },
@@ -13195,14 +13196,14 @@
       "address": "Lot 3-4 Parramatta Road & Harbord Street, Granville East NSW 2142",
       "state": "NSW",
       "prices": {
-        "E10": 190.9,
+        "E10": 189.9,
         "LPG": 112.7,
-        "U95": 209.9,
-        "U98": 218.9,
+        "U95": 208.9,
+        "U98": 217.9,
         "Premium Diesel": 249.9,
-        "U91": 192.9
+        "U91": 191.9
       },
-      "updated": "2026-12-16T04:12:14Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.835001,
       "lng": 151.021825
     },
@@ -13230,13 +13231,13 @@
       "address": "92 Mulgoa Road & Batt Street, Jamisontown NSW 2750",
       "state": "NSW",
       "prices": {
-        "E10": 194.9,
+        "E10": 193.9,
         "LPG": 112.5,
-        "U98": 222.9,
+        "U98": 221.9,
         "Premium Diesel": 249.4,
-        "U91": 196.9
+        "U91": 195.9
       },
-      "updated": "2026-12-16T06:39:14Z",
+      "updated": "2026-12-16T12:15:18Z",
       "lat": -33.766148,
       "lng": 150.679467
     },
@@ -13298,13 +13299,13 @@
       "address": "529-531 Princes Highway & Bath Road, Kirrawee NSW 2232",
       "state": "NSW",
       "prices": {
-        "E10": 197.9,
+        "E10": 196.9,
         "LPG": 119.9,
-        "U98": 225.9,
+        "U98": 224.9,
         "Premium Diesel": 255.9,
-        "U91": 199.9
+        "U91": 198.9
       },
-      "updated": "2026-12-15T02:27:14Z",
+      "updated": "2026-12-16T12:15:18Z",
       "lat": -34.031465,
       "lng": 151.076694
     },
@@ -13315,13 +13316,13 @@
       "address": "542 Princes Highway, Kirrawee NSW 2232",
       "state": "NSW",
       "prices": {
-        "E10": 197.9,
-        "U95": 216.9,
-        "U98": 225.9,
+        "E10": 194.9,
+        "U95": 213.9,
+        "U98": 222.9,
         "Premium Diesel": 255.9,
-        "U91": 199.9
+        "U91": 196.9
       },
-      "updated": "2026-12-15T02:27:14Z",
+      "updated": "2026-12-16T12:09:15Z",
       "lat": -34.032382,
       "lng": 151.075805
     },
@@ -13550,12 +13551,12 @@
       "address": "212-222 Andrews & Castlereagh Roads, Cranebrook NSW 2749",
       "state": "NSW",
       "prices": {
-        "E10": 200.9,
-        "U98": 228.9,
+        "E10": 198.9,
+        "U98": 226.9,
         "Premium Diesel": 254.9,
-        "U91": 202.9
+        "U91": 200.9
       },
-      "updated": "2026-12-16T03:45:26Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.730588,
       "lng": 150.695165
     },
@@ -13617,12 +13618,12 @@
       "address": "275 Canterbury Road & Mavis Street, Revesby NSW 2212",
       "state": "NSW",
       "prices": {
-        "E10": 189.9,
-        "U98": 217.9,
+        "E10": 188.9,
+        "U98": 216.9,
         "Premium Diesel": 235.9,
-        "U91": 191.9
+        "U91": 190.9
       },
-      "updated": "2026-12-16T02:09:14Z",
+      "updated": "2026-12-16T11:18:14Z",
       "lat": -33.936974,
       "lng": 151.020888
     },
@@ -13633,13 +13634,13 @@
       "address": "30 Bonds Road (Corner Romilly Street), Riverwood NSW 2210",
       "state": "NSW",
       "prices": {
-        "E10": 189.9,
-        "U95": 208.9,
-        "U98": 217.9,
+        "E10": 187.9,
+        "U95": 206.9,
+        "U98": 215.9,
         "Premium Diesel": 251.9,
-        "U91": 191.9
+        "U91": 189.9
       },
-      "updated": "2026-12-15T20:18:14Z",
+      "updated": "2026-12-16T10:18:17Z",
       "lat": -33.9523,
       "lng": 151.058345
     },
@@ -13786,13 +13787,13 @@
       "address": "178-184 Victoria Road (Corner Moodie Street), Rozelle NSW 2039",
       "state": "NSW",
       "prices": {
-        "E10": 184.9,
-        "U95": 203.9,
-        "U98": 212.9,
+        "E10": 189.9,
+        "U95": 208.9,
+        "U98": 217.9,
         "Premium Diesel": 247.9,
-        "U91": 186.9
+        "U91": 191.9
       },
-      "updated": "2026-12-15T02:24:14Z",
+      "updated": "2026-12-16T12:15:18Z",
       "lat": -33.862904,
       "lng": 151.168131
     },
@@ -13838,14 +13839,14 @@
       "address": "157-159 Mona Vale Rd, ST IVES NSW 2075",
       "state": "NSW",
       "prices": {
-        "E10": 197.9,
+        "E10": 194.9,
         "LPG": 112.7,
-        "U95": 216.9,
-        "U98": 225.9,
+        "U95": 213.9,
+        "U98": 222.9,
         "Premium Diesel": 252.9,
-        "U91": 199.9
+        "U91": 196.9
       },
-      "updated": "2026-12-15T21:06:14Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.732665,
       "lng": 151.156286
     },
@@ -13905,13 +13906,13 @@
       "address": "575-585 Liverpool Road, Strathfield South NSW 2136",
       "state": "NSW",
       "prices": {
-        "E10": 191.9,
-        "U95": 210.9,
-        "U98": 219.9,
+        "E10": 188.9,
+        "U95": 207.9,
+        "U98": 216.9,
         "Premium Diesel": 247.9,
-        "U91": 193.9
+        "U91": 190.9
       },
-      "updated": "2026-12-16T06:42:14Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.887371,
       "lng": 151.074269
     },
@@ -13974,13 +13975,13 @@
       "address": "1579 Pacific Highway (Corner Redleaf Avenue), Wahroonga NSW 2076",
       "state": "NSW",
       "prices": {
-        "E10": 196.9,
-        "U95": 215.9,
-        "U98": 224.9,
+        "E10": 192.9,
+        "U95": 211.9,
+        "U98": 220.9,
         "Premium Diesel": 249.9,
-        "U91": 198.9
+        "U91": 194.9
       },
-      "updated": "2026-12-16T06:39:14Z",
+      "updated": "2026-12-16T12:12:15Z",
       "lat": -33.719857,
       "lng": 151.116805
     },
@@ -13994,10 +13995,10 @@
         "E10": 196.9,
         "LPG": 121.9,
         "U98": 224.9,
-        "Premium Diesel": 252.9,
+        "Premium Diesel": 250.9,
         "U91": 198.9
       },
-      "updated": "2026-12-16T06:36:12Z",
+      "updated": "2026-12-16T08:06:13Z",
       "lat": -32.965976,
       "lng": 151.654297
     },
@@ -14106,13 +14107,13 @@
       "address": "54 - 56 Windsor Road, Kellyville NSW 2155",
       "state": "NSW",
       "prices": {
-        "E10": 191.9,
-        "U95": 210.9,
-        "U98": 219.9,
+        "E10": 192.9,
+        "U95": 211.9,
+        "U98": 220.9,
         "Premium Diesel": 260.9,
-        "U91": 193.9
+        "U91": 194.9
       },
-      "updated": "2026-12-16T06:15:18Z",
+      "updated": "2026-12-16T08:12:11Z",
       "lat": -33.712414,
       "lng": 150.956801
     },
@@ -14126,10 +14127,10 @@
         "E10": 201.9,
         "LPG": 113.9,
         "U98": 229.9,
-        "Premium Diesel": 249.4,
+        "Premium Diesel": 248.9,
         "U91": 203.9
       },
-      "updated": "2026-12-16T00:18:15Z",
+      "updated": "2026-12-16T08:06:13Z",
       "lat": -33.752554,
       "lng": 150.691289
     },
@@ -19319,14 +19320,14 @@
       "address": "505 Campbelltown Road, Denham Court NSW 2565",
       "state": "NSW",
       "prices": {
-        "Diesel": 236.9,
+        "Diesel": 234.9,
         "E10": 189.9,
         "LPG": 119.9,
         "U98": 216.9,
-        "Premium Diesel": 239.9,
+        "Premium Diesel": 237.9,
         "U91": 191.9
       },
-      "updated": "2026-12-15T05:08:06Z",
+      "updated": "2026-12-16T10:05:40Z",
       "lat": -33.982685,
       "lng": 150.846578
     },
@@ -19912,11 +19913,11 @@
       "address": "103 Smith ST, Kempsey NSW 2440",
       "state": "NSW",
       "prices": {
-        "Diesel": 235.9,
-        "U95": 201.9,
-        "U91": 187.9
+        "Diesel": 233.9,
+        "U95": 199.9,
+        "U91": 185.9
       },
-      "updated": "2026-12-14T22:05:08Z",
+      "updated": "2026-12-16T09:12:19Z",
       "lat": -31.075256,
       "lng": 152.843745
     },
@@ -20424,13 +20425,13 @@
       "address": "13/3 Lancester St, Ingleburn NSW 2565",
       "state": "NSW",
       "prices": {
-        "Diesel": 237.5,
+        "Diesel": 235.5,
         "E10": 186.5,
         "U98": 213.5,
-        "Premium Diesel": 239.5,
+        "Premium Diesel": 237.5,
         "U91": 188.5
       },
-      "updated": "2026-12-05T22:38:33Z",
+      "updated": "2026-12-16T08:50:22Z",
       "lat": -33.990047,
       "lng": 150.867786
     },
@@ -20981,11 +20982,11 @@
       "address": "103 Sydenham RD, Marrickville NSW 2204",
       "state": "NSW",
       "prices": {
-        "E10": 181.7,
+        "E10": 176.7,
         "U95": 193.7,
-        "Premium Diesel": 239.9
+        "Premium Diesel": 234.9
       },
-      "updated": "2026-12-15T19:21:37Z",
+      "updated": "2026-12-16T08:02:38Z",
       "lat": -33.910197,
       "lng": 151.163393
     },
@@ -21450,11 +21451,11 @@
       "address": "23-25 Mooculta Street, Bourke NSW 2840",
       "state": "NSW",
       "prices": {
-        "Diesel": 271.5,
-        "U95": 241.5,
-        "U91": 231.5
+        "Diesel": 269.5,
+        "U95": 239.5,
+        "U91": 229.5
       },
-      "updated": "2026-12-08T01:06:50Z",
+      "updated": "2026-12-16T10:22:15Z",
       "lat": -30.083683,
       "lng": 145.947091
     },
@@ -21714,7 +21715,6 @@
       "prices": {
         "E10": 182.9,
         "U98": 208.9,
-        "Premium Diesel": 226.5,
         "U91": 184.9
       },
       "updated": "2026-12-16T07:23:28Z",
@@ -22382,10 +22382,10 @@
       "prices": {
         "Diesel": 239.9,
         "LPG": 127.9,
-        "U98": 232.9,
-        "U91": 209.9
+        "U98": 230.9,
+        "U91": 207.9
       },
-      "updated": "2026-12-16T02:15:21Z",
+      "updated": "2026-12-16T10:08:35Z",
       "lat": -34.63953,
       "lng": 143.563591
     },
@@ -22554,13 +22554,13 @@
       "address": "151 Hammond Ave, Wagga Wagga NSW 2650",
       "state": "NSW",
       "prices": {
-        "Diesel": 238.9,
+        "Diesel": 236.9,
         "LPG": 126.9,
         "U98": 222.9,
-        "Premium Diesel": 241.9,
+        "Premium Diesel": 239.9,
         "U91": 199.9
       },
-      "updated": "2026-12-15T22:36:58Z",
+      "updated": "2026-12-16T10:23:25Z",
       "lat": -35.122317,
       "lng": 147.396377
     },
@@ -24948,10 +24948,10 @@
       "prices": {
         "E10": 191.9,
         "U98": 221.9,
-        "Premium Diesel": 251.9,
+        "Premium Diesel": 249.9,
         "U91": 193.9
       },
-      "updated": "2026-12-14T19:50:21Z",
+      "updated": "2026-12-16T10:47:22Z",
       "lat": -33.869232,
       "lng": 151.277138
     },
@@ -25011,11 +25011,11 @@
       "state": "NSW",
       "prices": {
         "E10": 189.7,
-        "U98": 217.7,
+        "U98": 215.7,
         "Premium Diesel": 231.7,
-        "U91": 195.7
+        "U91": 193.7
       },
-      "updated": "2026-12-16T00:52:53Z",
+      "updated": "2026-12-16T10:56:14Z",
       "lat": -32.956683,
       "lng": 151.705755
     },
@@ -25722,13 +25722,13 @@
       "address": "210-214 Wollombi Road, Cessnock NSW 2325",
       "state": "NSW",
       "prices": {
-        "E10": 192.9,
-        "U95": 211.9,
-        "U98": 220.9,
+        "E10": 190.9,
+        "U95": 209.9,
+        "U98": 218.9,
         "Premium Diesel": 257.9,
-        "U91": 194.9
+        "U91": 192.9
       },
-      "updated": "2026-12-15T21:42:14Z",
+      "updated": "2026-12-16T09:06:14Z",
       "lat": -32.83281,
       "lng": 151.353684
     },
@@ -27200,10 +27200,10 @@
       "state": "NSW",
       "prices": {
         "U98": 204.5,
-        "Premium Diesel": 224.5,
-        "U91": 182.5
+        "Premium Diesel": 220.5,
+        "U91": 177.5
       },
-      "updated": "2026-12-15T20:39:33Z",
+      "updated": "2026-12-16T08:48:57Z",
       "lat": -33.924048,
       "lng": 151.135875
     },
@@ -27546,11 +27546,11 @@
       "address": "95 Northcote ST, Kurri Kurri NSW 2327",
       "state": "NSW",
       "prices": {
-        "Diesel": 239.9,
+        "Diesel": 229.9,
         "U98": 217.9,
         "U91": 197.9
       },
-      "updated": "2026-12-15T16:03:43Z",
+      "updated": "2026-12-16T08:31:47Z",
       "lat": -32.812292,
       "lng": 151.475928
     },
@@ -27608,12 +27608,11 @@
       "address": "21-23 Cumberland RD, Ingleburn NSW 2565",
       "state": "NSW",
       "prices": {
-        "E10": 186.5,
         "U98": 213.5,
         "Premium Diesel": 237.5,
         "U91": 188.5
       },
-      "updated": "2026-12-13T20:54:29Z",
+      "updated": "2026-12-06T01:34:35Z",
       "lat": -33.996645,
       "lng": 150.871184
     },
@@ -27921,13 +27920,13 @@
       "address": "106 Milperra RD, Revesby NSW 2212",
       "state": "NSW",
       "prices": {
-        "Diesel": 228.9,
-        "E10": 177.9,
+        "Diesel": 223.9,
+        "E10": 172.9,
         "U98": 205.9,
         "Premium Diesel": 229.9,
         "U91": 179.9
       },
-      "updated": "2026-12-16T03:16:53Z",
+      "updated": "2026-12-16T09:09:19Z",
       "lat": -33.935615,
       "lng": 151.008715
     },
@@ -28159,7 +28158,7 @@
         "U98": 218.5,
         "U91": 194.5
       },
-      "updated": "2026-12-15T22:38:09Z",
+      "updated": "2026-12-16T11:52:36Z",
       "lat": -33.810076,
       "lng": 151.032389
     },
@@ -28283,10 +28282,10 @@
         "E10": 195.5,
         "U95": 210.5,
         "U98": 219.5,
-        "Premium Diesel": 249.5,
+        "Premium Diesel": 247.5,
         "U91": 197.5
       },
-      "updated": "2026-12-07T00:39:58Z",
+      "updated": "2026-12-16T09:01:41Z",
       "lat": -31.899605,
       "lng": 152.484033
     },
@@ -28371,10 +28370,10 @@
       "address": "57 Urana ST, Lockhart NSW 2656",
       "state": "NSW",
       "prices": {
-        "Premium Diesel": 284.9,
-        "U91": 234.9
+        "Premium Diesel": 274.9,
+        "U91": 224.9
       },
-      "updated": "2026-11-22T23:03:35Z",
+      "updated": "2026-12-16T09:25:59Z",
       "lat": -35.222105,
       "lng": 146.712358
     },
@@ -28390,7 +28389,7 @@
         "Premium Diesel": 235.9,
         "U91": 187.9
       },
-      "updated": "2026-12-14T20:49:06Z",
+      "updated": "2026-12-16T10:14:48Z",
       "lat": -33.690987,
       "lng": 151.099631
     },
@@ -28903,11 +28902,11 @@
       "state": "NSW",
       "prices": {
         "Diesel": 228.5,
-        "E10": 193.5,
-        "U95": 209.5,
-        "U91": 196.5
+        "E10": 191.5,
+        "U95": 207.5,
+        "U91": 194.5
       },
-      "updated": "2026-12-13T03:51:08Z",
+      "updated": "2026-12-16T11:06:18Z",
       "lat": -33.290734,
       "lng": 149.109431
     },
@@ -29125,13 +29124,13 @@
       "address": "115-119 Hume Hwy, Lansvale NSW 2166",
       "state": "NSW",
       "prices": {
-        "E10": 175.5,
+        "E10": 174.5,
         "U95": 191.5,
         "U98": 197.5,
-        "Premium Diesel": 218.9,
-        "U91": 179.5
+        "Premium Diesel": 216.5,
+        "U91": 175.5
       },
-      "updated": "2026-12-15T22:03:57Z",
+      "updated": "2026-12-16T08:05:53Z",
       "lat": -33.893737,
       "lng": 150.95879
     },
@@ -29462,13 +29461,13 @@
       "address": "41 Broadarrow RD, Narwee NSW 2209",
       "state": "NSW",
       "prices": {
-        "E10": 185.9,
+        "E10": 180.9,
         "U95": 202.9,
         "U98": 211.9,
-        "Premium Diesel": 240.7,
+        "Premium Diesel": 235.7,
         "U91": 189.9
       },
-      "updated": "2026-12-15T19:00:14Z",
+      "updated": "2026-12-16T09:00:36Z",
       "lat": -33.948149,
       "lng": 151.070973
     },
@@ -30199,12 +30198,12 @@
       "address": "472 Cabramatta RD West, Mount Pritchard NSW 2170",
       "state": "NSW",
       "prices": {
-        "E10": 185.9,
+        "E10": 180.9,
         "U98": 209.9,
-        "Premium Diesel": 235.9,
+        "Premium Diesel": 230.9,
         "U91": 187.9
       },
-      "updated": "2026-12-15T18:03:03Z",
+      "updated": "2026-12-16T08:12:51Z",
       "lat": -33.897038,
       "lng": 150.912351
     },
@@ -30618,13 +30617,13 @@
       "address": "425 Argyle ST, Picton NSW 2571",
       "state": "NSW",
       "prices": {
-        "Diesel": 241.5,
+        "Diesel": 238.5,
         "E10": 189.5,
         "U95": 203.5,
         "U98": 213.5,
         "U91": 191.5
       },
-      "updated": "2026-12-12T03:15:49Z",
+      "updated": "2026-12-16T08:40:50Z",
       "lat": -34.190267,
       "lng": 150.603968
     },
@@ -30635,13 +30634,13 @@
       "address": "51 Smiths RD, Somersby NSW 2250",
       "state": "NSW",
       "prices": {
-        "Diesel": 241.9,
+        "Diesel": 237.9,
         "E10": 197.9,
         "U98": 224.9,
-        "Premium Diesel": 251.9,
+        "Premium Diesel": 247.9,
         "U91": 201.9
       },
-      "updated": "2026-12-14T19:55:47Z",
+      "updated": "2026-12-16T08:26:41Z",
       "lat": -33.357155,
       "lng": 151.287868
     },
@@ -31158,14 +31157,14 @@
       "address": "464 Goonoo Goonoo RD, Hillvue NSW 2340",
       "state": "NSW",
       "prices": {
-        "Diesel": 232.5,
-        "E10": 191.5,
+        "Diesel": 227.5,
+        "E10": 186.5,
         "U95": 203.5,
         "U98": 213.5,
         "Premium Diesel": 233.5,
         "U91": 193.5
       },
-      "updated": "2026-12-16T05:15:18Z",
+      "updated": "2026-12-16T08:54:48Z",
       "lat": -31.129862,
       "lng": 150.924575
     },
@@ -31467,12 +31466,12 @@
       "address": "103 Newcastle RD, Wallsend NSW 2287",
       "state": "NSW",
       "prices": {
-        "E10": 205.3,
-        "U98": 232.3,
-        "Premium Diesel": 251.5,
-        "U91": 207.3
+        "E10": 195.9,
+        "U98": 222.9,
+        "Premium Diesel": 241.9,
+        "U91": 197.9
       },
-      "updated": "2026-12-15T17:09:30Z",
+      "updated": "2026-12-16T08:30:16Z",
       "lat": -32.904054,
       "lng": 151.682397
     },
@@ -31583,7 +31582,7 @@
         "Premium Diesel": 233.9,
         "U91": 191.9
       },
-      "updated": "2026-12-15T02:47:26Z",
+      "updated": "2026-12-16T10:50:34Z",
       "lat": -35.823285,
       "lng": 150.186164
     },
@@ -31773,13 +31772,13 @@
       "address": "108 Canterbury RD, Bankstown NSW 2200",
       "state": "NSW",
       "prices": {
-        "Diesel": 228.9,
-        "E10": 177.9,
+        "Diesel": 223.9,
+        "E10": 172.9,
         "E85": 229.5,
         "U98": 205.9,
         "U91": 179.9
       },
-      "updated": "2026-12-16T05:06:05Z",
+      "updated": "2026-12-16T09:42:51Z",
       "lat": -33.93436,
       "lng": 151.0313
     },
@@ -31790,13 +31789,13 @@
       "address": "495 Coolac RD, Coolac NSW 2727",
       "state": "NSW",
       "prices": {
-        "Diesel": 229.5,
+        "Diesel": 227.5,
         "E10": 187.5,
         "U95": 203.5,
         "U98": 211.5,
         "U91": 189.5
       },
-      "updated": "2026-12-14T10:20:50Z",
+      "updated": "2026-12-16T08:50:33Z",
       "lat": -34.922031,
       "lng": 148.167845
     },
@@ -32328,24 +32327,6 @@
       "lng": 149.714006
     },
     {
-      "brand": "Shell",
-      "code": "NSW:20994",
-      "name": "OTR Cooranbong M1 Northbound",
-      "address": "266 Newport RD, Cooranbong NSW 2265",
-      "state": "NSW",
-      "prices": {
-        "Diesel": 242.9,
-        "E10": 192.9,
-        "U95": 212.4,
-        "U98": 219.9,
-        "Premium Diesel": 246.9,
-        "U91": 194.9
-      },
-      "updated": "2026-12-16T07:45:20Z",
-      "lat": -33.06816,
-      "lng": 151.475472
-    },
-    {
       "brand": "Ampol",
       "code": "NSW:20996",
       "name": "Ampol Tahmoor",
@@ -32595,13 +32576,13 @@
       "address": "57 Central Coast HWY, West Gosford NSW 2250",
       "state": "NSW",
       "prices": {
-        "E10": 195.9,
+        "E10": 190.9,
         "U95": 209.9,
         "U98": 219.9,
-        "Premium Diesel": 237.9,
+        "Premium Diesel": 232.9,
         "U91": 199.9
       },
-      "updated": "2026-12-15T19:00:05Z",
+      "updated": "2026-12-16T08:01:32Z",
       "lat": -33.42695,
       "lng": 151.32893
     },
@@ -32854,7 +32835,6 @@
       "address": "370-372 Carrington RD, Londonderry NSW 2753",
       "state": "NSW",
       "prices": {
-        "Diesel": 236.5,
         "U98": 207.5,
         "U91": 184.5
       },
@@ -33301,13 +33281,13 @@
       "address": "793 Tomago RD, Tomago NSW 2322",
       "state": "NSW",
       "prices": {
-        "Diesel": 227.5,
-        "E10": 180.5,
-        "U95": 194.5,
-        "U98": 204.5,
-        "U91": 182.5
+        "Diesel": 232.5,
+        "E10": 185.5,
+        "U95": 199.5,
+        "U98": 209.5,
+        "U91": 187.5
       },
-      "updated": "2026-12-16T07:02:52Z",
+      "updated": "2026-12-16T10:56:29Z",
       "lat": -32.821351,
       "lng": 151.699354
     },
@@ -33323,7 +33303,7 @@
         "Premium Diesel": 229.5,
         "U91": 191.5
       },
-      "updated": "2026-12-15T11:02:53Z",
+      "updated": "2026-12-16T11:08:04Z",
       "lat": -32.887467,
       "lng": 151.695193
     },

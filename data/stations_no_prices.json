@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-17T18:33:33Z",
+  "fetched_at": "2026-12-17T21:11:02Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1277,
+  "station_count": 1275,
   "by_state": {
     "ACT": 16,
-    "NSW": 1172,
+    "NSW": 1173,
     "NT": 6,
     "QLD": 33,
     "SA": 19,
-    "VIC": 31
+    "VIC": 28
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 78,
+    "Reddy Express": 77,
     "Chargefox": 71,
-    "7-Eleven": 67,
+    "7-Eleven": 66,
     "Independent": 64,
-    "BP": 51,
+    "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 17,
+    "Shell": 16,
     "Ampol": 14,
     "Caltex": 13,
     "Solar Hub Charge": 11,
@@ -2861,6 +2861,15 @@
       "state": "NSW",
       "lat": -29.449332,
       "lng": 153.200963
+    },
+    {
+      "brand": "BP",
+      "code": "NSW:355",
+      "name": "BP Rosehill",
+      "address": "Cnr Hassall & James Ruse Drive, Rosehill NSW 2142",
+      "state": "NSW",
+      "lat": -33.819266,
+      "lng": 151.021834
     },
     {
       "brand": "BP",
@@ -11411,21 +11420,6 @@
     },
     {
       "brand": "7-Eleven",
-      "code": "VIC:ALSchIC1whAe5YOWNziBbQFagbWdcvarmNsyEPhy/gA=",
-      "name": "7-Eleven Cowes",
-      "address": "157 Thompson Avenue, COWES, 3922",
-      "state": "VIC",
-      "lat": -38.45590586,
-      "lng": 145.23924973,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
       "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
       "name": "7-Eleven Hoppers Crossing Central",
       "address": "289-293 Derrimut Road, Hoppers Crossing, 3029",
@@ -11736,36 +11730,6 @@
         "Premium Diesel",
         "U91",
         "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Reddy Express",
-      "code": "VIC:/iriY+1pTxumQkrgSvKAcOhZ9+RLaMC2hYX+3jES3bI=",
-      "name": "Shell Reddy Express Ponderosa",
-      "address": "465 Raglan Parade, WARRNAMBOOL, 3280",
-      "state": "VIC",
-      "lat": -38.383499490079465,
-      "lng": 142.49125854992366,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Shell",
-      "code": "VIC:ZSVABlVmlN+X+5wJNujfLxtUC8V8p3kHy86OZnBWmlc=",
-      "name": "Shell Rutherglen",
-      "address": "67-69 Main Street, Rutherglen, 3685",
-      "state": "VIC",
-      "lat": -36.05510903,
-      "lng": 146.46210509,
-      "unavailable_fuels": [
-        "Diesel",
-        "LPG",
-        "U91",
         "U98"
       ]
     },

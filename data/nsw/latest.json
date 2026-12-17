@@ -2,7 +2,7 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-17T18:03:18Z",
+  "fetched_at": "2026-12-17T18:33:33Z",
   "station_count": 2114,
   "fuel_types": [
     "E10",
@@ -520,10 +520,10 @@
         "E10": 184.5,
         "U95": 204.5,
         "U98": 211.5,
-        "Premium Diesel": 220.5,
+        "Premium Diesel": 225.5,
         "U91": 186.5
       },
-      "updated": "2026-12-17T04:55:15Z",
+      "updated": "2026-12-17T18:10:24Z",
       "lat": -33.8889,
       "lng": 151.005411
     },
@@ -3007,11 +3007,11 @@
       "address": "17 Sandwych St, WENTWORTH NSW 2648",
       "state": "NSW",
       "prices": {
-        "Diesel": 249.9,
+        "Diesel": 247.9,
         "U98": 228.9,
         "U91": 205.9
       },
-      "updated": "2026-12-14T20:28:33Z",
+      "updated": "2026-12-17T18:32:04Z",
       "lat": -34.106792,
       "lng": 141.917973
     },
@@ -10639,11 +10639,12 @@
       "address": "115 Bellambi Lane, Bellambi NSW 2518",
       "state": "NSW",
       "prices": {
+        "E10": 188.9,
         "U98": 213.9,
         "Premium Diesel": 242.9,
         "U91": 190.9
       },
-      "updated": "2026-12-15T22:17:20Z",
+      "updated": "2026-12-17T18:14:07Z",
       "lat": -34.36128,
       "lng": 150.899485
     },
@@ -12270,10 +12271,10 @@
       "state": "NSW",
       "prices": {
         "E10": 191.5,
-        "U95": 207.5,
-        "U91": 194.5
+        "U95": 206.5,
+        "U91": 193.5
       },
-      "updated": "2026-12-16T17:59:36Z",
+      "updated": "2026-12-17T18:30:48Z",
       "lat": -33.090264,
       "lng": 148.869581
     },
@@ -21903,10 +21904,10 @@
       "prices": {
         "E10": 195.9,
         "U98": 224.9,
-        "Premium Diesel": 253.9,
+        "Premium Diesel": 243.9,
         "U91": 197.9
       },
-      "updated": "2026-12-07T04:17:33Z",
+      "updated": "2026-12-17T18:20:06Z",
       "lat": -33.136338,
       "lng": 151.581344
     },
@@ -22456,13 +22457,13 @@
       "address": "1 Pine Avenue, Leeton NSW 2705",
       "state": "NSW",
       "prices": {
-        "Diesel": 259.9,
+        "Diesel": 257.9,
         "LPG": 127.9,
         "U98": 237.9,
-        "Premium Diesel": 262.9,
+        "Premium Diesel": 260.9,
         "U91": 213.9
       },
-      "updated": "2026-12-14T11:08:41Z",
+      "updated": "2026-12-17T18:09:14Z",
       "lat": -34.551465,
       "lng": 146.399232
     },
@@ -22489,14 +22490,14 @@
       "address": "16321-16335 Newell HWY, Gillenbah NSW 2700",
       "state": "NSW",
       "prices": {
-        "Diesel": 233.9,
+        "Diesel": 230.9,
         "LPG": 127.9,
         "U95": 216.9,
         "U98": 222.9,
-        "Premium Diesel": 236.9,
+        "Premium Diesel": 233.9,
         "U91": 199.9
       },
-      "updated": "2026-12-14T18:34:30Z",
+      "updated": "2026-12-17T18:16:50Z",
       "lat": -34.761277,
       "lng": 146.540462
     },
@@ -23088,12 +23089,12 @@
       "address": "295 Forest RD, Bexley NSW 2207",
       "state": "NSW",
       "prices": {
-        "Diesel": 244.9,
+        "Diesel": 243.9,
         "E10": 185.9,
         "U95": 209.9,
         "U91": 195.9
       },
-      "updated": "2026-12-15T21:32:22Z",
+      "updated": "2026-12-17T18:16:20Z",
       "lat": -33.944476,
       "lng": 151.128349
     },
@@ -26167,13 +26168,13 @@
       "address": "242 Parramatta Road, Homebush NSW 2140",
       "state": "NSW",
       "prices": {
-        "Diesel": 249.8,
+        "Diesel": 247.8,
         "E10": 189.8,
         "LPG": 135.8,
         "U98": 214.8,
         "U91": 192.8
       },
-      "updated": "2026-12-13T18:10:30Z",
+      "updated": "2026-12-17T18:04:35Z",
       "lat": -33.861709,
       "lng": 151.076405
     },
@@ -29175,12 +29176,12 @@
       "address": "2399 Princes HWY, Bewong NSW 2540",
       "state": "NSW",
       "prices": {
-        "Diesel": 252.9,
-        "U95": 222.9,
-        "U98": 230.9,
-        "U91": 205.9
+        "Diesel": 250.9,
+        "U95": 219.9,
+        "U98": 227.9,
+        "U91": 204.9
       },
-      "updated": "2026-12-09T01:31:02Z",
+      "updated": "2026-12-17T18:26:46Z",
       "lat": -35.085687,
       "lng": 150.533228
     },
@@ -29462,13 +29463,13 @@
       "address": "41 Broadarrow RD, Narwee NSW 2209",
       "state": "NSW",
       "prices": {
-        "E10": 180.9,
+        "E10": 185.9,
         "U95": 202.9,
         "U98": 211.9,
-        "Premium Diesel": 235.7,
+        "Premium Diesel": 240.7,
         "U91": 189.9
       },
-      "updated": "2026-12-17T09:03:51Z",
+      "updated": "2026-12-17T18:09:16Z",
       "lat": -33.948149,
       "lng": 151.070973
     },
@@ -30199,12 +30200,12 @@
       "address": "472 Cabramatta RD West, Mount Pritchard NSW 2170",
       "state": "NSW",
       "prices": {
-        "E10": 180.9,
+        "E10": 185.9,
         "U98": 209.9,
-        "Premium Diesel": 230.9,
+        "Premium Diesel": 235.9,
         "U91": 187.9
       },
-      "updated": "2026-12-17T07:58:48Z",
+      "updated": "2026-12-17T18:05:45Z",
       "lat": -33.897038,
       "lng": 150.912351
     },
@@ -31467,12 +31468,12 @@
       "address": "103 Newcastle RD, Wallsend NSW 2287",
       "state": "NSW",
       "prices": {
-        "E10": 195.9,
-        "U98": 222.9,
-        "Premium Diesel": 241.9,
-        "U91": 197.9
+        "E10": 205.3,
+        "U98": 232.3,
+        "Premium Diesel": 251.5,
+        "U91": 207.3
       },
-      "updated": "2026-12-17T08:06:01Z",
+      "updated": "2026-12-17T18:14:20Z",
       "lat": -32.904054,
       "lng": 151.682397
     },

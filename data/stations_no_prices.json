@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-17T04:25:08Z",
+  "fetched_at": "2026-12-17T08:21:46Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1275,
+  "station_count": 1274,
   "by_state": {
     "ACT": 16,
-    "NSW": 1173,
+    "NSW": 1172,
     "NT": 6,
     "QLD": 31,
     "SA": 19,
@@ -15,9 +15,9 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 77,
+    "Reddy Express": 78,
     "Chargefox": 71,
-    "7-Eleven": 69,
+    "7-Eleven": 67,
     "Independent": 64,
     "BP": 51,
     "NRMA": 45,
@@ -34,15 +34,15 @@
     "United": 7,
     "Pearl Energy": 5,
     "Budget": 4,
+    "U-Go": 4,
     "Everty": 4,
     "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "Ampol Foodary": 3,
-    "U-Go": 3,
     "Shell Express": 3,
     "Solo": 3,
     "Metro Petroleum": 3,
+    "Ampol Foodary": 2,
     "IOR": 2,
     "Puma Energy": 2,
     "Pacific Fuel Solutions": 2,
@@ -620,15 +620,6 @@
       "state": "NSW",
       "lat": -33.782515,
       "lng": 150.82857
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "NSW:17140",
-      "name": "7-Eleven Moorebank",
-      "address": "98-102 Heathcote Rd, MOOREBANK NSW 2170",
-      "state": "NSW",
-      "lat": -33.938082,
-      "lng": 150.939552
     },
     {
       "brand": "7-Eleven",
@@ -2330,15 +2321,6 @@
       "state": "NSW",
       "lat": -33.906604,
       "lng": 151.232031
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:925",
-      "name": "Ampol Foodary Yass",
-      "address": "1715 Yass Valley Way, Yass NSW 2582",
-      "state": "NSW",
-      "lat": -34.806963,
-      "lng": 148.88252
     },
     {
       "brand": "Ampol",
@@ -8480,6 +8462,15 @@
     },
     {
       "brand": "Reddy Express",
+      "code": "NSW:51",
+      "name": "Shell Reddy Express Five Dock",
+      "address": "213-253 Parramatta Rd & Walker St, Five Dock NSW 2046",
+      "state": "NSW",
+      "lat": -33.870106,
+      "lng": 151.115104
+    },
+    {
+      "brand": "Reddy Express",
       "code": "NSW:347",
       "name": "Shell Reddy Express Forster",
       "address": "2 The Lakes Way, Forster NSW 2428",
@@ -10810,22 +10801,6 @@
       "lng": 134.528786
     },
     {
-      "brand": "7-Eleven",
-      "code": "QLD:61402239",
-      "name": "7-Eleven Warana",
-      "address": "Nicklin Way, QLD 4575",
-      "state": "QLD",
-      "lat": -26.719265,
-      "lng": 153.129077,
-      "unavailable_fuels": [
-        "E10",
-        "LPG",
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -11136,6 +11111,20 @@
       "state": "QLD",
       "lat": -18.290183,
       "lng": 143.549026
+    },
+    {
+      "brand": "U-Go",
+      "code": "QLD:61402234",
+      "name": "U-Go Booval",
+      "address": "139 Brisbane Rd & South Station, QLD 4304",
+      "state": "QLD",
+      "lat": -27.616764,
+      "lng": 152.790709,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "United",

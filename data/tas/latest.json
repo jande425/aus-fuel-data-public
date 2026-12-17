@@ -2,8 +2,8 @@
   "source": "TAS_FuelData",
   "version": 2,
   "state": "TAS",
-  "fetched_at": "2026-12-17T04:25:08Z",
-  "station_count": 297,
+  "fetched_at": "2026-12-17T08:21:46Z",
+  "station_count": 298,
   "fuel_types": [
     "E10",
     "U91",
@@ -58,13 +58,13 @@
       "address": "967 Cambridge Road, Cambridge TAS 7170",
       "state": "TAS",
       "prices": {
-        "E10": 197.9,
+        "E10": 193.9,
         "U95": 222.9,
-        "U98": 224.9,
+        "U98": 220.9,
         "Premium Diesel": 249.9,
         "U91": 209.9
       },
-      "updated": "2026-12-15T09:20:20Z",
+      "updated": "2026-12-17T04:35:18Z",
       "lat": -42.837107,
       "lng": 147.4408011
     },
@@ -124,14 +124,13 @@
       "address": "Cnr Channel Highway & John Street, Kingston TAS 7050",
       "state": "TAS",
       "prices": {
-        "Diesel": 251.9,
         "E10": 205.8,
-        "U95": 212.9,
-        "U98": 220.9,
-        "U91": 195.9,
+        "U95": 213.9,
+        "U98": 221.9,
+        "U91": 196.9,
         "Premium Diesel": 244.9
       },
-      "updated": "2026-12-16T06:52:27Z",
+      "updated": "2026-12-17T04:33:36Z",
       "lat": -42.9754,
       "lng": 147.3096
     },
@@ -215,7 +214,7 @@
         "Premium Diesel": 243.9,
         "U91": 195.9
       },
-      "updated": "2026-12-17T02:24:26Z",
+      "updated": "2026-12-17T04:51:54Z",
       "lat": -41.3847474,
       "lng": 147.1276279
     },
@@ -786,6 +785,24 @@
       "lng": 147.136585
     },
     {
+      "brand": "Shell Express",
+      "code": "TAS:51",
+      "name": "Shell Express Launceston",
+      "address": "69 Wellington St, Cnr York St, Launceston TAS 7250",
+      "state": "TAS",
+      "prices": {
+        "E10": 189.9,
+        "U95": 206.9,
+        "U98": 216.9,
+        "Premium Diesel": 249.9,
+        "U91": 189.9,
+        "Diesel": 235.9
+      },
+      "updated": "2026-12-17T05:54:25Z",
+      "lat": -41.440432,
+      "lng": 147.137347
+    },
+    {
       "brand": "Reddy Express",
       "code": "TAS:52",
       "name": "Shell Reddy Express Launceston Bathurst St",
@@ -1083,7 +1100,7 @@
         "U91": 195.9,
         "Diesel": 237.9
       },
-      "updated": "2026-12-17T03:48:19Z",
+      "updated": "2026-12-17T06:39:15Z",
       "lat": -41.8717712,
       "lng": 148.2950255
     },
@@ -1346,12 +1363,12 @@
       "address": "123 Paterson Street, LAUNCESTON TAS 7250",
       "state": "TAS",
       "prices": {
-        "Diesel": 241.9,
-        "U95": 211.9,
-        "U98": 220.9,
-        "U91": 197.9
+        "Diesel": 235.9,
+        "U95": 203.9,
+        "U98": 212.9,
+        "U91": 189.9
       },
-      "updated": "2026-12-16T19:00:28Z",
+      "updated": "2026-12-17T06:10:10Z",
       "lat": -41.4401675,
       "lng": 147.1317211
     },
@@ -1507,12 +1524,12 @@
       "address": "2 Rosny Hill Road, BELLERIVE  TAS 7018",
       "state": "TAS",
       "prices": {
-        "Diesel": 239.5,
+        "Diesel": 237.5,
         "U95": 206.5,
         "U98": 215.5,
         "U91": 192.5
       },
-      "updated": "2026-12-16T18:55:10Z",
+      "updated": "2026-12-17T05:15:10Z",
       "lat": -42.8683231,
       "lng": 147.3712637
     },
@@ -1588,13 +1605,13 @@
       "address": "21 Wellington, LONGFORD TAS 7301",
       "state": "TAS",
       "prices": {
-        "E10": 192.9,
+        "E10": 193.9,
         "U95": 217.9,
         "U98": 226.9,
         "Premium Diesel": 248.9,
         "U91": 203.9
       },
-      "updated": "2026-12-16T20:55:55Z",
+      "updated": "2026-12-17T06:51:54Z",
       "lat": -41.589316,
       "lng": 147.120673
     },
@@ -1742,14 +1759,14 @@
       "address": "32-36 Invermay Road, Invermay TAS 7248",
       "state": "TAS",
       "prices": {
-        "E10": 196.9,
+        "E10": 197.9,
         "U95": 216.9,
         "U98": 225.9,
         "Premium Diesel": 244.9,
         "U91": 203.9,
         "Diesel": 241.9
       },
-      "updated": "2026-12-15T07:18:13Z",
+      "updated": "2026-12-17T08:09:13Z",
       "lat": -41.42217,
       "lng": 147.13632
     },
@@ -1777,13 +1794,13 @@
       "address": "98 Main Street, Penguin TAS 7315",
       "state": "TAS",
       "prices": {
-        "E10": 188.9,
+        "E10": 190.9,
         "U98": 223.9,
         "Premium Diesel": 242.9,
         "U91": 201.9,
         "U95": 214.9
       },
-      "updated": "2026-12-16T19:12:13Z",
+      "updated": "2026-12-17T06:21:14Z",
       "lat": -41.115095,
       "lng": 146.07483
     },
@@ -1955,7 +1972,7 @@
         "U91": 205.9,
         "U95": 228.9
       },
-      "updated": "2026-12-14T19:18:12Z",
+      "updated": "2026-12-17T07:27:12Z",
       "lat": -42.8895283,
       "lng": 147.3306035
     },
@@ -2344,7 +2361,7 @@
       "address": "Cnr Montagu & Burnett Streets, New Norfolk TAS 7140",
       "state": "TAS",
       "prices": {
-        "E10": 201.9,
+        "E10": 198.9,
         "U98": 231.9,
         "Premium Diesel": 257.9,
         "U91": 205.9,
@@ -2352,7 +2369,7 @@
         "EV": 50,
         "U95": 221.9
       },
-      "updated": "2026-12-17T02:39:13Z",
+      "updated": "2026-12-17T04:39:14Z",
       "lat": -42.779245,
       "lng": 147.06143
     },
@@ -2401,14 +2418,14 @@
       "address": "86-96 Wellington Street, Launceston TAS 7250",
       "state": "TAS",
       "prices": {
-        "E10": 191.9,
+        "E10": 194.9,
         "LPG": 112.9,
         "U95": 219.9,
         "U98": 229.9,
         "Premium Diesel": 263.9,
         "U91": 205.9
       },
-      "updated": "2026-12-17T00:18:13Z",
+      "updated": "2026-12-17T05:12:13Z",
       "lat": -41.443077,
       "lng": 147.138069
     },
@@ -2527,9 +2544,9 @@
         "U98": 222.9,
         "Premium Diesel": 260.9,
         "U91": 199.9,
-        "Diesel": 249.9
+        "Diesel": 245.9
       },
-      "updated": "2026-12-16T21:45:21Z",
+      "updated": "2026-12-17T07:12:37Z",
       "lat": -41.5786152,
       "lng": 148.1878919
     },
@@ -2783,15 +2800,15 @@
       "address": "24 Joyce Street, Burnie TAS 7320",
       "state": "TAS",
       "prices": {
-        "E10": 199.9,
+        "E10": 199.7,
         "LPG": 115.9,
-        "U98": 227.9,
-        "Premium Diesel": 235.9,
+        "U98": 221.7,
+        "Premium Diesel": 235.7,
         "U91": 209.9,
         "Diesel": 249.9,
         "U95": 225.9
       },
-      "updated": "2026-12-17T03:48:19Z",
+      "updated": "2026-12-17T07:54:14Z",
       "lat": -41.0625045,
       "lng": 145.896431
     },
@@ -2820,15 +2837,15 @@
       "address": "26-28 Foster Street, Railton TAS 7305",
       "state": "TAS",
       "prices": {
-        "E10": 199.9,
+        "E10": 198.9,
         "LPG": 117.9,
         "U95": 216.9,
-        "U98": 227.9,
+        "U98": 226.9,
         "Premium Diesel": 251.9,
         "U91": 199.9,
         "Diesel": 246.9
       },
-      "updated": "2026-12-17T01:45:22Z",
+      "updated": "2026-12-17T07:42:15Z",
       "lat": -41.3463891,
       "lng": 146.4216822
     },
@@ -2904,14 +2921,14 @@
       "address": "2233 Arthur Highway, Copping TAS 7174",
       "state": "TAS",
       "prices": {
-        "E10": 190.9,
+        "E10": 189.9,
         "U95": 218.9,
-        "U98": 218.9,
+        "U98": 217.9,
         "Premium Diesel": 248.9,
         "U91": 199.9,
         "Diesel": 241.9
       },
-      "updated": "2026-12-16T23:12:14Z",
+      "updated": "2026-12-17T05:36:14Z",
       "lat": -42.8194331,
       "lng": 147.8015479
     },
@@ -3130,13 +3147,13 @@
       "address": "40 Arthurs Lake RD, Arthurs Lake TAS 7030",
       "state": "TAS",
       "prices": {
-        "Diesel": 247,
+        "Diesel": 239,
         "E10": 189.9,
         "U95": 209.4,
         "U98": 240,
-        "U91": 203
+        "U91": 209
       },
-      "updated": "2026-12-14T23:15:29Z",
+      "updated": "2026-12-17T04:50:23Z",
       "lat": -42.0013232,
       "lng": 146.8546105
     },
@@ -3184,13 +3201,13 @@
       "state": "TAS",
       "prices": {
         "Diesel": 249.9,
-        "E10": 199.9,
+        "E10": 198.9,
         "U95": 219.9,
-        "U98": 225.9,
+        "U98": 224.9,
         "Premium Diesel": 252.9,
         "U91": 199.9
       },
-      "updated": "2026-12-15T19:35:39Z",
+      "updated": "2026-12-17T04:51:53Z",
       "lat": -41.1758428,
       "lng": 146.3737014
     },
@@ -3221,12 +3238,12 @@
       "prices": {
         "E10": 191.9,
         "U98": 218.9,
-        "Premium Diesel": 248.9,
+        "Premium Diesel": 247.9,
         "U91": 226,
         "Diesel": 278,
         "U95": 245
       },
-      "updated": "2026-12-17T03:37:40Z",
+      "updated": "2026-12-17T06:37:38Z",
       "lat": -41.5814871,
       "lng": 145.9372599846
     },
@@ -3287,11 +3304,11 @@
       "prices": {
         "U95": 206.9,
         "U98": 224.9,
-        "Premium Diesel": 241.9,
+        "Premium Diesel": 242.9,
         "U91": 193.9,
         "Diesel": 237.9
       },
-      "updated": "2026-12-17T00:41:45Z",
+      "updated": "2026-12-17T05:08:11Z",
       "lat": -42.8312934,
       "lng": 147.4859474
     },
@@ -3443,7 +3460,7 @@
         "Premium Diesel": 246.9,
         "Diesel": 247.9
       },
-      "updated": "2026-12-16T19:35:36Z",
+      "updated": "2026-12-17T06:51:53Z",
       "lat": -42.50939,
       "lng": 147.91569
     },
@@ -3665,7 +3682,7 @@
         "Premium Diesel": 240.9,
         "U91": 199.9
       },
-      "updated": "2026-12-17T02:35:02Z",
+      "updated": "2026-12-17T05:08:12Z",
       "lat": -42.9158135,
       "lng": 147.4863145
     },
@@ -3729,7 +3746,7 @@
         "U91": 239.9,
         "U95": 249.9
       },
-      "updated": "2026-12-15T00:52:46Z",
+      "updated": "2026-12-17T07:48:52Z",
       "lat": -43.36110655,
       "lng": 147.32818609
     },
@@ -4042,10 +4059,10 @@
         "U98": 215.5,
         "Premium Diesel": 249.9,
         "U91": 192.5,
-        "Diesel": 239.5,
+        "Diesel": 237.5,
         "U95": 206.5
       },
-      "updated": "2026-12-17T01:33:11Z",
+      "updated": "2026-12-17T05:50:05Z",
       "lat": -42.87603089,
       "lng": 147.38842318
     },
@@ -4781,7 +4798,7 @@
         "U91": 196.9,
         "U95": 210.9
       },
-      "updated": "2026-12-16T11:12:41Z",
+      "updated": "2026-12-17T04:45:31Z",
       "lat": -42.78041,
       "lng": 147.0621907
     },
@@ -4828,13 +4845,13 @@
       "address": "9 Commerce DR, Howrah TAS 7018",
       "state": "TAS",
       "prices": {
-        "Diesel": 239.5,
-        "U95": 209.5,
-        "U98": 216.5,
-        "Premium Diesel": 242.5,
+        "Diesel": 237.5,
+        "U95": 206.5,
+        "U98": 215.5,
+        "Premium Diesel": 239.5,
         "U91": 192.5
       },
-      "updated": "2026-12-16T06:28:02Z",
+      "updated": "2026-12-17T04:55:10Z",
       "lat": -42.88800579,
       "lng": 147.42619415
     },
@@ -4913,13 +4930,13 @@
       "address": "1 Lewis Av, Seven Mile Beach TAS 7170",
       "state": "TAS",
       "prices": {
-        "U98": 229.9,
-        "Premium Diesel": 259.9,
+        "U98": 224.9,
+        "Premium Diesel": 249.9,
         "U91": 193.9,
         "Diesel": 239.9,
         "U95": 207.9
       },
-      "updated": "2026-12-12T20:27:29Z",
+      "updated": "2026-12-17T05:48:22Z",
       "lat": -42.8612962,
       "lng": 147.50534
     },

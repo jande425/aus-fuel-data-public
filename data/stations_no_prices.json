@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-17T02:40:04Z",
+  "fetched_at": "2026-12-17T04:25:08Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1276,
+  "station_count": 1275,
   "by_state": {
     "ACT": 16,
     "NSW": 1173,
     "NT": 6,
-    "QLD": 32,
+    "QLD": 31,
     "SA": 19,
     "VIC": 30
   },
@@ -17,14 +17,14 @@
     "Independent EV": 100,
     "Reddy Express": 77,
     "Chargefox": 71,
-    "7-Eleven": 68,
+    "7-Eleven": 69,
     "Independent": 64,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
     "Shell": 16,
-    "Ampol": 15,
+    "Ampol": 14,
     "Caltex": 13,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
@@ -32,27 +32,26 @@
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
-    "EG Ampol": 6,
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
+    "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
+    "Ampol Foodary": 3,
     "U-Go": 3,
     "Shell Express": 3,
     "Solo": 3,
-    "Ampol Foodary": 2,
+    "Metro Petroleum": 3,
     "IOR": 2,
     "Puma Energy": 2,
     "Pacific Fuel Solutions": 2,
-    "Metro Petroleum": 2,
     "Westside": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
     "Arko Energy": 1,
-    "Texan Petroleum": 1,
-    "Jamo Central": 1
+    "Texan Petroleum": 1
   },
   "stations": [
     {
@@ -2333,6 +2332,15 @@
       "lng": 151.232031
     },
     {
+      "brand": "Ampol Foodary",
+      "code": "NSW:925",
+      "name": "Ampol Foodary Yass",
+      "address": "1715 Yass Valley Way, Yass NSW 2582",
+      "state": "NSW",
+      "lat": -34.806963,
+      "lng": 148.88252
+    },
+    {
       "brand": "Ampol",
       "code": "NSW:20051",
       "name": "Ampol Guyra",
@@ -4410,15 +4418,6 @@
       "state": "NSW",
       "lat": -28.640009,
       "lng": 153.603377
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:647",
-      "name": "EG Ampol Fairfield Heights",
-      "address": "163 the Boulevarde, Fairfield Heights NSW 2165",
-      "state": "NSW",
-      "lat": -33.866499,
-      "lng": 150.937792
     },
     {
       "brand": "EG Ampol",
@@ -10811,6 +10810,22 @@
       "lng": 134.528786
     },
     {
+      "brand": "7-Eleven",
+      "code": "QLD:61402239",
+      "name": "7-Eleven Warana",
+      "address": "Nicklin Way, QLD 4575",
+      "state": "QLD",
+      "lat": -26.719265,
+      "lng": 153.129077,
+      "unavailable_fuels": [
+        "E10",
+        "LPG",
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -10821,22 +10836,6 @@
       "unavailable_fuels": [
         "Diesel",
         "Premium Diesel"
-      ]
-    },
-    {
-      "brand": "Ampol",
-      "code": "QLD:61401134",
-      "name": "Ampol Foodary Camp Hill",
-      "address": "424 Old Cleveland Rd & Bennetts Rd, QLD 4152",
-      "state": "QLD",
-      "lat": -27.491978,
-      "lng": 153.064833,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
       ]
     },
     {
@@ -10905,21 +10904,6 @@
       "state": "QLD",
       "lat": -24.865276497096275,
       "lng": 151.1198653325062
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "QLD:61402210",
-      "name": "EG Ampol Mango Hill",
-      "address": "Anzac Avenue, QLD 4509",
-      "state": "QLD",
-      "lat": -27.223195,
-      "lng": 153.037501,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
     },
     {
       "brand": "Independent",
@@ -11579,19 +11563,6 @@
       ]
     },
     {
-      "brand": "Jamo Central",
-      "code": "VIC:ggZk2pgE1tUOBbc6zf70DN0SoCETslnm7sUpm12bbuc=",
-      "name": "Jamo Central",
-      "address": "9 Perkins Street, JAMIESON, 3723",
-      "state": "VIC",
-      "lat": -37.30149807,
-      "lng": 146.1371324,
-      "unavailable_fuels": [
-        "Diesel",
-        "U98"
-      ]
-    },
-    {
       "brand": "Liberty",
       "code": "VIC:q0ZDVB2DzQfwVyp7ktR+dDrSAKuqCQtqwmcwqq5OheQ=",
       "name": "LIberty Stanhope",
@@ -11603,6 +11574,21 @@
         "Diesel",
         "E10",
         "U91"
+      ]
+    },
+    {
+      "brand": "Metro Petroleum",
+      "code": "VIC:x555sS/5NOB7bSQQaZP/d7Q7+n47Up7lksv4lfbYXLE=",
+      "name": "Metro Petroleum Chelsea",
+      "address": "469 Nepean Highway, CHELSEA, 3196",
+      "state": "VIC",
+      "lat": -38.05649197,
+      "lng": 145.11753314,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {

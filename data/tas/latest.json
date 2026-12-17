@@ -2,7 +2,7 @@
   "source": "TAS_FuelData",
   "version": 2,
   "state": "TAS",
-  "fetched_at": "2026-12-17T02:40:04Z",
+  "fetched_at": "2026-12-17T04:25:08Z",
   "station_count": 297,
   "fuel_types": [
     "E10",
@@ -995,10 +995,10 @@
         "E10": 205.9,
         "U95": 223.4,
         "U98": 229.9,
-        "Premium Diesel": 244.9,
+        "Premium Diesel": 242.9,
         "U91": 207.9
       },
-      "updated": "2026-12-14T19:05:48Z",
+      "updated": "2026-12-17T03:21:03Z",
       "lat": -40.857061,
       "lng": 145.135905
     },
@@ -1083,7 +1083,7 @@
         "U91": 195.9,
         "Diesel": 237.9
       },
-      "updated": "2026-12-16T12:15:18Z",
+      "updated": "2026-12-17T03:48:19Z",
       "lat": -41.8717712,
       "lng": 148.2950255
     },
@@ -1913,14 +1913,14 @@
       "address": "525 Gordon River Road, BUSHY PARK TAS 7140",
       "state": "TAS",
       "prices": {
-        "E10": 191.9,
+        "E10": 192.9,
         "U95": 220.9,
-        "U98": 219.9,
+        "U98": 220.9,
         "Premium Diesel": 243.5,
         "U91": 206.9,
         "Diesel": 250.9
       },
-      "updated": "2026-12-16T19:15:21Z",
+      "updated": "2026-12-17T03:48:19Z",
       "lat": -42.7060981,
       "lng": 146.891887
     },
@@ -1937,7 +1937,7 @@
         "U91": 199.9,
         "Diesel": 237.9
       },
-      "updated": "2026-12-16T19:15:21Z",
+      "updated": "2026-12-17T03:48:19Z",
       "lat": -42.7613419,
       "lng": 147.2396487
     },
@@ -2503,15 +2503,15 @@
       "address": "5 Station Road, Dover TAS 7117",
       "state": "TAS",
       "prices": {
-        "E10": 189.7,
+        "E10": 189.9,
         "LPG": 121.9,
         "U95": 249.9,
-        "U98": 217.7,
+        "U98": 217.9,
         "Premium Diesel": 237.9,
         "U91": 226.9,
         "Diesel": 268.9
       },
-      "updated": "2026-12-17T00:18:13Z",
+      "updated": "2026-12-17T03:51:14Z",
       "lat": -43.3120185,
       "lng": 147.0167088
     },
@@ -2540,14 +2540,14 @@
       "address": "60 Carlton Beach Road , Dodges Ferry TAS 7173",
       "state": "TAS",
       "prices": {
-        "E10": 189.9,
+        "E10": 202.9,
         "U95": 215,
-        "U98": 217.9,
+        "U98": 230.9,
         "Premium Diesel": 254.9,
         "U91": 200,
         "Diesel": 240
       },
-      "updated": "2026-12-16T20:24:14Z",
+      "updated": "2026-12-17T03:21:11Z",
       "lat": -42.8581297,
       "lng": 147.616764
     },
@@ -2628,13 +2628,13 @@
       "state": "TAS",
       "prices": {
         "E10": 198.9,
-        "U95": 211.9,
-        "U98": 224.9,
+        "U95": 217.9,
+        "U98": 223.9,
         "Premium Diesel": 255.9,
         "U91": 194.9,
         "Diesel": 237.9
       },
-      "updated": "2026-12-16T19:15:21Z",
+      "updated": "2026-12-17T03:48:19Z",
       "lat": -42.8155514,
       "lng": 147.2561693
     },
@@ -2785,13 +2785,13 @@
       "prices": {
         "E10": 199.9,
         "LPG": 115.9,
-        "U98": 221.9,
+        "U98": 227.9,
         "Premium Diesel": 235.9,
         "U91": 209.9,
         "Diesel": 249.9,
         "U95": 225.9
       },
-      "updated": "2026-12-16T21:06:15Z",
+      "updated": "2026-12-17T03:48:19Z",
       "lat": -41.0625045,
       "lng": 145.896431
     },
@@ -2871,13 +2871,13 @@
       "address": "295 Hobart Road, Youngtown TAS 7249",
       "state": "TAS",
       "prices": {
-        "E10": 182.9,
+        "E10": 188.9,
         "U98": 232.9,
         "Premium Diesel": 249.9,
         "U91": 202.9,
         "U95": 222.9
       },
-      "updated": "2026-12-16T22:12:22Z",
+      "updated": "2026-12-17T03:33:17Z",
       "lat": -41.4796874,
       "lng": 147.167044173
     },
@@ -2941,9 +2941,11 @@
       "address": "3096 Marlborough RD, Miena TAS 7030",
       "state": "TAS",
       "prices": {
-        "U98": 246
+        "Diesel": 251,
+        "U98": 240,
+        "U91": 217
       },
-      "updated": "2026-11-24T03:47:07Z",
+      "updated": "2026-12-17T02:50:51Z",
       "lat": -41.9808252,
       "lng": 146.6762884
     },
@@ -3023,13 +3025,13 @@
       "address": "23 Elizabeth ST, Bracknell TAS 7302",
       "state": "TAS",
       "prices": {
-        "E10": 202.9,
+        "E10": 196.9,
         "U98": 245.9,
         "Premium Diesel": 251.9,
         "U91": 205.9,
         "Diesel": 249.9
       },
-      "updated": "2026-12-16T19:09:14Z",
+      "updated": "2026-12-17T03:21:11Z",
       "lat": -41.6493151,
       "lng": 146.9390448
     },
@@ -3217,14 +3219,14 @@
       "address": "4057 Cradle Mountain RD, Cradle Mountain TAS 7306",
       "state": "TAS",
       "prices": {
-        "E10": 193.9,
-        "U98": 220.9,
+        "E10": 191.9,
+        "U98": 218.9,
         "Premium Diesel": 248.9,
         "U91": 226,
         "Diesel": 278,
         "U95": 245
       },
-      "updated": "2026-12-17T00:12:15Z",
+      "updated": "2026-12-17T03:37:40Z",
       "lat": -41.5814871,
       "lng": 145.9372599846
     },
@@ -4517,14 +4519,14 @@
       "address": "1 Netherby RD, Currie TAS 7256",
       "state": "TAS",
       "prices": {
-        "E10": 199.9,
-        "U95": 218.9,
-        "U98": 227.9,
+        "E10": 194.9,
+        "U95": 213.9,
+        "U98": 222.9,
         "Premium Diesel": 254.9,
         "U91": 275,
         "Diesel": 334
       },
-      "updated": "2026-12-11T22:49:39Z",
+      "updated": "2026-12-17T03:21:11Z",
       "lat": -39.93244349,
       "lng": 143.85157388
     },
@@ -4629,13 +4631,13 @@
       "address": "South Riana Post Office 1705 Pine RD, South Riana TAS 7316",
       "state": "TAS",
       "prices": {
-        "Diesel": 257,
+        "Diesel": 249,
         "E10": 197.9,
         "U98": 224.9,
         "Premium Diesel": 245.4,
         "U91": 216
       },
-      "updated": "2026-12-16T19:30:25Z",
+      "updated": "2026-12-17T03:06:44Z",
       "lat": -41.2351431,
       "lng": 145.97762135
     },

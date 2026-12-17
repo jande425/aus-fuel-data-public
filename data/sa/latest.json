@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-17T08:21:46Z",
+  "fetched_at": "2026-12-17T11:10:04Z",
   "station_count": 707,
   "fuel_types": [
     "E10",
@@ -180,12 +180,12 @@
       "address": "351 Prospect Rd, SA 5084",
       "state": "SA",
       "prices": {
-        "U91": 177.9,
-        "U95": 189.9,
-        "U98": 199.9,
-        "Premium Diesel": 219.9
+        "U91": 167.9,
+        "U95": 179.9,
+        "U98": 189.9,
+        "Premium Diesel": 209.9
       },
-      "updated": "2026-12-16T22:21:12Z",
+      "updated": "2026-12-17T09:48:18Z",
       "lat": -34.86355166281097,
       "lng": 138.59275236441806
     },
@@ -4486,9 +4486,9 @@
         "U91": 196.9,
         "U95": 210.9,
         "U98": 218.9,
-        "Premium Diesel": 254.9
+        "Premium Diesel": 249.9
       },
-      "updated": "2026-12-16T03:43:30Z",
+      "updated": "2026-12-17T09:34:45Z",
       "lat": -35.123687,
       "lng": 139.264115
     },
@@ -4776,14 +4776,16 @@
       "address": "575 North East Road, SA 5086",
       "state": "SA",
       "prices": {
-        "U91": 179.5,
         "U95": 191.5,
         "U98": 201.5,
         "Premium Diesel": 217.5
       },
       "updated": "2026-12-17T04:08:03Z",
       "lat": -34.85602364792724,
-      "lng": 138.6544745042992
+      "lng": 138.6544745042992,
+      "unavailable_fuels": [
+        "U91"
+      ]
     },
     {
       "brand": "Caltex",
@@ -5770,13 +5772,13 @@
       "address": "17 Scott St, SA 5231",
       "state": "SA",
       "prices": {
-        "U91": 179.9,
+        "U91": 189.9,
         "LPG": 121.9,
         "U95": 204.9,
         "U98": 212.9,
-        "Premium Diesel": 239.9
+        "Premium Diesel": 245.9
       },
-      "updated": "2026-12-16T22:53:16Z",
+      "updated": "2026-12-17T10:18:31Z",
       "lat": -34.781789,
       "lng": 138.852242
     },

@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-17T08:21:46Z",
+  "fetched_at": "2026-12-17T11:10:04Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1274,
+  "station_count": 1275,
   "by_state": {
     "ACT": 16,
     "NSW": 1172,
     "NT": 6,
     "QLD": 31,
     "SA": 19,
-    "VIC": 30
+    "VIC": 31
   },
   "by_brand": {
     "Exploren": 236,
@@ -23,7 +23,7 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 16,
+    "Shell": 17,
     "Ampol": 14,
     "Caltex": 13,
     "Solar Hub Charge": 11,
@@ -11720,6 +11720,21 @@
         "Diesel",
         "U91",
         "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Shell",
+      "code": "VIC:ZSVABlVmlN+X+5wJNujfLxtUC8V8p3kHy86OZnBWmlc=",
+      "name": "Shell Rutherglen",
+      "address": "67-69 Main Street, Rutherglen, 3685",
+      "state": "VIC",
+      "lat": -36.05510903,
+      "lng": 146.46210509,
+      "unavailable_fuels": [
+        "Diesel",
+        "LPG",
+        "U91",
         "U98"
       ]
     },

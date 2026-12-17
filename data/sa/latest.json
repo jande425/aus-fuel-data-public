@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-17T21:11:02Z",
+  "fetched_at": "2026-12-17T22:29:39Z",
   "station_count": 707,
   "fuel_types": [
     "E10",
@@ -328,12 +328,12 @@
       "address": "76-80 Hampstead Road (Cnr Ian Street), SA 5083",
       "state": "SA",
       "prices": {
-        "U91": 182.6,
-        "U95": 199.9,
-        "U98": 204.1,
+        "U91": 181.1,
+        "U95": 194.9,
+        "U98": 201.1,
         "Premium Diesel": 232.9
       },
-      "updated": "2026-12-17T20:52:08Z",
+      "updated": "2026-12-17T21:47:11Z",
       "lat": -34.876228,
       "lng": 138.619101
     },
@@ -751,12 +751,12 @@
       "address": "1003 North East Rd & Montague Rd, SA 5092",
       "state": "SA",
       "prices": {
-        "U91": 182.9,
+        "U91": 181.9,
         "U95": 200.4,
         "U98": 204.9,
         "Premium Diesel": 236.4
       },
-      "updated": "2026-12-17T03:42:11Z",
+      "updated": "2026-12-17T21:47:11Z",
       "lat": -34.828314,
       "lng": 138.692099
     },
@@ -3106,11 +3106,11 @@
       "prices": {
         "U91": 183.1,
         "Diesel": 234.5,
-        "U95": 203.1,
-        "U98": 207.4,
+        "U95": 202.1,
+        "U98": 206.4,
         "Premium Diesel": 239.5
       },
-      "updated": "2026-12-14T21:42:11Z",
+      "updated": "2026-12-17T21:47:11Z",
       "lat": -35.180373,
       "lng": 138.483225
     },
@@ -3809,10 +3809,10 @@
       "state": "SA",
       "prices": {
         "U91": 196.9,
-        "Diesel": 254.9,
+        "Diesel": 249.9,
         "U98": 218.9
       },
-      "updated": "2026-12-16T22:15:33Z",
+      "updated": "2026-12-17T21:58:15Z",
       "lat": -35.111942,
       "lng": 139.286078
     },
@@ -5394,13 +5394,13 @@
       "address": "20 Hindmarsh Rd, SA 5211",
       "state": "SA",
       "prices": {
-        "U91": 182.9,
-        "Diesel": 254.9,
-        "U98": 207.9,
-        "E10": 180.9,
-        "Premium Diesel": 256.9
+        "U91": 181.9,
+        "Diesel": 252.9,
+        "U98": 206.9,
+        "E10": 179.9,
+        "Premium Diesel": 254.9
       },
-      "updated": "2026-12-17T06:08:21Z",
+      "updated": "2026-12-17T21:11:48Z",
       "lat": -35.53867770525654,
       "lng": 138.6382512711639
     },
@@ -5584,9 +5584,9 @@
       "address": "2 Griffiths Ct & Childs Rd, SA 5250",
       "state": "SA",
       "prices": {
-        "Diesel": 245.9
+        "Diesel": 239.9
       },
-      "updated": "2026-12-14T21:30:30Z",
+      "updated": "2026-12-17T22:05:52Z",
       "lat": -35.055155,
       "lng": 138.859954
     },
@@ -5597,9 +5597,9 @@
       "address": "34 Milnes Road, SA 5255",
       "state": "SA",
       "prices": {
-        "Diesel": 235.9
+        "Diesel": 232.9
       },
-      "updated": "2026-12-08T21:57:13Z",
+      "updated": "2026-12-17T21:50:12Z",
       "lat": -35.268489,
       "lng": 138.894815
     },
@@ -5999,10 +5999,10 @@
       "state": "SA",
       "prices": {
         "U91": 213.9,
-        "Diesel": 249.9,
+        "Diesel": 243.9,
         "U98": 244.9
       },
-      "updated": "2026-12-02T22:55:27Z",
+      "updated": "2026-12-17T21:57:46Z",
       "lat": -33.053172,
       "lng": 135.464476
     },
@@ -7914,9 +7914,9 @@
       "prices": {
         "U91": 176.7,
         "U98": 196.7,
-        "Premium Diesel": 218.7
+        "Premium Diesel": 216.7
       },
-      "updated": "2026-12-07T22:17:08Z",
+      "updated": "2026-12-17T21:28:37Z",
       "lat": -34.8639728811947,
       "lng": 138.58272886725658
     },
@@ -8050,9 +8050,9 @@
       "address": "2 Trade Ct, Hindmarsh Valley SA 5211, Australia, SA 5211",
       "state": "SA",
       "prices": {
-        "Premium Diesel": 256.9
+        "Premium Diesel": 254.9
       },
-      "updated": "2026-12-16T22:03:17Z",
+      "updated": "2026-12-17T21:50:12Z",
       "lat": -35.52295845098429,
       "lng": 138.648698
     },
@@ -8414,12 +8414,12 @@
       "state": "SA",
       "prices": {
         "U91": 189.9,
-        "Diesel": 245.9,
+        "Diesel": 244.9,
         "U95": 203.9,
         "U98": 209.9,
-        "Premium Diesel": 246.4
+        "Premium Diesel": 245.4
       },
-      "updated": "2026-12-17T05:32:11Z",
+      "updated": "2026-12-17T21:47:12Z",
       "lat": -34.457321,
       "lng": 139.003159
     },
@@ -8526,12 +8526,12 @@
       "address": "596-600 North East Road, SA 5088",
       "state": "SA",
       "prices": {
-        "U91": 181.0,
+        "U91": 180.8,
         "U95": 192.0,
-        "U98": 201.0,
+        "U98": 200.8,
         "Premium Diesel": 232.9
       },
-      "updated": "2026-12-17T05:32:11Z",
+      "updated": "2026-12-17T21:47:12Z",
       "lat": -34.854245,
       "lng": 138.662346
     },
@@ -8877,12 +8877,12 @@
       "state": "SA",
       "prices": {
         "U91": 191.9,
-        "Diesel": 235.9,
+        "Diesel": 232.9,
         "U95": 209.9,
         "U98": 218.9,
-        "Premium Diesel": 237.9
+        "Premium Diesel": 234.9
       },
-      "updated": "2026-12-17T13:09:06Z",
+      "updated": "2026-12-17T21:37:48Z",
       "lat": -35.258659,
       "lng": 138.896455
     },
@@ -9607,10 +9607,10 @@
       "address": "4 Gill Street, SA 5604",
       "state": "SA",
       "prices": {
-        "U91": 204.0,
-        "Diesel": 246.0
+        "U91": 207.0,
+        "Diesel": 242.0
       },
-      "updated": "2026-12-09T03:05:08Z",
+      "updated": "2026-12-17T21:43:13Z",
       "lat": -34.117667,
       "lng": 136.347566
     },
@@ -10706,9 +10706,9 @@
       "address": "230 Angaston Rd, SA 5355",
       "state": "SA",
       "prices": {
-        "Diesel": 249.9
+        "Diesel": 246.9
       },
-      "updated": "2026-12-06T21:19:12Z",
+      "updated": "2026-12-17T21:50:12Z",
       "lat": -34.48850668258196,
       "lng": 139.01230108102035
     },
@@ -10735,10 +10735,10 @@
       "address": "28 Bridge Rd, SA 5255",
       "state": "SA",
       "prices": {
-        "U91": 195.9,
-        "Diesel": 241.9
+        "U91": 199.9,
+        "Diesel": 238.9
       },
-      "updated": "2026-12-10T06:09:15Z",
+      "updated": "2026-12-17T22:15:31Z",
       "lat": -35.29574261464509,
       "lng": 139.02897218956542
     },

@@ -2,8 +2,8 @@
   "source": "QLD_FuelData",
   "version": 2,
   "state": "QLD",
-  "fetched_at": "2026-12-17T12:15:32Z",
-  "station_count": 1783,
+  "fetched_at": "2026-12-17T17:11:39Z",
+  "station_count": 1781,
   "fuel_types": [
     "E10",
     "U91",
@@ -65,12 +65,12 @@
       "address": "Pacific Highway, QLD 4209",
       "state": "QLD",
       "prices": {
-        "U91": 200.9,
-        "U98": 226.9,
-        "E10": 198.9,
+        "U91": 199.9,
+        "U98": 225.9,
+        "E10": 197.9,
         "Premium Diesel": 252.9
       },
-      "updated": "2026-12-17T06:57:00Z",
+      "updated": "2026-12-17T15:26:00Z",
       "lat": -27.868671,
       "lng": 153.314236,
       "unavailable_fuels": [
@@ -1053,23 +1053,6 @@
       "lng": 153.194782
     },
     {
-      "brand": "U-Go",
-      "code": "QLD:61401157",
-      "name": "U-Go Birkdale",
-      "address": "118 Birkdale Rd, QLD 4159",
-      "state": "QLD",
-      "prices": {
-        "U91": 181.9,
-        "U95": 196.5,
-        "U98": 204.9,
-        "E10": 177.9,
-        "Premium Diesel": 229.9
-      },
-      "updated": "2026-12-14T21:52:14Z",
-      "lat": -27.494761,
-      "lng": 153.212972
-    },
-    {
       "brand": "BP",
       "code": "QLD:61401159",
       "name": "BP Wellington Point",
@@ -1382,12 +1365,14 @@
         "U91": 183.9,
         "U95": 195.9,
         "U98": 203.9,
-        "E10": 181.9,
-        "Premium Diesel": 224.9
+        "E10": 181.9
       },
-      "updated": "2026-12-17T04:57:11Z",
+      "updated": "2026-12-11T04:47:12Z",
       "lat": -27.696645,
-      "lng": 153.038101
+      "lng": 153.038101,
+      "unavailable_fuels": [
+        "Premium Diesel"
+      ]
     },
     {
       "brand": "BP",
@@ -1631,13 +1616,13 @@
       "address": "2203 Gympie Rd & Adair St, QLD 4036",
       "state": "QLD",
       "prices": {
-        "U91": 195.9,
-        "U95": 212.9,
-        "U98": 221.9,
-        "E10": 193.9,
+        "U91": 197.9,
+        "U95": 214.9,
+        "U98": 223.9,
+        "E10": 195.9,
         "Premium Diesel": 253.9
       },
-      "updated": "2026-12-17T07:28:00Z",
+      "updated": "2026-12-17T15:56:00Z",
       "lat": -27.319376,
       "lng": 153.006967
     },
@@ -1759,14 +1744,14 @@
       "address": "1429 Gympie Rd & Brickfield Rd, QLD 4034",
       "state": "QLD",
       "prices": {
-        "U91": 200.9,
+        "U91": 197.9,
         "LPG": 104.9,
-        "U95": 217.9,
-        "U98": 226.9,
-        "E10": 198.9,
+        "U95": 214.9,
+        "U98": 223.9,
+        "E10": 195.9,
         "Premium Diesel": 249.9
       },
-      "updated": "2026-12-17T06:01:00Z",
+      "updated": "2026-12-17T14:27:00Z",
       "lat": -27.358443,
       "lng": 153.017037
     },
@@ -1940,13 +1925,15 @@
       "address": "644 Webster Rd Cnr Milburn St, QLD 4032",
       "state": "QLD",
       "prices": {
-        "U91": 178.9,
-        "U98": 203.5,
-        "Premium Diesel": 226.5
+        "U98": 203.5
       },
       "updated": "2026-12-15T22:02:16Z",
       "lat": -27.37991815990408,
-      "lng": 153.02246784540367
+      "lng": 153.02246784540367,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91"
+      ]
     },
     {
       "brand": "Freedom Fuels",
@@ -3227,10 +3214,10 @@
       "state": "QLD",
       "prices": {
         "U91": 185.5,
-        "Diesel": 225.9,
+        "Diesel": 235.5,
         "U95": 201.5
       },
-      "updated": "2026-12-17T08:08:57Z",
+      "updated": "2026-12-17T16:03:19Z",
       "lat": -27.621481,
       "lng": 152.789444
     },
@@ -3309,13 +3296,13 @@
       "address": "355 Redbank Plains Rd & Argyle St, QLD 4301",
       "state": "QLD",
       "prices": {
-        "U91": 191.9,
-        "U95": 208.9,
-        "U98": 217.9,
-        "E10": 189.9,
+        "U91": 192.9,
+        "U95": 209.9,
+        "U98": 218.9,
+        "E10": 190.9,
         "Premium Diesel": 249.5
       },
-      "updated": "2026-12-17T03:32:00Z",
+      "updated": "2026-12-17T12:02:00Z",
       "lat": -27.644962,
       "lng": 152.871677
     },
@@ -6905,12 +6892,12 @@
       "address": "202-212 Old Cleveland Road, QLD 4157",
       "state": "QLD",
       "prices": {
-        "U91": 174.9,
-        "U98": 195.2,
-        "E10": 172.9,
-        "Premium Diesel": 219.9
+        "U91": 184.9,
+        "U98": 205.2,
+        "E10": 182.9,
+        "Premium Diesel": 229.9
       },
-      "updated": "2026-12-17T09:58:08Z",
+      "updated": "2026-12-17T12:52:16Z",
       "lat": -27.521129,
       "lng": 153.199215
     },
@@ -8907,9 +8894,9 @@
         "U95": 206.9,
         "U98": 215.9,
         "E10": 187.9,
-        "Premium Diesel": 243.9
+        "Premium Diesel": 241.9
       },
-      "updated": "2026-12-17T09:56:00Z",
+      "updated": "2026-12-17T13:01:00Z",
       "lat": -27.678754,
       "lng": 153.021806
     },
@@ -9247,22 +9234,6 @@
       "lng": 153.380398
     },
     {
-      "brand": "U-Go",
-      "code": "QLD:61402237",
-      "name": "U-Go Alexandra Hills",
-      "address": "68 Cambridge Dr, QLD 4161",
-      "state": "QLD",
-      "prices": {
-        "U91": 181.9,
-        "U95": 197.5,
-        "E10": 177.9,
-        "Premium Diesel": 227.9
-      },
-      "updated": "2026-12-17T12:07:15Z",
-      "lat": -27.52487675636011,
-      "lng": 153.2212787869636
-    },
-    {
       "brand": "IOR",
       "code": "QLD:61402238",
       "name": "IOR Emerald",
@@ -9464,12 +9435,12 @@
       "address": "354 Redbank Plains Rd, QLD 4300",
       "state": "QLD",
       "prices": {
-        "U91": 191.9,
-        "U98": 217.9,
-        "E10": 189.9,
+        "U91": 192.9,
+        "U98": 218.9,
+        "E10": 190.9,
         "Premium Diesel": 249.5
       },
-      "updated": "2026-12-17T03:33:00Z",
+      "updated": "2026-12-17T12:04:00Z",
       "lat": -27.645055,
       "lng": 152.872371
     },
@@ -9982,9 +9953,9 @@
         "U91": 199.9,
         "U98": 225.9,
         "E10": 197.9,
-        "Premium Diesel": 246.9
+        "Premium Diesel": 244.9
       },
-      "updated": "2026-12-16T19:23:00Z",
+      "updated": "2026-12-17T13:00:00Z",
       "lat": -27.563861,
       "lng": 153.039813
     },
@@ -19353,13 +19324,13 @@
       "address": "64 Flinders Parade, QLD 4509",
       "state": "QLD",
       "prices": {
-        "U91": 197.9,
-        "U95": 214.9,
-        "U98": 223.9,
-        "E10": 195.9,
+        "U91": 196.9,
+        "U95": 213.9,
+        "U98": 222.9,
+        "E10": 194.9,
         "Premium Diesel": 248.9
       },
-      "updated": "2026-12-17T06:01:00Z",
+      "updated": "2026-12-17T14:27:00Z",
       "lat": -27.220937,
       "lng": 152.999794
     },
@@ -21193,16 +21164,14 @@
       "address": "560 Olsen Avenue, QLD 4214",
       "state": "QLD",
       "prices": {
+        "U91": 179.5,
         "U98": 201.5,
         "E10": 175.5,
         "Premium Diesel": 236.5
       },
-      "updated": "2026-12-15T19:56:25Z",
+      "updated": "2026-12-17T16:45:46Z",
       "lat": -27.975464,
-      "lng": 153.379177,
-      "unavailable_fuels": [
-        "U91"
-      ]
+      "lng": 153.379177
     },
     {
       "brand": "Pacific Fuel Solutions",
@@ -23017,13 +22986,13 @@
       "address": "12-34 Halpine Drive, QLD 4509",
       "state": "QLD",
       "prices": {
-        "U91": 196.9,
-        "U95": 213.9,
-        "U98": 222.9,
-        "E10": 194.9,
+        "U91": 197.9,
+        "U95": 214.9,
+        "U98": 223.9,
+        "E10": 195.9,
         "Premium Diesel": 247.9
       },
-      "updated": "2026-12-16T23:32:00Z",
+      "updated": "2026-12-17T14:27:00Z",
       "lat": -27.243654,
       "lng": 153.025408
     },
@@ -23833,13 +23802,13 @@
       "address": "103-107 Lower King Street, QLD 4510",
       "state": "QLD",
       "prices": {
-        "U91": 184.9,
-        "U95": 201.9,
-        "U98": 210.9,
-        "E10": 182.9,
+        "U91": 185.9,
+        "U95": 202.9,
+        "U98": 211.9,
+        "E10": 183.9,
         "Premium Diesel": 236.9
       },
-      "updated": "2026-12-17T06:02:00Z",
+      "updated": "2026-12-17T16:56:00Z",
       "lat": -27.086517,
       "lng": 152.965723
     },
@@ -27489,13 +27458,13 @@
       "address": "268 Mount Crosby Rd, QLD 4306",
       "state": "QLD",
       "prices": {
-        "U91": 201.9,
-        "U95": 218.9,
-        "U98": 227.9,
-        "E10": 199.9,
+        "U91": 199.9,
+        "U95": 216.9,
+        "U98": 225.9,
+        "E10": 197.9,
         "Premium Diesel": 259.9
       },
-      "updated": "2026-12-17T03:32:00Z",
+      "updated": "2026-12-17T12:03:00Z",
       "lat": -27.57247896542318,
       "lng": 152.79030419172994
     },

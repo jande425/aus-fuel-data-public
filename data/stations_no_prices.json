@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-17T01:24:12Z",
+  "fetched_at": "2026-12-17T02:40:04Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1274,
+  "station_count": 1276,
   "by_state": {
     "ACT": 16,
-    "NSW": 1172,
+    "NSW": 1173,
     "NT": 6,
-    "QLD": 31,
+    "QLD": 32,
     "SA": 19,
     "VIC": 30
   },
@@ -15,7 +15,7 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 76,
+    "Reddy Express": 77,
     "Chargefox": 71,
     "7-Eleven": 68,
     "Independent": 64,
@@ -41,6 +41,7 @@
     "U-Go": 3,
     "Shell Express": 3,
     "Solo": 3,
+    "Ampol Foodary": 2,
     "IOR": 2,
     "Puma Energy": 2,
     "Pacific Fuel Solutions": 2,
@@ -49,7 +50,6 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Texan Petroleum": 1,
     "Jamo Central": 1
@@ -2324,6 +2324,15 @@
       "lng": 153.06953
     },
     {
+      "brand": "Ampol Foodary",
+      "code": "NSW:2440",
+      "name": "Ampol Foodary Randwick",
+      "address": "2 Alison Rd, RANDWICK NSW 2031",
+      "state": "NSW",
+      "lat": -33.906604,
+      "lng": 151.232031
+    },
+    {
       "brand": "Ampol",
       "code": "NSW:20051",
       "name": "Ampol Guyra",
@@ -4410,15 +4419,6 @@
       "state": "NSW",
       "lat": -33.866499,
       "lng": 150.937792
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:543",
-      "name": "EG Ampol Forster",
-      "address": "16 Breese Parade, Forster NSW 2428",
-      "state": "NSW",
-      "lat": -32.199973,
-      "lng": 152.52235
     },
     {
       "brand": "EG Ampol",
@@ -8481,6 +8481,15 @@
     },
     {
       "brand": "Reddy Express",
+      "code": "NSW:347",
+      "name": "Shell Reddy Express Forster",
+      "address": "2 The Lakes Way, Forster NSW 2428",
+      "state": "NSW",
+      "lat": -32.194513,
+      "lng": 152.514473
+    },
+    {
+      "brand": "Reddy Express",
       "code": "NSW:26",
       "name": "Shell Reddy Express Gilgandra",
       "address": "Portion 101 Newell Highway (Cnr Tooraweenah Road), Gilgandra NSW 2827",
@@ -10896,6 +10905,21 @@
       "state": "QLD",
       "lat": -24.865276497096275,
       "lng": 151.1198653325062
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "QLD:61402210",
+      "name": "EG Ampol Mango Hill",
+      "address": "Anzac Avenue, QLD 4509",
+      "state": "QLD",
+      "lat": -27.223195,
+      "lng": 153.037501,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "Independent",

@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-16T23:43:17Z",
+  "fetched_at": "2026-12-17T01:24:12Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1276,
+  "station_count": 1274,
   "by_state": {
     "ACT": 16,
-    "NSW": 1171,
-    "NT": 7,
-    "QLD": 32,
-    "SA": 21,
-    "VIC": 29
+    "NSW": 1172,
+    "NT": 6,
+    "QLD": 31,
+    "SA": 19,
+    "VIC": 30
   },
   "by_brand": {
     "Exploren": 236,
@@ -17,31 +17,30 @@
     "Independent EV": 100,
     "Reddy Express": 76,
     "Chargefox": 71,
-    "7-Eleven": 67,
+    "7-Eleven": 68,
     "Independent": 64,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Shell": 17,
+    "Shell": 16,
     "Ampol": 15,
     "Caltex": 13,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
     "EVUp": 9,
-    "Mobil": 9,
+    "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
-    "EG Ampol": 5,
+    "EG Ampol": 6,
     "Pearl Energy": 5,
-    "U-Go": 4,
+    "Budget": 4,
     "Everty": 4,
     "Liberty": 4,
     "Speedway": 4,
+    "U-Go": 3,
     "Shell Express": 3,
-    "Budget": 3,
     "Solo": 3,
-    "Ampol Foodary": 2,
     "IOR": 2,
     "Puma Energy": 2,
     "Pacific Fuel Solutions": 2,
@@ -50,10 +49,10 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "Astron": 1,
+    "Ampol Foodary": 1,
     "Arko Energy": 1,
-    "On the Run": 1,
-    "Jamo Central": 1,
-    "Texan Petroleum": 1
+    "Texan Petroleum": 1,
+    "Jamo Central": 1
   },
   "stations": [
     {
@@ -2325,15 +2324,6 @@
       "lng": 153.06953
     },
     {
-      "brand": "Ampol Foodary",
-      "code": "NSW:17973",
-      "name": "Ampol Foodary Wingham",
-      "address": "Cnr Isabella Street and Primrose Street, WINGHAM NSW 2429",
-      "state": "NSW",
-      "lat": -31.868026,
-      "lng": 152.371492
-    },
-    {
       "brand": "Ampol",
       "code": "NSW:20051",
       "name": "Ampol Guyra",
@@ -4411,6 +4401,15 @@
       "state": "NSW",
       "lat": -28.640009,
       "lng": 153.603377
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:647",
+      "name": "EG Ampol Fairfield Heights",
+      "address": "163 the Boulevarde, Fairfield Heights NSW 2165",
+      "state": "NSW",
+      "lat": -33.866499,
+      "lng": 150.937792
     },
     {
       "brand": "EG Ampol",
@@ -9507,6 +9506,15 @@
       "lng": 153.607668
     },
     {
+      "brand": "Budget",
+      "code": "NSW:2326",
+      "name": "Sussex Inlet Service Station",
+      "address": "1 Jacobs DR, Sussex Inlet NSW 2540",
+      "state": "NSW",
+      "lat": -35.158315,
+      "lng": 150.584045
+    },
+    {
       "brand": "Exploren",
       "code": "NSW:20479",
       "name": "Sycamore Street Carpark",
@@ -10785,15 +10793,6 @@
       "lng": 133.067712
     },
     {
-      "brand": "Shell",
-      "code": "NT:08280241",
-      "name": "Otr Berrimah",
-      "address": "1 Hereford Court, Berrimah, 0828, NT",
-      "state": "NT",
-      "lat": -12.438898,
-      "lng": 130.934289
-    },
-    {
       "brand": "Independent",
       "code": "NT:08200181",
       "name": "Roper Bar ",
@@ -11131,21 +11130,6 @@
       "lng": 143.549026
     },
     {
-      "brand": "U-Go",
-      "code": "QLD:61401411",
-      "name": "U-Go Jindalee",
-      "address": "61 Yallambee Rd, QLD 4074",
-      "state": "QLD",
-      "lat": -27.53652255708178,
-      "lng": 152.941938,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11181,20 +11165,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Mobil",
-      "code": "SA:61501922",
-      "name": "Cadney Homestead Roadhouse",
-      "address": "69 Stuart Highway, SA 5723",
-      "state": "SA",
-      "lat": -27.905191,
-      "lng": 134.056677,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
       ]
     },
     {
@@ -11332,21 +11302,6 @@
       ]
     },
     {
-      "brand": "On the Run",
-      "code": "SA:61501910",
-      "name": "OTR Moana",
-      "address": "52 Babbacombe Dr, SA 5169",
-      "state": "SA",
-      "lat": -35.21410057413337,
-      "lng": 138.4791344490738,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "SA:61577334",
       "name": "One Tree Hill General Store and Dinner",
@@ -11450,6 +11405,22 @@
       "lat": -37.86298282,
       "lng": 144.68437998,
       "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "VIC:jS/Rn0wVNjez2y+pxjw71brMSREay30DEh/Jsb/MFlY=",
+      "name": "7-Eleven Rockbank",
+      "address": "1593 Western Highway, Truganina, 3029",
+      "state": "VIC",
+      "lat": -37.74668471746908,
+      "lng": 144.7030091409865,
+      "unavailable_fuels": [
+        "LPG",
         "Premium Diesel",
         "U91",
         "U95",

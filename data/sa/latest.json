@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-18T10:04:17Z",
+  "fetched_at": "2026-12-18T14:12:57Z",
   "station_count": 707,
   "fuel_types": [
     "E10",
@@ -180,12 +180,12 @@
       "address": "351 Prospect Rd, SA 5084",
       "state": "SA",
       "prices": {
-        "U91": 170.9,
+        "U91": 180.9,
         "U95": 189.9,
         "U98": 199.9,
         "Premium Diesel": 219.9
       },
-      "updated": "2026-12-18T09:46:08Z",
+      "updated": "2026-12-18T12:01:35Z",
       "lat": -34.86355166281097,
       "lng": 138.59275236441806
     },
@@ -3492,16 +3492,14 @@
       "address": "Shop 111/600 Main N Rd, SA 5115",
       "state": "SA",
       "prices": {
+        "U91": 180.5,
+        "Diesel": 226.5,
         "U95": 195.5,
         "U98": 203.5
       },
-      "updated": "2026-12-18T00:15:46Z",
+      "updated": "2026-12-18T11:16:30Z",
       "lat": -34.69139920686908,
-      "lng": 138.6875776351656,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91"
-      ]
+      "lng": 138.6875776351656
     },
     {
       "brand": "Reddy Express",
@@ -5768,13 +5766,13 @@
       "address": "17 Scott St, SA 5231",
       "state": "SA",
       "prices": {
-        "U91": 179.9,
+        "U91": 189.9,
         "LPG": 121.9,
         "U95": 204.9,
         "U98": 212.9,
-        "Premium Diesel": 239.9
+        "Premium Diesel": 245.9
       },
-      "updated": "2026-12-17T22:59:10Z",
+      "updated": "2026-12-18T10:11:38Z",
       "lat": -34.781789,
       "lng": 138.852242
     },

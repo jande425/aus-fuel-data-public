@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-18T21:06:50Z",
+  "fetched_at": "2026-12-18T21:31:02Z",
   "station_count": 707,
   "fuel_types": [
     "E10",
@@ -4786,11 +4786,11 @@
       "address": "Lot 8 National Highway One, SA 5700",
       "state": "SA",
       "prices": {
-        "U91": 189.9,
+        "U91": 184.9,
         "Diesel": 231.9,
-        "U98": 212.9
+        "U98": 207.9
       },
-      "updated": "2026-12-18T05:21:59Z",
+      "updated": "2026-12-18T21:24:51Z",
       "lat": -32.51178740625518,
       "lng": 137.804121
     },
@@ -10773,14 +10773,16 @@
       "state": "SA",
       "prices": {
         "U91": 178.9,
-        "Diesel": 228.9,
         "U98": 201.9,
         "E10": 174.9,
         "Premium Diesel": 231.9
       },
       "updated": "2026-12-17T05:35:23Z",
       "lat": -34.25634499857608,
-      "lng": 140.4632381374344
+      "lng": 140.4632381374344,
+      "unavailable_fuels": [
+        "Diesel"
+      ]
     },
     {
       "brand": "Shell",

@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-18T06:57:08Z",
+  "fetched_at": "2026-12-18T08:16:55Z",
   "station_count": 707,
   "fuel_types": [
     "E10",
@@ -4588,12 +4588,14 @@
       "state": "SA",
       "prices": {
         "U91": 186.5,
-        "Diesel": 239.5,
         "U98": 206.5
       },
-      "updated": "2026-12-16T05:10:32Z",
+      "updated": "2026-12-18T06:59:40Z",
       "lat": -35.04973672032077,
-      "lng": 138.8593411570778
+      "lng": 138.8593411570778,
+      "unavailable_fuels": [
+        "Diesel"
+      ]
     },
     {
       "brand": "EG Ampol",

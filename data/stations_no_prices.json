@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-18T08:16:55Z",
+  "fetched_at": "2026-12-18T10:04:17Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1268,
+  "station_count": 1270,
   "by_state": {
     "ACT": 16,
     "NSW": 1170,
     "NT": 6,
-    "QLD": 30,
+    "QLD": 32,
     "SA": 19,
     "TAS": 1,
     "VIC": 26
@@ -18,7 +18,7 @@
     "Independent EV": 100,
     "Reddy Express": 77,
     "Chargefox": 71,
-    "7-Eleven": 65,
+    "7-Eleven": 66,
     "Independent": 64,
     "BP": 51,
     "NRMA": 45,
@@ -35,10 +35,10 @@
     "United": 7,
     "Pearl Energy": 5,
     "Budget": 4,
+    "U-Go": 4,
     "Everty": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "U-Go": 3,
     "EG Ampol": 3,
     "Solo": 3,
     "Metro Petroleum": 3,
@@ -10784,6 +10784,21 @@
       "lng": 134.528786
     },
     {
+      "brand": "7-Eleven",
+      "code": "QLD:61402418",
+      "name": "7-Eleven Parkwood",
+      "address": "236 Napper Rd & Daintree Dr, QLD 4214",
+      "state": "QLD",
+      "lat": -27.946917,
+      "lng": 153.351136,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -11092,6 +11107,20 @@
       "state": "QLD",
       "lat": -18.290183,
       "lng": 143.549026
+    },
+    {
+      "brand": "U-Go",
+      "code": "QLD:61402234",
+      "name": "U-Go Booval",
+      "address": "139 Brisbane Rd & South Station, QLD 4304",
+      "state": "QLD",
+      "lat": -27.616764,
+      "lng": 152.790709,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "United",

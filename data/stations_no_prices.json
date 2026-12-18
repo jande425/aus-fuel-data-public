@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-18T02:14:01Z",
+  "fetched_at": "2026-12-18T03:43:03Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1268,
+  "station_count": 1269,
   "by_state": {
     "ACT": 16,
     "NSW": 1170,
     "NT": 6,
     "QLD": 30,
-    "SA": 19,
+    "SA": 20,
     "TAS": 1,
     "VIC": 26
   },
@@ -18,8 +18,8 @@
     "Independent EV": 100,
     "Reddy Express": 77,
     "Chargefox": 71,
+    "Independent": 65,
     "7-Eleven": 65,
-    "Independent": 64,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -11228,6 +11228,21 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
+      ]
+    },
+    {
+      "brand": "Independent",
+      "code": "SA:61501260",
+      "name": "Leroys Kensington Park",
+      "address": "382 Magill Rd, SA 5068",
+      "state": "SA",
+      "lat": -34.914374793251525,
+      "lng": 138.65649714821575,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {

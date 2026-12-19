@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-19T07:49:29Z",
+  "fetched_at": "2026-12-19T08:51:13Z",
   "station_count": 706,
   "fuel_types": [
     "E10",
@@ -1733,7 +1733,7 @@
         "U98": 202.5,
         "E10": 175.5
       },
-      "updated": "2026-12-11T04:25:29Z",
+      "updated": "2026-12-19T08:30:35Z",
       "lat": -34.884809,
       "lng": 138.540145
     },
@@ -2331,15 +2331,13 @@
       "state": "SA",
       "prices": {
         "U91": 179.3,
+        "Diesel": 229.9,
         "U98": 202.3,
         "E10": 175.3
       },
-      "updated": "2026-12-09T00:35:43Z",
+      "updated": "2026-12-19T07:50:06Z",
       "lat": -34.949607,
-      "lng": 138.642549,
-      "unavailable_fuels": [
-        "Diesel"
-      ]
+      "lng": 138.642549
     },
     {
       "brand": "On the Run",

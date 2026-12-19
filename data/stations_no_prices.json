@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-18T21:31:02Z",
+  "fetched_at": "2026-12-19T00:53:42Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1273,
+  "station_count": 1267,
   "by_state": {
     "ACT": 16,
-    "NSW": 1173,
+    "NSW": 1171,
     "NT": 6,
-    "QLD": 33,
+    "QLD": 31,
     "SA": 19,
     "TAS": 1,
-    "VIC": 25
+    "VIC": 23
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,8 +18,8 @@
     "Independent EV": 100,
     "Reddy Express": 77,
     "Chargefox": 71,
-    "7-Eleven": 66,
     "Independent": 64,
+    "7-Eleven": 64,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -33,21 +33,20 @@
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
-    "U-Go": 5,
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
     "Liberty": 4,
     "Speedway": 4,
+    "U-Go": 3,
     "EG Ampol": 3,
     "Solo": 3,
-    "Metro Petroleum": 3,
     "Shell Express": 2,
     "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Pacific Fuel Solutions": 2,
+    "Metro Petroleum": 2,
     "Lowes": 1,
-    "Enhance": 1,
     "Westside": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
@@ -577,15 +576,6 @@
       "state": "NSW",
       "lat": -33.385396,
       "lng": 151.365375
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "NSW:20149",
-      "name": "7-Eleven Lismore",
-      "address": "135 Union ST, South Lismore NSW 2480",
-      "state": "NSW",
-      "lat": -28.812769,
-      "lng": 153.266609
     },
     {
       "brand": "7-Eleven",
@@ -4564,15 +4554,6 @@
       "state": "NSW",
       "lat": -33.227823,
       "lng": 150.208192
-    },
-    {
-      "brand": "Enhance",
-      "code": "NSW:17998",
-      "name": "Enhance 24 Hour (Self-Service)",
-      "address": "1 Old Port Road, PORT KEMBLA NSW 2505",
-      "state": "NSW",
-      "lat": -34.478216,
-      "lng": 150.902731
     },
     {
       "brand": "Chargefox",
@@ -10812,21 +10793,6 @@
       "lng": 134.528786
     },
     {
-      "brand": "7-Eleven",
-      "code": "QLD:61402418",
-      "name": "7-Eleven Parkwood",
-      "address": "236 Napper Rd & Daintree Dr, QLD 4214",
-      "state": "QLD",
-      "lat": -27.946917,
-      "lng": 153.351136,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -11147,21 +11113,6 @@
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "QLD:61401411",
-      "name": "U-Go Jindalee",
-      "address": "61 Yallambee Rd, QLD 4074",
-      "state": "QLD",
-      "lat": -27.53652255708178,
-      "lng": 152.941938,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },
@@ -11542,21 +11493,6 @@
     },
     {
       "brand": "Metro Petroleum",
-      "code": "VIC:x555sS/5NOB7bSQQaZP/d7Q7+n47Up7lksv4lfbYXLE=",
-      "name": "Metro Petroleum Chelsea",
-      "address": "469 Nepean Highway, CHELSEA, 3196",
-      "state": "VIC",
-      "lat": -38.05649197,
-      "lng": 145.11753314,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Metro Petroleum",
       "code": "VIC:DvE5Oe+jXXe7tgfQvCaMagoXzjXMmfCgQd3XTF5Zcxk=",
       "name": "Metro Petroleum Narbethong",
       "address": "264 Maroondah Highway, NARBETHONG, 3778",
@@ -11752,21 +11688,6 @@
       "state": "VIC",
       "lat": -37.83176184,
       "lng": 145.0588319,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "VIC:lDH3QKnxkHnon5YwdAGK9TI23aazC0eswPp4+d+zPF4=",
-      "name": "U-Go Clarinda",
-      "address": "58 Viney Street, Clarinda, 3169",
-      "state": "VIC",
-      "lat": -37.940833216040616,
-      "lng": 145.10204423925694,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",

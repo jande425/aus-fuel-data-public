@@ -2,7 +2,7 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-19T00:53:42Z",
+  "fetched_at": "2026-12-19T01:29:20Z",
   "station_count": 2114,
   "fuel_types": [
     "E10",
@@ -1064,12 +1064,12 @@
       "address": "1 Horace St, OBERON NSW 2787",
       "state": "NSW",
       "prices": {
-        "Diesel": 252.9,
+        "Diesel": 239.9,
         "E10": 202.9,
         "U98": 225.9,
         "U91": 204.9
       },
-      "updated": "2026-12-10T02:44:25Z",
+      "updated": "2026-12-19T01:27:33Z",
       "lat": -33.698365,
       "lng": 149.859187
     },
@@ -3701,14 +3701,14 @@
       "address": "217-219 Seven Hills Rd, BAULKHAM HILLS NSW 2153",
       "state": "NSW",
       "prices": {
-        "E10": 190.9,
+        "E10": 191.9,
         "LPG": 113.9,
-        "U95": 209.9,
-        "U98": 218.9,
+        "U95": 210.9,
+        "U98": 219.9,
         "Premium Diesel": 249.9,
-        "U91": 192.9
+        "U91": 193.9
       },
-      "updated": "2026-12-18T01:15:18Z",
+      "updated": "2026-12-19T01:18:12Z",
       "lat": -33.755512,
       "lng": 150.963514
     },
@@ -11437,10 +11437,10 @@
       "state": "NSW",
       "prices": {
         "Diesel": 228.5,
-        "U98": 206.5,
+        "U98": 205.4,
         "U91": 182.9
       },
-      "updated": "2026-12-17T23:21:38Z",
+      "updated": "2026-12-19T01:11:04Z",
       "lat": -33.78495,
       "lng": 151.0435
     },
@@ -12962,13 +12962,13 @@
       "address": "56 Leabons Lane (Corner Blacktown Road), Blacktown East NSW 2148",
       "state": "NSW",
       "prices": {
-        "E10": 190.9,
+        "E10": 189.9,
         "LPG": 117.9,
-        "U98": 218.9,
+        "U98": 217.9,
         "Premium Diesel": 244.9,
-        "U91": 192.9
+        "U91": 191.9
       },
-      "updated": "2026-12-17T12:18:12Z",
+      "updated": "2026-12-19T01:15:15Z",
       "lat": -33.780107,
       "lng": 150.920677
     },
@@ -22046,8 +22046,7 @@
       "prices": {
         "Diesel": 243.9,
         "E10": 197.9,
-        "U98": 223.9,
-        "U91": 199.9
+        "U98": 223.9
       },
       "updated": "2026-12-18T19:06:15Z",
       "lat": -33.703406,
@@ -22965,12 +22964,12 @@
       "state": "NSW",
       "prices": {
         "Diesel": 231.9,
-        "U95": 213.9,
-        "U98": 223.9,
+        "U95": 216.9,
+        "U98": 226.9,
         "Premium Diesel": 235.9,
-        "U91": 193.9
+        "U91": 196.9
       },
-      "updated": "2026-12-17T03:09:29Z",
+      "updated": "2026-12-19T01:15:21Z",
       "lat": -33.894163,
       "lng": 150.857838
     },
@@ -33536,9 +33535,11 @@
       "address": "229 Bourke ST, Tolland NSW 2650",
       "state": "NSW",
       "prices": {
-        "Premium Diesel": 235.9
+        "U98": 235.9,
+        "Premium Diesel": 235.9,
+        "U91": 194.9
       },
-      "updated": "2026-12-18T00:09:23Z",
+      "updated": "2026-12-19T01:03:26Z",
       "lat": -35.142862,
       "lng": 147.351418
     },
@@ -33688,12 +33689,12 @@
       "address": "8 Wallaga Lake RD, Bermagui NSW 2546",
       "state": "NSW",
       "prices": {
-        "Diesel": 254.9,
+        "Diesel": 249.9,
         "U95": 223.9,
         "U98": 233.9,
         "U91": 209.9
       },
-      "updated": "2026-12-08T12:50:02Z",
+      "updated": "2026-12-19T01:15:38Z",
       "lat": -36.419998,
       "lng": 150.064291
     },

@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-19T00:53:42Z",
+  "fetched_at": "2026-12-19T01:29:20Z",
   "station_count": 707,
   "fuel_types": [
     "E10",
@@ -2179,14 +2179,16 @@
       "address": "382 Magill Rd, SA 5068",
       "state": "SA",
       "prices": {
-        "U91": 177.9,
         "Diesel": 224.9,
         "U95": 192.9,
         "U98": 200.9
       },
-      "updated": "2026-12-18T04:17:57Z",
+      "updated": "2026-12-19T01:24:20Z",
       "lat": -34.914374793251525,
-      "lng": 138.65649714821575
+      "lng": 138.65649714821575,
+      "unavailable_fuels": [
+        "U91"
+      ]
     },
     {
       "brand": "X Convenience",

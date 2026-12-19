@@ -1,32 +1,32 @@
 {
-  "fetched_at": "2026-12-19T02:04:38Z",
+  "fetched_at": "2026-12-19T06:52:23Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1267,
+  "station_count": 1266,
   "by_state": {
     "ACT": 16,
     "NSW": 1171,
     "NT": 6,
-    "QLD": 31,
-    "SA": 19,
+    "QLD": 32,
+    "SA": 20,
     "TAS": 1,
-    "VIC": 23
+    "VIC": 20
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 77,
+    "Reddy Express": 78,
     "Chargefox": 71,
-    "Independent": 64,
+    "Independent": 65,
     "7-Eleven": 64,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 16,
-    "Shell": 16,
-    "Caltex": 13,
+    "Shell": 15,
+    "Caltex": 12,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
     "EVUp": 9,
@@ -36,15 +36,14 @@
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
+    "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "U-Go": 3,
-    "EG Ampol": 3,
     "Solo": 3,
+    "U-Go": 2,
     "Shell Express": 2,
     "Ampol Foodary": 2,
     "Puma Energy": 2,
-    "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
     "Lowes": 1,
     "Westside": 1,
@@ -52,6 +51,7 @@
     "PK's": 1,
     "IOR": 1,
     "Arko Energy": 1,
+    "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -3729,15 +3729,6 @@
     },
     {
       "brand": "Caltex",
-      "code": "NSW:20199",
-      "name": "Caltex Milton & Acai Bowl",
-      "address": "90 Princes HWY, Milton NSW 2538",
-      "state": "NSW",
-      "lat": -35.317087,
-      "lng": 150.437112
-    },
-    {
-      "brand": "Caltex",
       "code": "NSW:2120",
       "name": "Caltex Starshop",
       "address": "315 Auburn Street, Goulburn NSW 2580",
@@ -4761,6 +4752,15 @@
       "state": "NSW",
       "lat": -33.969712,
       "lng": 151.081072
+    },
+    {
+      "brand": "Independent",
+      "code": "NSW:2611",
+      "name": "Glen Artney Truck Repairs",
+      "address": "55-67 Armstrong St, WESTDALE NSW 2340",
+      "state": "NSW",
+      "lat": -31.075069,
+      "lng": 150.853261
     },
     {
       "brand": "NRMA",
@@ -11068,6 +11068,22 @@
       ]
     },
     {
+      "brand": "Reddy Express",
+      "code": "QLD:61402093",
+      "name": "Shell Reddy Express Loganlea",
+      "address": "315-325 Loganlea Road, QLD 4131",
+      "state": "QLD",
+      "lat": -27.662597,
+      "lng": 153.140557,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Solo",
       "code": "QLD:61402129",
       "name": "Solo Southport",
@@ -11177,6 +11193,21 @@
       "lng": 137.776586,
       "unavailable_fuels": [
         "U91"
+      ]
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "SA:61501978",
+      "name": "EG Ampol Seaford",
+      "address": "131-145 Griffiths Dv, SA 5169",
+      "state": "SA",
+      "lat": -35.192267,
+      "lng": 138.480479,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {
@@ -11533,21 +11564,6 @@
       ]
     },
     {
-      "brand": "Pacific Fuel Solutions",
-      "code": "VIC:bZ6qLLIs7762mMByYbTSKd4LPmoki9noWk1kglnclZg=",
-      "name": "Pacific Fuel Solutions Ferntree Gully",
-      "address": "962 Burwood Highway, Ferntree Gully, 3156",
-      "state": "VIC",
-      "lat": -37.88683268,
-      "lng": 145.28493661,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "BP",
       "code": "VIC:8FfhQSWJKf6qp/5j8PKAMk+KAW0kvYVu6B1rsdNGrQY=",
       "name": "Queenscliff Junction Motors",
@@ -11599,23 +11615,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Shell",
-      "code": "VIC:vMyaD2kBJkJ0TH0Q1Qg1lBNQHjqFJd1aLCNW98hYd5U=",
-      "name": "Shell Alfredton",
-      "address": "255 Dyson Drive, ALFREDTON, 3350",
-      "state": "VIC",
-      "lat": -37.56540341,
-      "lng": 143.78319966,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },
@@ -11677,21 +11676,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "VIC:kdema6y0mxy1seszYclAiWs215UTN8/fUnil5DBgxao=",
-      "name": "U-Go Camberwell",
-      "address": "550 Riversdale Road, Camberwell, 3124",
-      "state": "VIC",
-      "lat": -37.83176184,
-      "lng": 145.0588319,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },

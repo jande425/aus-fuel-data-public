@@ -2,7 +2,7 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-19T13:28:33Z",
+  "fetched_at": "2026-12-19T14:04:55Z",
   "station_count": 2114,
   "fuel_types": [
     "E10",
@@ -957,9 +957,10 @@
         "E10": 187.9,
         "U95": 209.9,
         "U98": 217.9,
-        "Premium Diesel": 249.9
+        "Premium Diesel": 249.9,
+        "U91": 189.9
       },
-      "updated": "2026-12-06T09:23:32Z",
+      "updated": "2026-12-19T13:38:29Z",
       "lat": -34.041804,
       "lng": 150.730913
     },
@@ -5479,11 +5480,11 @@
       "address": "32 Bryant St, NARWEE NSW 2209",
       "state": "NSW",
       "prices": {
-        "E10": 178.9,
-        "Premium Diesel": 230.9,
+        "E10": 183.9,
+        "Premium Diesel": 235.9,
         "U91": 187.9
       },
-      "updated": "2026-12-19T09:59:11Z",
+      "updated": "2026-12-19T13:30:38Z",
       "lat": -33.948554,
       "lng": 151.071512
     },
@@ -6781,13 +6782,13 @@
       "address": "5 Hanrahan Place, ORANGE NSW 2800",
       "state": "NSW",
       "prices": {
-        "Diesel": 229.5,
+        "Diesel": 233.5,
         "E10": 191.5,
-        "U95": 210.5,
-        "Premium Diesel": 231.5,
+        "U95": 208.5,
+        "Premium Diesel": 235.5,
         "U91": 193.5
       },
-      "updated": "2026-12-17T03:24:14Z",
+      "updated": "2026-12-19T13:35:59Z",
       "lat": -33.259595,
       "lng": 149.114342
     },

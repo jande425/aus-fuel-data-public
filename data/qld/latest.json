@@ -2,8 +2,8 @@
   "source": "QLD_FuelData",
   "version": 2,
   "state": "QLD",
-  "fetched_at": "2026-12-19T14:04:55Z",
-  "station_count": 1783,
+  "fetched_at": "2026-12-19T14:50:56Z",
+  "station_count": 1782,
   "fuel_types": [
     "E10",
     "U91",
@@ -1369,23 +1369,6 @@
       "updated": "2026-12-18T19:23:00Z",
       "lat": -27.504612,
       "lng": 153.040209
-    },
-    {
-      "brand": "U-Go",
-      "code": "QLD:61401206",
-      "name": "U-Go Park Ridge",
-      "address": "3726-3730 Mt Lindesay Hwy, QLD 4125",
-      "state": "QLD",
-      "prices": {
-        "U91": 185.9,
-        "U95": 197.9,
-        "U98": 205.9,
-        "E10": 183.9,
-        "Premium Diesel": 222.9
-      },
-      "updated": "2026-12-19T06:37:16Z",
-      "lat": -27.696645,
-      "lng": 153.038101
     },
     {
       "brand": "BP",

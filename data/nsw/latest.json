@@ -2,7 +2,7 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-20T13:38:00Z",
+  "fetched_at": "2026-12-20T14:26:57Z",
   "station_count": 2114,
   "fuel_types": [
     "E10",
@@ -11420,9 +11420,10 @@
       "state": "NSW",
       "prices": {
         "Diesel": 221.5,
+        "U98": 205.4,
         "U91": 182.5
       },
-      "updated": "2026-12-19T21:58:44Z",
+      "updated": "2026-12-20T14:14:42Z",
       "lat": -33.78495,
       "lng": 151.0435
     },

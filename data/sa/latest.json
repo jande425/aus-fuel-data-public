@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-20T01:52:18Z",
+  "fetched_at": "2026-12-20T03:23:19Z",
   "station_count": 706,
   "fuel_types": [
     "E10",
@@ -9313,10 +9313,10 @@
       "address": "18 King Drive, SA 5275",
       "state": "SA",
       "prices": {
-        "U91": 219.0,
-        "Diesel": 266.0
+        "U91": 215.0,
+        "Diesel": 260.0
       },
-      "updated": "2026-12-17T20:10:29Z",
+      "updated": "2026-12-20T02:37:28Z",
       "lat": -36.943158,
       "lng": 139.685603
     },
@@ -9546,12 +9546,14 @@
       "address": "32 Blanche Street, SA 5583",
       "state": "SA",
       "prices": {
-        "U91": 199.9,
-        "Diesel": 229.9
+        "U91": 199.9
       },
-      "updated": "2026-12-15T05:38:20Z",
+      "updated": "2026-12-20T02:04:52Z",
       "lat": -35.086505,
-      "lng": 137.745459
+      "lng": 137.745459,
+      "unavailable_fuels": [
+        "Diesel"
+      ]
     },
     {
       "brand": "Independent",

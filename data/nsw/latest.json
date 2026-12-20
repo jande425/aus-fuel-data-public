@@ -2,7 +2,7 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-20T06:51:50Z",
+  "fetched_at": "2026-12-20T07:59:50Z",
   "station_count": 2114,
   "fuel_types": [
     "E10",
@@ -2032,11 +2032,12 @@
       "address": "206 Adelaide Street, HEATHERBRAE NSW 2324",
       "state": "NSW",
       "prices": {
-        "E10": 184.5,
-        "U98": 208.5,
-        "U91": 186.5
+        "E10": 179.5,
+        "U98": 203.5,
+        "Premium Diesel": 223.5,
+        "U91": 181.5
       },
-      "updated": "2026-12-19T19:08:21Z",
+      "updated": "2026-12-20T07:01:24Z",
       "lat": -32.780587,
       "lng": 151.737605
     },
@@ -2339,11 +2340,11 @@
       "address": "46-48 Kyogle Rd, BRAY PARK NSW 2484",
       "state": "NSW",
       "prices": {
-        "Diesel": 243,
+        "Diesel": 242,
         "U95": 222,
         "U91": 211
       },
-      "updated": "2026-12-18T08:45:22Z",
+      "updated": "2026-12-20T07:16:30Z",
       "lat": -28.340999,
       "lng": 153.374884
     },
@@ -3450,12 +3451,12 @@
       "address": "192-198 The Kingsway, WOOLOOWARE NSW 2230",
       "state": "NSW",
       "prices": {
-        "E10": 192.9,
-        "U98": 220.9,
+        "E10": 195.9,
+        "U98": 223.9,
         "Premium Diesel": 247.9,
-        "U91": 194.9
+        "U91": 197.9
       },
-      "updated": "2026-12-19T07:09:14Z",
+      "updated": "2026-12-20T07:12:12Z",
       "lat": -34.046318,
       "lng": 151.133545
     },
@@ -3685,14 +3686,14 @@
       "address": "217-219 Seven Hills Rd, BAULKHAM HILLS NSW 2153",
       "state": "NSW",
       "prices": {
-        "E10": 192.9,
+        "E10": 191.9,
         "LPG": 113.9,
-        "U95": 211.9,
-        "U98": 220.9,
+        "U95": 210.9,
+        "U98": 219.9,
         "Premium Diesel": 246.9,
-        "U91": 194.9
+        "U91": 193.9
       },
-      "updated": "2026-12-20T03:48:15Z",
+      "updated": "2026-12-20T07:36:12Z",
       "lat": -33.755512,
       "lng": 150.963514
     },
@@ -3719,13 +3720,13 @@
       "address": "151 Prospect Hwy, SEVEN HILLS NSW 2147",
       "state": "NSW",
       "prices": {
-        "E10": 192.9,
-        "U95": 211.9,
-        "U98": 220.9,
+        "E10": 191.9,
+        "U95": 210.9,
+        "U98": 219.9,
         "Premium Diesel": 247.9,
-        "U91": 194.9
+        "U91": 193.9
       },
-      "updated": "2026-12-20T03:45:21Z",
+      "updated": "2026-12-20T07:36:12Z",
       "lat": -33.768936,
       "lng": 150.94268
     },
@@ -7117,13 +7118,13 @@
       "address": "601-605 Great Western Highway, GREYSTANES NSW 2145",
       "state": "NSW",
       "prices": {
-        "E10": 209.9,
-        "U95": 228.9,
-        "U98": 237.9,
+        "E10": 207.9,
+        "U95": 226.9,
+        "U98": 235.9,
         "Premium Diesel": 261.9,
-        "U91": 211.9
+        "U91": 209.9
       },
-      "updated": "2026-12-19T23:15:26Z",
+      "updated": "2026-12-20T07:36:12Z",
       "lat": -33.808609,
       "lng": 150.935941
     },
@@ -7586,12 +7587,12 @@
       "state": "NSW",
       "prices": {
         "Diesel": 252.9,
-        "E10": 202.9,
-        "U95": 220.9,
-        "U98": 229.9,
+        "E10": 199.9,
+        "U95": 217.9,
+        "U98": 226.9,
         "Premium Diesel": 255.9
       },
-      "updated": "2026-12-19T19:21:45Z",
+      "updated": "2026-12-20T07:06:07Z",
       "lat": -28.861067,
       "lng": 153.516882
     },
@@ -9092,10 +9093,10 @@
       "prices": {
         "E10": 189.7,
         "U98": 212.7,
-        "Premium Diesel": 237.7,
+        "Premium Diesel": 234.7,
         "U91": 191.7
       },
-      "updated": "2026-12-17T00:44:39Z",
+      "updated": "2026-12-20T07:02:19Z",
       "lat": -34.254584,
       "lng": 150.572656
     },
@@ -12946,13 +12947,13 @@
       "address": "56 Leabons Lane (Corner Blacktown Road), Blacktown East NSW 2148",
       "state": "NSW",
       "prices": {
-        "E10": 190.9,
+        "E10": 191.9,
         "LPG": 117.9,
-        "U98": 218.9,
+        "U98": 219.9,
         "Premium Diesel": 244.9,
-        "U91": 192.9
+        "U91": 193.9
       },
-      "updated": "2026-12-19T19:24:13Z",
+      "updated": "2026-12-20T07:39:14Z",
       "lat": -33.780107,
       "lng": 150.920677
     },
@@ -13012,13 +13013,13 @@
       "address": "Cnr Parramatta & Shaftsbury Rds, Burwood NSW 2134",
       "state": "NSW",
       "prices": {
-        "E10": 186.9,
-        "U95": 205.9,
-        "U98": 214.9,
+        "E10": 185.9,
+        "U95": 204.9,
+        "U98": 213.9,
         "Premium Diesel": 234.9,
-        "U91": 188.9
+        "U91": 187.9
       },
-      "updated": "2026-12-20T01:03:14Z",
+      "updated": "2026-12-20T07:06:12Z",
       "lat": -33.869406,
       "lng": 151.108603
     },
@@ -13082,14 +13083,14 @@
       "address": "25 Parramatta Road, Haberfield NSW 2045",
       "state": "NSW",
       "prices": {
-        "E10": 194.9,
+        "E10": 195.9,
         "LPG": 112.7,
-        "U95": 213.9,
-        "U98": 222.9,
+        "U95": 214.9,
+        "U98": 223.9,
         "Premium Diesel": 247.9,
-        "U91": 196.9
+        "U91": 197.9
       },
-      "updated": "2026-12-20T06:45:19Z",
+      "updated": "2026-12-20T07:12:12Z",
       "lat": -33.887908,
       "lng": 151.142813
     },
@@ -13385,14 +13386,14 @@
       "address": "24 Barrenjoey Road (Corner Darley Street East), Mona Vale NSW 2103",
       "state": "NSW",
       "prices": {
-        "E10": 190.9,
+        "E10": 192.9,
         "LPG": 112.9,
-        "U95": 209.9,
-        "U98": 218.9,
+        "U95": 211.9,
+        "U98": 220.9,
         "Premium Diesel": 248.9,
-        "U91": 192.9
+        "U91": 194.9
       },
-      "updated": "2026-12-20T06:06:14Z",
+      "updated": "2026-12-20T07:39:14Z",
       "lat": -33.676825,
       "lng": 151.308231
     },
@@ -15159,11 +15160,12 @@
       "address": "58 Clarence Street, Woolgoolga NSW 2456",
       "state": "NSW",
       "prices": {
+        "Diesel": 250.9,
         "E10": 205.7,
         "U98": 230.7,
         "U91": 207.7
       },
-      "updated": "2026-12-14T19:55:13Z",
+      "updated": "2026-12-20T07:40:16Z",
       "lat": -30.11037,
       "lng": 153.190835
     },
@@ -16027,13 +16029,13 @@
       "address": "1/155 Prospect Highway, Seven Hills NSW 2147",
       "state": "NSW",
       "prices": {
-        "E10": 191.9,
-        "U95": 210.9,
-        "U98": 220.9,
+        "E10": 192.9,
+        "U95": 211.9,
+        "U98": 221.9,
         "Premium Diesel": 249.9,
-        "U91": 193.9
+        "U91": 194.9
       },
-      "updated": "2026-12-18T23:57:17Z",
+      "updated": "2026-12-20T07:22:19Z",
       "lat": -33.769545,
       "lng": 150.942085
     },
@@ -22459,12 +22461,12 @@
       "address": "155 Pennant Hills Rd, Normanhurst NSW 2076",
       "state": "NSW",
       "prices": {
-        "U95": 206.9,
-        "U98": 215.9,
+        "U95": 211.9,
+        "U98": 220.9,
         "Premium Diesel": 246.9,
-        "U91": 188.9
+        "U91": 193.9
       },
-      "updated": "2026-12-17T22:38:19Z",
+      "updated": "2026-12-20T07:14:59Z",
       "lat": -33.724599,
       "lng": 151.089992
     },
@@ -24679,12 +24681,12 @@
       "address": "134 Seven Hills Rd, Baulkham Hills NSW 2153",
       "state": "NSW",
       "prices": {
-        "E10": 190.9,
-        "U98": 219.9,
+        "E10": 192.9,
+        "U98": 221.9,
         "Premium Diesel": 247.9,
-        "U91": 193.9
+        "U91": 195.9
       },
-      "updated": "2026-12-19T00:06:10Z",
+      "updated": "2026-12-20T07:45:00Z",
       "lat": -33.761658,
       "lng": 150.974041
     },
@@ -24821,12 +24823,12 @@
       "address": "62-70 Epping Rd, Lane Cove NSW 2066",
       "state": "NSW",
       "prices": {
-        "E10": 195.9,
-        "U98": 224.9,
+        "E10": 196.9,
+        "U98": 225.9,
         "Premium Diesel": 247.9,
-        "U91": 198.9
+        "U91": 199.9
       },
-      "updated": "2026-12-19T03:01:27Z",
+      "updated": "2026-12-20T07:01:25Z",
       "lat": -33.811106,
       "lng": 151.164217
     },
@@ -30062,13 +30064,13 @@
       "address": "532 Old Northern RD, Dural NSW 2158",
       "state": "NSW",
       "prices": {
-        "E10": 186.9,
-        "U95": 206.9,
-        "U98": 216.9,
-        "Premium Diesel": 235.9,
-        "U91": 193.9
+        "E10": 179.9,
+        "U95": 199.9,
+        "U98": 209.9,
+        "Premium Diesel": 229.9,
+        "U91": 184.9
       },
-      "updated": "2026-12-18T00:26:08Z",
+      "updated": "2026-12-20T07:31:18Z",
       "lat": -33.693474,
       "lng": 151.020279
     },
@@ -32311,9 +32313,10 @@
         "Diesel": 231.9,
         "E10": 192.9,
         "U98": 219.9,
-        "Premium Diesel": 231.9
+        "Premium Diesel": 231.9,
+        "U91": 194.9
       },
-      "updated": "2026-12-19T01:32:39Z",
+      "updated": "2026-12-20T07:05:59Z",
       "lat": -34.75757,
       "lng": 149.714006
     },
@@ -32755,12 +32758,12 @@
       "address": "2179 Pacific HWY, Heatherbrae NSW 2324",
       "state": "NSW",
       "prices": {
-        "E10": 185.5,
-        "U98": 209.5,
-        "Premium Diesel": 229.5,
-        "U91": 187.5
+        "E10": 180.5,
+        "U98": 204.5,
+        "Premium Diesel": 224.5,
+        "U91": 182.5
       },
-      "updated": "2026-12-19T18:59:38Z",
+      "updated": "2026-12-20T06:59:59Z",
       "lat": -32.795438,
       "lng": 151.720657
     },
@@ -33292,13 +33295,13 @@
       "address": "793 Tomago RD, Tomago NSW 2322",
       "state": "NSW",
       "prices": {
-        "Diesel": 229.5,
-        "E10": 185.5,
-        "U95": 199.5,
-        "U98": 209.5,
-        "U91": 187.5
+        "Diesel": 224.5,
+        "E10": 180.5,
+        "U95": 194.5,
+        "U98": 204.5,
+        "U91": 182.5
       },
-      "updated": "2026-12-19T23:08:38Z",
+      "updated": "2026-12-20T06:55:03Z",
       "lat": -32.821351,
       "lng": 151.699354
     },

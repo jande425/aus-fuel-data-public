@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T09:44:40Z",
-  "total_stations": 7929,
+  "last_updated": "2026-12-20T13:38:00Z",
+  "total_stations": 7928,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -21,56 +21,56 @@
       "station_count": 62,
       "price_count": 264,
       "file": "act/latest.json",
-      "checksum": "80eae720",
+      "checksum": "089b8fb7",
       "size_bytes": 25269
     },
     "NSW": {
       "station_count": 2114,
       "price_count": 8443,
       "file": "nsw/latest.json",
-      "checksum": "15f179f4",
-      "size_bytes": 839833
+      "checksum": "921c7763",
+      "size_bytes": 839844
     },
     "NT": {
       "station_count": 209,
       "price_count": 564,
       "file": "nt/latest.json",
-      "checksum": "962ba186",
+      "checksum": "f8984a80",
       "size_bytes": 78965
     },
     "QLD": {
       "station_count": 1783,
-      "price_count": 6921,
+      "price_count": 6922,
       "file": "qld/latest.json",
-      "checksum": "8a775e99",
-      "size_bytes": 704535
+      "checksum": "63fd53a9",
+      "size_bytes": 704505
     },
     "SA": {
       "station_count": 706,
-      "price_count": 2502,
+      "price_count": 2500,
       "file": "sa/latest.json",
-      "checksum": "122fa160",
-      "size_bytes": 273548
+      "checksum": "41e93fe5",
+      "size_bytes": 273571
     },
     "TAS": {
       "station_count": 298,
       "price_count": 1443,
       "file": "tas/latest.json",
-      "checksum": "4d96157b",
+      "checksum": "2294333d",
       "size_bytes": 125574
     },
     "VIC": {
-      "station_count": 1753,
-      "price_count": 7156,
+      "station_count": 1752,
+      "price_count": 7155,
       "file": "vic/latest.json",
-      "checksum": "692ce76c",
-      "size_bytes": 787066
+      "checksum": "4b137067",
+      "size_bytes": 786576
     },
     "WA": {
       "station_count": 1004,
       "price_count": 3409,
       "file": "wa/latest.json",
-      "checksum": "327b4705",
+      "checksum": "f7554124",
       "size_bytes": 630699
     }
   },

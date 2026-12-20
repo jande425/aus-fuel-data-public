@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-20T07:59:50Z",
+  "fetched_at": "2026-12-20T09:44:40Z",
   "station_count": 706,
   "fuel_types": [
     "E10",
@@ -1832,15 +1832,15 @@
       "state": "SA",
       "prices": {
         "U91": 181.9,
+        "Diesel": 229.5,
         "LPG": 104.5,
         "U95": 195.9,
         "U98": 204.9
       },
-      "updated": "2026-12-15T23:15:15Z",
+      "updated": "2026-12-20T08:20:12Z",
       "lat": -34.991152,
       "lng": 138.521292,
       "unavailable_fuels": [
-        "Diesel",
         "Premium Diesel"
       ]
     },
@@ -2933,11 +2933,11 @@
       "state": "SA",
       "prices": {
         "U91": 179.5,
-        "Diesel": 232.5,
+        "Diesel": 231.5,
         "U95": 194.5,
         "U98": 202.5
       },
-      "updated": "2026-12-20T01:35:09Z",
+      "updated": "2026-12-20T09:09:29Z",
       "lat": -35.14992033811615,
       "lng": 138.52507131415558
     },

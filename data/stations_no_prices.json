@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-20T07:59:50Z",
+  "fetched_at": "2026-12-20T09:44:40Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1266,
+  "station_count": 1265,
   "by_state": {
     "ACT": 16,
     "NSW": 1171,
@@ -9,7 +9,7 @@
     "QLD": 31,
     "SA": 20,
     "TAS": 1,
-    "VIC": 21
+    "VIC": 20
   },
   "by_brand": {
     "Exploren": 236,
@@ -33,10 +33,10 @@
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
-    "EG Ampol": 5,
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
+    "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
     "Solo": 3,
@@ -11474,21 +11474,6 @@
       "lng": 144.72831692,
       "unavailable_fuels": [
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "VIC:0RnFd68G3haU7iOMVtJEKpCE95GKxOFc0VC4xBLOGdU=",
-      "name": "EG Ampol Taylors Hill",
-      "address": "588 Taylors Road, Taylors Hill, 3037",
-      "state": "VIC",
-      "lat": -37.72385653943739,
-      "lng": 144.75138548967152,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T00:06:25Z",
+  "fetched_at": "2026-12-21T01:28:05Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1263,
   "by_state": {
@@ -25,7 +25,7 @@
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 16,
-    "Shell": 14,
+    "Shell": 15,
     "Caltex": 12,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
@@ -42,7 +42,6 @@
     "Solo": 3,
     "U-Go": 2,
     "Shell Express": 2,
-    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "Lowes": 1,
@@ -50,6 +49,7 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
+    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
@@ -2313,15 +2313,6 @@
       "state": "NSW",
       "lat": -29.919141,
       "lng": 153.06953
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:889",
-      "name": "Ampol Foodary Luddenham",
-      "address": "105 Willmington RD, Luddenham NSW 2745",
-      "state": "NSW",
-      "lat": -33.87506,
-      "lng": 150.688891
     },
     {
       "brand": "Ampol",
@@ -7380,6 +7371,15 @@
       "state": "NSW",
       "lat": -33.939105,
       "lng": 150.868543
+    },
+    {
+      "brand": "Shell",
+      "code": "NSW:21011",
+      "name": "OTR Yass",
+      "address": "1 Yass Valley Way, YASS NSW 2582",
+      "state": "NSW",
+      "lat": -34.807638,
+      "lng": 148.880369
     },
     {
       "brand": "Tesla",

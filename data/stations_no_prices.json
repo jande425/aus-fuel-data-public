@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-21T01:59:41Z",
+  "fetched_at": "2026-12-21T06:19:51Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1262,
+  "station_count": 1261,
   "by_state": {
     "ACT": 16,
     "NSW": 1169,
     "NT": 6,
-    "QLD": 30,
+    "QLD": 28,
     "SA": 20,
     "TAS": 1,
-    "VIC": 20
+    "VIC": 21
   },
   "by_brand": {
     "Exploren": 236,
@@ -25,10 +25,10 @@
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 16,
-    "Shell": 15,
-    "Caltex": 12,
+    "Caltex": 13,
+    "Shell": 13,
     "Solar Hub Charge": 11,
-    "Metro Fuel": 9,
+    "Metro Fuel": 10,
     "EVUp": 9,
     "Mobil": 9,
     "Evie Networks": 7,
@@ -36,14 +36,14 @@
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
-    "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
+    "EG Ampol": 3,
     "Solo": 3,
-    "U-Go": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "Lowes": 1,
+    "U-Go": 1,
     "Westside": 1,
     "Shell Express": 1,
     "Transwest Fuels": 1,
@@ -52,7 +52,8 @@
     "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "Texan Petroleum": 1
+    "Texan Petroleum": 1,
+    "Burk": 1
   },
   "stations": [
     {
@@ -6708,6 +6709,15 @@
     },
     {
       "brand": "Metro Fuel",
+      "code": "NSW:20187",
+      "name": "Metro Petroleum Kahibah",
+      "address": "93a Wallsend ST, Kahibah NSW 2290",
+      "state": "NSW",
+      "lat": -32.96325,
+      "lng": 151.709965
+    },
+    {
+      "brand": "Metro Fuel",
       "code": "NSW:20031",
       "name": "Metro Petroleum Redhead",
       "address": "100 Collier ST, Redhead NSW 2290",
@@ -7371,15 +7381,6 @@
       "state": "NSW",
       "lat": -33.939105,
       "lng": 150.868543
-    },
-    {
-      "brand": "Shell",
-      "code": "NSW:21011",
-      "name": "OTR Yass",
-      "address": "1 Yass Valley Way, YASS NSW 2582",
-      "state": "NSW",
-      "lat": -34.807638,
-      "lng": 148.880369
     },
     {
       "brand": "Tesla",
@@ -10956,23 +10957,6 @@
       ]
     },
     {
-      "brand": "Shell",
-      "code": "QLD:61401863",
-      "name": "NightOwl Shell Caboolture",
-      "address": "686 The Abbey Pl, QLD 4510",
-      "state": "QLD",
-      "lat": -27.072592,
-      "lng": 153.025312,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Pacific Fuel Solutions",
       "code": "QLD:61477735",
       "name": "Pacific Fuel Solutions Gladstone",
@@ -11070,20 +11054,6 @@
       "lng": 143.549026
     },
     {
-      "brand": "U-Go",
-      "code": "QLD:61402234",
-      "name": "U-Go Booval",
-      "address": "139 Brisbane Rd & South Station, QLD 4304",
-      "state": "QLD",
-      "lat": -27.616764,
-      "lng": 152.790709,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11122,6 +11092,20 @@
       ]
     },
     {
+      "brand": "Caltex",
+      "code": "SA:61501955",
+      "name": "Caltex Wallaroo",
+      "address": "5 Charles Tce, SA 5556",
+      "state": "SA",
+      "lat": -33.929323,
+      "lng": 137.631827,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "SA:61501546",
       "name": "Cape Jervis Tavern And General Store",
@@ -11144,21 +11128,6 @@
       "lng": 137.776586,
       "unavailable_fuels": [
         "U91"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "SA:61501978",
-      "name": "EG Ampol Seaford",
-      "address": "131-145 Griffiths Dv, SA 5169",
-      "state": "SA",
-      "lat": -35.192267,
-      "lng": 138.480479,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
       ]
     },
     {
@@ -11381,6 +11350,20 @@
       "state": "VIC",
       "lat": -36.06930787,
       "lng": 146.20500883,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Burk",
+      "code": "VIC:Do/6XzjjLL/+vZj7Q1iIZlAi78h2MhtGHgzBdgLyEZg=",
+      "name": "Burk Ballarat North",
+      "address": "1017 Lydiard Street North, BALLARAT NORTH, 3350",
+      "state": "VIC",
+      "lat": -37.53996636,
+      "lng": 143.86159079,
       "unavailable_fuels": [
         "Diesel",
         "U91",

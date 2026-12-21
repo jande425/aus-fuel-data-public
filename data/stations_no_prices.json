@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T20:12:08Z",
+  "fetched_at": "2026-12-21T23:58:49Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1258,
   "by_state": {
@@ -16,8 +16,8 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 77,
-    "Chargefox": 70,
+    "Reddy Express": 78,
+    "Chargefox": 69,
     "Independent": 64,
     "7-Eleven": 63,
     "BP": 51,
@@ -6887,15 +6887,6 @@
       "lng": 151.241399
     },
     {
-      "brand": "Chargefox",
-      "code": "NSW:19334",
-      "name": "Mount Druitt Hub",
-      "address": "9 Ayres Grove, Mount Druitt NSW 2770",
-      "state": "NSW",
-      "lat": -33.767371,
-      "lng": 150.821779
-    },
-    {
       "brand": "Tesla",
       "code": "NSW:19335",
       "name": "Mountain Ridge Wines",
@@ -8271,6 +8262,15 @@
       "state": "NSW",
       "lat": -30.348586,
       "lng": 149.75737
+    },
+    {
+      "brand": "Reddy Express",
+      "code": "NSW:113",
+      "name": "Shell Reddy Express Alexandria",
+      "address": "562-572 Botany Rd, Alexandria NSW 2015",
+      "state": "NSW",
+      "lat": -33.915767,
+      "lng": 151.200134
     },
     {
       "brand": "Reddy Express",

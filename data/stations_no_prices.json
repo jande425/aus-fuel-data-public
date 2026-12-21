@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-21T16:14:02Z",
+  "fetched_at": "2026-12-21T19:53:49Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1261,
+  "station_count": 1258,
   "by_state": {
     "ACT": 16,
-    "NSW": 1168,
+    "NSW": 1167,
     "NT": 6,
-    "QLD": 29,
-    "SA": 20,
+    "QLD": 28,
+    "SA": 19,
     "TAS": 1,
     "VIC": 21
   },
@@ -24,11 +24,11 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 17,
-    "Caltex": 13,
+    "Ampol": 16,
     "Shell": 13,
+    "Caltex": 12,
     "Solar Hub Charge": 11,
-    "Metro Fuel": 10,
+    "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 9,
     "Evie Networks": 7,
@@ -6699,15 +6699,6 @@
     },
     {
       "brand": "Metro Fuel",
-      "code": "NSW:20187",
-      "name": "Metro Petroleum Kahibah",
-      "address": "93a Wallsend ST, Kahibah NSW 2290",
-      "state": "NSW",
-      "lat": -32.96325,
-      "lng": 151.709965
-    },
-    {
-      "brand": "Metro Fuel",
       "code": "NSW:20031",
       "name": "Metro Petroleum Redhead",
       "address": "100 Collier ST, Redhead NSW 2290",
@@ -6825,12 +6816,12 @@
     },
     {
       "brand": "Mobil",
-      "code": "NSW:1502",
-      "name": "Mobil 1 Carlingford Car Care",
-      "address": "482 North Rocks Rd, Carlingford NSW 2118",
+      "code": "NSW:20954",
+      "name": "Mobil 1 Carlingford Car Care (Unmanned)",
+      "address": "486 North Rocks Road Carlingford NSW 2118",
       "state": "NSW",
-      "lat": -33.765073,
-      "lng": 151.057902
+      "lat": -33.765044,
+      "lng": 151.057905
     },
     {
       "brand": "Mobil",
@@ -10780,23 +10771,6 @@
     },
     {
       "brand": "Ampol",
-      "code": "QLD:61470924",
-      "name": "Ampol Foodary Chinchilla",
-      "address": "Warrego Highway, QLD 4413",
-      "state": "QLD",
-      "lat": -26.745031,
-      "lng": 150.636649,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
       "code": "QLD:61402302",
       "name": "Ampol John St",
       "address": "184 John Street, QLD 4650",
@@ -11096,20 +11070,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Caltex",
-      "code": "SA:61501955",
-      "name": "Caltex Wallaroo",
-      "address": "5 Charles Tce, SA 5556",
-      "state": "SA",
-      "lat": -33.929323,
-      "lng": 137.631827,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
       ]
     },
     {

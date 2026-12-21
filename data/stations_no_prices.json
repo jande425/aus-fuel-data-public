@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-21T07:44:58Z",
+  "fetched_at": "2026-12-21T08:47:55Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1260,
+  "station_count": 1261,
   "by_state": {
     "ACT": 16,
     "NSW": 1169,
@@ -9,7 +9,7 @@
     "QLD": 28,
     "SA": 20,
     "TAS": 1,
-    "VIC": 20
+    "VIC": 21
   },
   "by_brand": {
     "Exploren": 236,
@@ -40,8 +40,8 @@
     "Speedway": 4,
     "EG Ampol": 3,
     "Solo": 3,
+    "Metro Petroleum": 3,
     "Puma Energy": 2,
-    "Metro Petroleum": 2,
     "Lowes": 1,
     "U-Go": 1,
     "Westside": 1,
@@ -11439,6 +11439,21 @@
         "Diesel",
         "E10",
         "U91"
+      ]
+    },
+    {
+      "brand": "Metro Petroleum",
+      "code": "VIC:x555sS/5NOB7bSQQaZP/d7Q7+n47Up7lksv4lfbYXLE=",
+      "name": "Metro Petroleum Chelsea",
+      "address": "469 Nepean Highway, CHELSEA, 3196",
+      "state": "VIC",
+      "lat": -38.05649197,
+      "lng": 145.11753314,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {

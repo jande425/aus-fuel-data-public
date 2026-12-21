@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-21T08:47:55Z",
+  "fetched_at": "2026-12-21T16:14:02Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1261,
   "by_state": {
     "ACT": 16,
-    "NSW": 1169,
+    "NSW": 1168,
     "NT": 6,
-    "QLD": 28,
+    "QLD": 29,
     "SA": 20,
     "TAS": 1,
     "VIC": 21
@@ -19,12 +19,12 @@
     "Reddy Express": 77,
     "Chargefox": 70,
     "Independent": 64,
-    "7-Eleven": 64,
+    "7-Eleven": 63,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
+    "Ampol": 17,
     "Caltex": 13,
     "Shell": 13,
     "Solar Hub Charge": 11,
@@ -675,15 +675,6 @@
       "state": "NSW",
       "lat": -34.877361,
       "lng": 150.604329
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "NSW:1933",
-      "name": "7-Eleven Orange",
-      "address": "90 Bathurst Road, Orange NSW 2800",
-      "state": "NSW",
-      "lat": -33.291793,
-      "lng": 149.110594
     },
     {
       "brand": "7-Eleven",
@@ -6834,12 +6825,12 @@
     },
     {
       "brand": "Mobil",
-      "code": "NSW:20954",
-      "name": "Mobil 1 Carlingford Car Care (Unmanned)",
-      "address": "486 North Rocks Road Carlingford NSW 2118",
+      "code": "NSW:1502",
+      "name": "Mobil 1 Carlingford Car Care",
+      "address": "482 North Rocks Rd, Carlingford NSW 2118",
       "state": "NSW",
-      "lat": -33.765044,
-      "lng": 151.057905
+      "lat": -33.765073,
+      "lng": 151.057902
     },
     {
       "brand": "Mobil",
@@ -10785,6 +10776,23 @@
       "unavailable_fuels": [
         "Diesel",
         "Premium Diesel"
+      ]
+    },
+    {
+      "brand": "Ampol",
+      "code": "QLD:61470924",
+      "name": "Ampol Foodary Chinchilla",
+      "address": "Warrego Highway, QLD 4413",
+      "state": "QLD",
+      "lat": -26.745031,
+      "lng": 150.636649,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
       ]
     },
     {

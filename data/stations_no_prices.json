@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-22T03:26:10Z",
+  "fetched_at": "2026-12-22T06:08:04Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1256,
+  "station_count": 1260,
   "by_state": {
     "ACT": 16,
     "NSW": 1166,
     "NT": 6,
     "QLD": 28,
-    "SA": 19,
+    "SA": 22,
     "TAS": 1,
-    "VIC": 20
+    "VIC": 21
   },
   "by_brand": {
     "Exploren": 236,
@@ -24,8 +24,8 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
-    "Shell": 13,
+    "Ampol": 18,
+    "Shell": 14,
     "Caltex": 12,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
@@ -52,6 +52,7 @@
     "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
+    "X Convenience": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -11051,6 +11052,35 @@
       "lng": 145.871647
     },
     {
+      "brand": "Ampol",
+      "code": "SA:61501137",
+      "name": "Ampol Foodary Bolivar Gardens",
+      "address": "965 Port Wakefield Road, SA 5110",
+      "state": "SA",
+      "lat": -34.759829,
+      "lng": 138.590985,
+      "unavailable_fuels": [
+        "Diesel",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Ampol",
+      "code": "SA:61501141",
+      "name": "Ampol Foodary Pooraka (Mawson Lakes)",
+      "address": "898 Main North Rd & Montague Rd, SA 5095",
+      "state": "SA",
+      "lat": -34.824046,
+      "lng": 138.617185,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "SA:61577294",
       "name": "Booborowie General Store",
@@ -11278,6 +11308,20 @@
       "lng": 139.597512
     },
     {
+      "brand": "X Convenience",
+      "code": "SA:61501190",
+      "name": "X Convenience Brooklyn Park",
+      "address": "299 Henley Beach Road, SA 5032",
+      "state": "SA",
+      "lat": -34.924992,
+      "lng": 138.547632,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "TAS:20094",
       "name": "Ampol IGA Bothwell",
@@ -11398,6 +11442,20 @@
         "Diesel",
         "E10",
         "U91"
+      ]
+    },
+    {
+      "brand": "Shell",
+      "code": "VIC:hdaY5+3AfuxwhKsSELWVJ86JRSUtllK03m5SFkV26/M=",
+      "name": "Loch Motors",
+      "address": "29 Victoria Road, LOCH, 3945",
+      "state": "VIC",
+      "lat": -38.36853234,
+      "lng": 145.70633656,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U98"
       ]
     },
     {

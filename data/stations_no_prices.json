@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-22T14:37:51Z",
+  "fetched_at": "2026-12-22T17:57:24Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1258,
+  "station_count": 1257,
   "by_state": {
     "ACT": 16,
     "NSW": 1166,
@@ -9,7 +9,7 @@
     "QLD": 28,
     "SA": 19,
     "TAS": 1,
-    "VIC": 22
+    "VIC": 21
   },
   "by_brand": {
     "Exploren": 236,
@@ -41,9 +41,9 @@
     "EG Ampol": 3,
     "Solo": 3,
     "Metro Petroleum": 3,
-    "U-Go": 2,
     "Puma Energy": 2,
     "Lowes": 1,
+    "U-Go": 1,
     "Westside": 1,
     "Shell Express": 1,
     "Transwest Fuels": 1,
@@ -11569,21 +11569,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "VIC:s9PShAplN1WFTk8PTK5oTgYSZUwhJ2ZHiLGQb+lko0Y=",
-      "name": "U-Go Keysborough",
-      "address": "248 Cheltenham Road, Keysborough, 3173",
-      "state": "VIC",
-      "lat": -37.99512985,
-      "lng": 145.18242088,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },

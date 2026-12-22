@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T08:47:43Z",
-  "total_stations": 7936,
+  "last_updated": "2026-12-22T11:56:47Z",
+  "total_stations": 7937,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -21,56 +21,56 @@
       "station_count": 62,
       "price_count": 264,
       "file": "act/latest.json",
-      "checksum": "6f466453",
+      "checksum": "70a46b41",
       "size_bytes": 25269
     },
     "NSW": {
       "station_count": 2118,
-      "price_count": 8470,
+      "price_count": 8468,
       "file": "nsw/latest.json",
-      "checksum": "0ad3c20c",
-      "size_bytes": 841708
+      "checksum": "ccd9e999",
+      "size_bytes": 841653
     },
     "NT": {
       "station_count": 209,
-      "price_count": 563,
+      "price_count": 565,
       "file": "nt/latest.json",
-      "checksum": "e2af2610",
-      "size_bytes": 78943
+      "checksum": "90bc53d8",
+      "size_bytes": 78987
     },
     "QLD": {
       "station_count": 1787,
       "price_count": 6936,
       "file": "qld/latest.json",
-      "checksum": "94fc0a39",
+      "checksum": "73038bb1",
       "size_bytes": 706334
     },
     "SA": {
-      "station_count": 706,
-      "price_count": 2496,
+      "station_count": 708,
+      "price_count": 2503,
       "file": "sa/latest.json",
-      "checksum": "afad269a",
-      "size_bytes": 273579
+      "checksum": "ae3bdca6",
+      "size_bytes": 274379
     },
     "TAS": {
       "station_count": 298,
       "price_count": 1445,
       "file": "tas/latest.json",
-      "checksum": "85a85f57",
+      "checksum": "94699be5",
       "size_bytes": 125614
     },
     "VIC": {
-      "station_count": 1752,
-      "price_count": 7159,
+      "station_count": 1751,
+      "price_count": 7156,
       "file": "vic/latest.json",
-      "checksum": "3a6f3a5e",
-      "size_bytes": 786501
+      "checksum": "72c50897",
+      "size_bytes": 786035
     },
     "WA": {
       "station_count": 1004,
       "price_count": 3412,
       "file": "wa/latest.json",
-      "checksum": "75870383",
+      "checksum": "822aca8d",
       "size_bytes": 630958
     }
   },

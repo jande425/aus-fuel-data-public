@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-22T08:47:43Z",
-  "station_count": 706,
+  "fetched_at": "2026-12-22T11:56:47Z",
+  "station_count": 708,
   "fuel_types": [
     "E10",
     "U91",
@@ -182,10 +182,10 @@
       "prices": {
         "U91": 184.9,
         "U95": 194.9,
-        "U98": 204.9,
+        "U98": 214.9,
         "Premium Diesel": 219.9
       },
-      "updated": "2026-12-22T00:27:00Z",
+      "updated": "2026-12-22T11:53:02Z",
       "lat": -34.86355166281097,
       "lng": 138.59275236441806
     },
@@ -248,9 +248,9 @@
       "prices": {
         "U91": 184.5,
         "U98": 204.9,
-        "Premium Diesel": 230.5
+        "Premium Diesel": 219.9
       },
-      "updated": "2026-12-21T05:32:07Z",
+      "updated": "2026-12-22T09:22:07Z",
       "lat": -34.85336430842513,
       "lng": 138.60063590674594
     },
@@ -1144,6 +1144,37 @@
       "lng": 138.631717
     },
     {
+      "brand": "Ampol",
+      "code": "SA:61501137",
+      "name": "Ampol Foodary Bolivar Gardens",
+      "address": "965 Port Wakefield Road, SA 5110",
+      "state": "SA",
+      "prices": {
+        "U91": 201.9,
+        "Diesel": 242.9,
+        "U95": 218.9,
+        "U98": 224.9,
+        "Premium Diesel": 245.9
+      },
+      "updated": "2026-12-22T11:52:10Z",
+      "lat": -34.759829,
+      "lng": 138.590985
+    },
+    {
+      "brand": "Ampol",
+      "code": "SA:61501141",
+      "name": "Ampol Foodary Pooraka (Mawson Lakes)",
+      "address": "898 Main North Rd & Montague Rd, SA 5095",
+      "state": "SA",
+      "prices": {
+        "U91": 189.1,
+        "Premium Diesel": 235.4
+      },
+      "updated": "2026-12-22T10:02:08Z",
+      "lat": -34.824046,
+      "lng": 138.617185
+    },
+    {
       "brand": "On the Run",
       "code": "SA:61501142",
       "name": "OTR Davoren Park",
@@ -1855,12 +1886,12 @@
       "address": "1129-1131 South Rd & Southern Av, SA 5042",
       "state": "SA",
       "prices": {
-        "U91": 181.7,
+        "U91": 180.9,
         "U95": 197.9,
-        "U98": 203.4,
-        "Premium Diesel": 240.5
+        "U98": 203.3,
+        "Premium Diesel": 229.9
       },
-      "updated": "2026-12-21T05:32:10Z",
+      "updated": "2026-12-22T09:22:08Z",
       "lat": -34.994294,
       "lng": 138.575128
     },
@@ -3378,13 +3409,13 @@
       "address": "35 Main North Road, SA 5453",
       "state": "SA",
       "prices": {
-        "U91": 209.9,
+        "U91": 211.9,
         "Diesel": 243.9,
         "LPG": 139.9,
-        "U98": 229.9,
+        "U98": 231.9,
         "Premium Diesel": 245.9
       },
-      "updated": "2026-12-15T04:31:58Z",
+      "updated": "2026-12-22T10:37:49Z",
       "lat": -33.852149,
       "lng": 138.620025
     },
@@ -4004,12 +4035,12 @@
       "address": "92 Main St, SA 5422",
       "state": "SA",
       "prices": {
-        "U91": 209.9,
+        "U91": 211.9,
         "Diesel": 243.9,
         "LPG": 139.9,
-        "U98": 229.9
+        "U98": 231.9
       },
-      "updated": "2026-12-15T09:24:55Z",
+      "updated": "2026-12-22T09:41:35Z",
       "lat": -32.973097,
       "lng": 138.840808
     },
@@ -5747,13 +5778,13 @@
       "address": "17 Scott St, SA 5231",
       "state": "SA",
       "prices": {
-        "U91": 182.9,
+        "U91": 191.9,
         "LPG": 121.9,
         "U95": 206.9,
         "U98": 214.9,
-        "Premium Diesel": 237.9
+        "Premium Diesel": 243.9
       },
-      "updated": "2026-12-22T01:36:33Z",
+      "updated": "2026-12-22T10:46:47Z",
       "lat": -34.781789,
       "lng": 138.852242
     },
@@ -6248,11 +6279,11 @@
       "address": "23 Horrocks Highway, SA 5473",
       "state": "SA",
       "prices": {
-        "U91": 209.9,
+        "U91": 211.9,
         "Diesel": 243.9,
-        "U98": 229.9
+        "U98": 231.9
       },
-      "updated": "2026-12-15T10:35:03Z",
+      "updated": "2026-12-22T10:22:37Z",
       "lat": -33.264497,
       "lng": 138.346054,
       "unavailable_fuels": [

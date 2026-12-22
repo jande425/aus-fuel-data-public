@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-21T23:58:49Z",
+  "fetched_at": "2026-12-22T02:07:41Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1258,
   "by_state": {
     "ACT": 16,
-    "NSW": 1167,
+    "NSW": 1166,
     "NT": 6,
-    "QLD": 28,
+    "QLD": 29,
     "SA": 19,
     "TAS": 1,
     "VIC": 21
@@ -16,7 +16,7 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 78,
+    "Reddy Express": 77,
     "Chargefox": 69,
     "Independent": 64,
     "7-Eleven": 63,
@@ -36,9 +36,9 @@
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
+    "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "EG Ampol": 3,
     "Solo": 3,
     "Metro Petroleum": 3,
     "Puma Energy": 2,
@@ -8265,15 +8265,6 @@
     },
     {
       "brand": "Reddy Express",
-      "code": "NSW:113",
-      "name": "Shell Reddy Express Alexandria",
-      "address": "562-572 Botany Rd, Alexandria NSW 2015",
-      "state": "NSW",
-      "lat": -33.915767,
-      "lng": 151.200134
-    },
-    {
-      "brand": "Reddy Express",
       "code": "NSW:91",
       "name": "Shell Reddy Express Bathurst",
       "address": "59 Durham Street, Bathurst NSW 2795",
@@ -10848,6 +10839,22 @@
       "state": "QLD",
       "lat": -24.865276497096275,
       "lng": 151.1198653325062
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "QLD:61401943",
+      "name": "EG Ampol Browns Plains West",
+      "address": "92-102 Johnson Rd, QLD 4118",
+      "state": "QLD",
+      "lat": -27.659403,
+      "lng": 153.028989,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Independent",

@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-22T06:08:04Z",
-  "station_count": 705,
+  "fetched_at": "2026-12-22T08:47:43Z",
+  "station_count": 706,
   "fuel_types": [
     "E10",
     "U91",
@@ -1574,6 +1574,21 @@
       "lng": 138.549399
     },
     {
+      "brand": "X Convenience",
+      "code": "SA:61501190",
+      "name": "X Convenience Brooklyn Park",
+      "address": "299 Henley Beach Road, SA 5032",
+      "state": "SA",
+      "prices": {
+        "U91": 189.9,
+        "U98": 213.9,
+        "Premium Diesel": 233.9
+      },
+      "updated": "2026-12-22T06:15:30Z",
+      "lat": -34.924992,
+      "lng": 138.547632
+    },
+    {
       "brand": "Caltex",
       "code": "SA:61501193",
       "name": "Caltex Findon",
@@ -1715,14 +1730,14 @@
       "address": "656 Torrens Rd & Burleigh Av, SA 5014",
       "state": "SA",
       "prices": {
-        "U91": 185.5,
+        "U91": 184.9,
         "Diesel": 231.9,
         "LPG": 104.5,
-        "U98": 208.5,
-        "E10": 181.5,
+        "U98": 207.9,
+        "E10": 180.9,
         "E85": 249.9
       },
-      "updated": "2026-12-22T02:15:09Z",
+      "updated": "2026-12-22T06:45:10Z",
       "lat": -34.864088,
       "lng": 138.530197
     },
@@ -2612,12 +2627,14 @@
         "U91": 185.5,
         "Diesel": 231.5,
         "LPG": 102.5,
-        "U98": 208.5,
-        "E10": 181.5
+        "U98": 208.5
       },
       "updated": "2026-12-22T00:15:33Z",
       "lat": -34.960675,
-      "lng": 138.536778
+      "lng": 138.536778,
+      "unavailable_fuels": [
+        "E10"
+      ]
     },
     {
       "brand": "United",
@@ -2626,13 +2643,13 @@
       "address": "107 Hanson Rd, SA 5012",
       "state": "SA",
       "prices": {
-        "U91": 185.5,
+        "U91": 184.9,
         "Diesel": 231.9,
         "LPG": 104.5,
-        "U95": 199.5,
-        "E10": 181.5
+        "U95": 198.9,
+        "E10": 180.9
       },
-      "updated": "2026-12-22T02:15:09Z",
+      "updated": "2026-12-22T06:25:11Z",
       "lat": -34.865500128698216,
       "lng": 138.54758320122338
     },
@@ -3534,12 +3551,12 @@
       "address": "211B Lincoln Highway, SA 5602",
       "state": "SA",
       "prices": {
-        "U91": 181.5,
-        "U95": 195.5,
+        "U91": 185.5,
+        "U95": 199.5,
         "U98": 203.5,
-        "Premium Diesel": 224.5
+        "Premium Diesel": 227.5
       },
-      "updated": "2026-12-17T06:37:41Z",
+      "updated": "2026-12-22T07:37:58Z",
       "lat": -33.67583921477462,
       "lng": 136.92496305522536
     },
@@ -8723,12 +8740,12 @@
       "address": "Hanson Road (Cnr First Avenue), SA 5009",
       "state": "SA",
       "prices": {
-        "U91": 183.9,
-        "U95": 200.9,
-        "U98": 206.9,
+        "U91": 184.9,
+        "U95": 201.9,
+        "U98": 207.9,
         "Premium Diesel": 237.9
       },
-      "updated": "2026-12-21T06:07:10Z",
+      "updated": "2026-12-22T06:07:07Z",
       "lat": -34.872353,
       "lng": 138.548368
     },

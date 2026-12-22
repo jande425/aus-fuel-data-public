@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T02:07:41Z",
-  "total_stations": 7937,
+  "last_updated": "2026-12-22T03:26:10Z",
+  "total_stations": 7939,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -21,56 +21,56 @@
       "station_count": 62,
       "price_count": 264,
       "file": "act/latest.json",
-      "checksum": "51086bb5",
+      "checksum": "2a45654c",
       "size_bytes": 25269
     },
     "NSW": {
       "station_count": 2118,
       "price_count": 8471,
       "file": "nsw/latest.json",
-      "checksum": "333a46e4",
-      "size_bytes": 841732
+      "checksum": "400f474d",
+      "size_bytes": 841727
     },
     "NT": {
       "station_count": 209,
       "price_count": 563,
       "file": "nt/latest.json",
-      "checksum": "3c65b9e2",
+      "checksum": "dc8f970d",
       "size_bytes": 78943
     },
     "QLD": {
-      "station_count": 1786,
-      "price_count": 6934,
+      "station_count": 1787,
+      "price_count": 6941,
       "file": "qld/latest.json",
-      "checksum": "b02a423a",
-      "size_bytes": 705822
+      "checksum": "12b97b30",
+      "size_bytes": 706221
     },
     "SA": {
       "station_count": 708,
       "price_count": 2501,
       "file": "sa/latest.json",
-      "checksum": "749ccc9e",
-      "size_bytes": 274527
+      "checksum": "aeba1f98",
+      "size_bytes": 274439
     },
     "TAS": {
       "station_count": 298,
       "price_count": 1445,
       "file": "tas/latest.json",
-      "checksum": "0d051695",
+      "checksum": "67d98a16",
       "size_bytes": 125614
     },
     "VIC": {
-      "station_count": 1752,
-      "price_count": 7157,
+      "station_count": 1753,
+      "price_count": 7160,
       "file": "vic/latest.json",
-      "checksum": "d5a8c078",
-      "size_bytes": 786398
+      "checksum": "07b982c7",
+      "size_bytes": 786843
     },
     "WA": {
       "station_count": 1004,
       "price_count": 3412,
       "file": "wa/latest.json",
-      "checksum": "67935ffd",
+      "checksum": "138934f8",
       "size_bytes": 514687
     }
   },

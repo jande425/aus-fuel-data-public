@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-22T17:57:24Z",
+  "fetched_at": "2026-12-22T19:58:36Z",
   "station_count": 708,
   "fuel_types": [
     "E10",
@@ -2422,10 +2422,10 @@
       "address": "239 Henley Beach Rd, SA 5031",
       "state": "SA",
       "prices": {
-        "U91": 184.5,
-        "U98": 206.5
+        "U91": 189.5,
+        "U98": 211.5
       },
-      "updated": "2026-12-21T10:10:23Z",
+      "updated": "2026-12-22T18:33:01Z",
       "lat": -34.92446701859921,
       "lng": 138.55422872883605,
       "unavailable_fuels": [
@@ -6817,16 +6817,14 @@
       "address": "Stuart Highway, SA 5724",
       "state": "SA",
       "prices": {
+        "U91": 253.0,
         "Diesel": 285.0,
         "LPG": 199.0,
         "U98": 265.0
       },
-      "updated": "2026-12-17T01:26:51Z",
+      "updated": "2026-12-22T19:07:54Z",
       "lat": -27.303919,
-      "lng": 133.622679,
-      "unavailable_fuels": [
-        "U91"
-      ]
+      "lng": 133.622679
     },
     {
       "brand": "On the Run",
@@ -7920,11 +7918,11 @@
       "address": "404-406 Churchill Road, SA 5084",
       "state": "SA",
       "prices": {
-        "U91": 178.7,
-        "U98": 198.7,
-        "Premium Diesel": 218.7
+        "U91": 182.7,
+        "U98": 202.7,
+        "Premium Diesel": 222.7
       },
-      "updated": "2026-12-20T22:16:56Z",
+      "updated": "2026-12-22T19:21:26Z",
       "lat": -34.8639728811947,
       "lng": 138.58272886725658
     },
@@ -8071,13 +8069,13 @@
       "address": "72-76 Onkaparinga Valley Road, SA 5244",
       "state": "SA",
       "prices": {
-        "U91": 191.9,
+        "U91": 193.9,
         "Diesel": 243.9,
-        "U95": 206.9,
-        "U98": 214.9,
+        "U95": 208.9,
+        "U98": 216.9,
         "Premium Diesel": 245.9
       },
-      "updated": "2026-12-21T01:48:24Z",
+      "updated": "2026-12-22T19:31:40Z",
       "lat": -34.950052,
       "lng": 138.876675,
       "unavailable_fuels": [

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T17:57:24Z",
-  "total_stations": 7938,
+  "last_updated": "2026-12-22T19:58:36Z",
+  "total_stations": 7937,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -21,56 +21,56 @@
       "station_count": 62,
       "price_count": 264,
       "file": "act/latest.json",
-      "checksum": "517ca82f",
+      "checksum": "d2d0271d",
       "size_bytes": 25269
     },
     "NSW": {
-      "station_count": 2118,
-      "price_count": 8467,
+      "station_count": 2117,
+      "price_count": 8458,
       "file": "nsw/latest.json",
-      "checksum": "df80550c",
-      "size_bytes": 841631
+      "checksum": "48234e67",
+      "size_bytes": 841114
     },
     "NT": {
       "station_count": 209,
       "price_count": 565,
       "file": "nt/latest.json",
-      "checksum": "de963bb2",
+      "checksum": "1bfd10bd",
       "size_bytes": 78987
     },
     "QLD": {
       "station_count": 1787,
-      "price_count": 6936,
+      "price_count": 6937,
       "file": "qld/latest.json",
-      "checksum": "995e5d6d",
-      "size_bytes": 706334
+      "checksum": "4f8d2ae7",
+      "size_bytes": 706304
     },
     "SA": {
       "station_count": 708,
-      "price_count": 2503,
+      "price_count": 2504,
       "file": "sa/latest.json",
-      "checksum": "1f012ffa",
-      "size_bytes": 274379
+      "checksum": "49e79a7a",
+      "size_bytes": 274349
     },
     "TAS": {
       "station_count": 298,
       "price_count": 1445,
       "file": "tas/latest.json",
-      "checksum": "0d8aae83",
+      "checksum": "bf46b299",
       "size_bytes": 125614
     },
     "VIC": {
       "station_count": 1752,
       "price_count": 7160,
       "file": "vic/latest.json",
-      "checksum": "2684334f",
-      "size_bytes": 786471
+      "checksum": "99a5b7d4",
+      "size_bytes": 786496
     },
     "WA": {
       "station_count": 1004,
       "price_count": 3410,
       "file": "wa/latest.json",
-      "checksum": "7d039aed",
+      "checksum": "c7f2c7cd",
       "size_bytes": 514640
     }
   },

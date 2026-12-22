@@ -2,8 +2,8 @@
   "source": "TAS_FuelData",
   "version": 2,
   "state": "TAS",
-  "fetched_at": "2026-12-22T19:58:36Z",
-  "station_count": 298,
+  "fetched_at": "2026-12-22T20:39:16Z",
+  "station_count": 300,
   "fuel_types": [
     "E10",
     "U91",
@@ -654,14 +654,14 @@
       "state": "TAS",
       "prices": {
         "Diesel": 243.9,
-        "E10": 197.9,
+        "E10": 202.9,
         "LPG": 136.9,
-        "U98": 224.9,
+        "U98": 229.9,
         "Premium Diesel": 260.9,
         "U91": 203.9,
         "U95": 220.9
       },
-      "updated": "2026-12-21T19:05:49Z",
+      "updated": "2026-12-22T20:15:25Z",
       "lat": -41.1587,
       "lng": 146.184
     },
@@ -716,6 +716,23 @@
       "updated": "2026-12-22T19:15:26Z",
       "lat": -42.700453,
       "lng": 147.251113
+    },
+    {
+      "brand": "Shell Express",
+      "code": "TAS:46",
+      "name": "Shell Express Devonport",
+      "address": "22 Formby Road & Ashburner Street, Devonport TAS 7310",
+      "state": "TAS",
+      "prices": {
+        "Diesel": 263.4,
+        "E10": 205.9,
+        "U95": 237.4,
+        "U98": 244.9,
+        "U91": 219.9
+      },
+      "updated": "2026-12-21T19:15:26Z",
+      "lat": -41.187463,
+      "lng": 146.361823
     },
     {
       "brand": "Reddy Express",
@@ -869,6 +886,22 @@
       "updated": "2026-12-22T19:00:38Z",
       "lat": -41.441623,
       "lng": 147.162028
+    },
+    {
+      "brand": "Shell Express",
+      "code": "TAS:56",
+      "name": "Shell Express Sandy Bay",
+      "address": "142 Sandy Bay Road, Sandy Bay TAS 7005",
+      "state": "TAS",
+      "prices": {
+        "Diesel": 253.9,
+        "U95": 225.3,
+        "U98": 232.8,
+        "U91": 207.8
+      },
+      "updated": "2026-12-21T20:05:19Z",
+      "lat": -42.8937266,
+      "lng": 147.3261043
     },
     {
       "brand": "Reddy Express",
@@ -1983,11 +2016,11 @@
       "address": "19535 Bass Highway, Detention TAS 7321",
       "state": "TAS",
       "prices": {
-        "Diesel": 239.9,
+        "Diesel": 237.9,
         "U95": 212.9,
         "U91": 204.9
       },
-      "updated": "2026-12-14T23:26:16Z",
+      "updated": "2026-12-22T20:34:34Z",
       "lat": -40.8795371,
       "lng": 145.4479555
     },
@@ -2455,12 +2488,12 @@
       "state": "TAS",
       "prices": {
         "E10": 205.9,
-        "U95": 225.9,
-        "U98": 235.9,
+        "U95": 228.9,
+        "U98": 238.9,
         "Premium Diesel": 263.9,
-        "U91": 208.9
+        "U91": 211.9
       },
-      "updated": "2026-12-22T04:21:14Z",
+      "updated": "2026-12-22T20:16:26Z",
       "lat": -42.8971585,
       "lng": 147.323381
     },
@@ -2471,11 +2504,11 @@
       "address": "494 Main Road, Montrose TAS 7010",
       "state": "TAS",
       "prices": {
-        "U98": 226.9,
+        "U98": 225.9,
         "Premium Diesel": 261.9,
-        "U91": 200.9
+        "U91": 199.9
       },
-      "updated": "2026-12-21T18:18:26Z",
+      "updated": "2026-12-22T20:09:13Z",
       "lat": -42.8258365,
       "lng": 147.2657479
     },
@@ -4695,11 +4728,11 @@
       "address": "Beauty Point Service Station 227 Flinders ST, Beauty Point TAS 7270",
       "state": "TAS",
       "prices": {
-        "Diesel": 236.9,
-        "U98": 216.9,
-        "U91": 194.9
+        "Diesel": 233.9,
+        "U98": 214.9,
+        "U91": 199.9
       },
-      "updated": "2026-12-16T17:50:22Z",
+      "updated": "2026-12-22T20:21:26Z",
       "lat": -41.14849912,
       "lng": 146.81882738
     },
@@ -4965,7 +4998,7 @@
         "U91": 199.9,
         "U95": 219.9
       },
-      "updated": "2026-12-22T01:44:00Z",
+      "updated": "2026-12-22T20:09:10Z",
       "lat": -42.38446624,
       "lng": 147.00731589
     },

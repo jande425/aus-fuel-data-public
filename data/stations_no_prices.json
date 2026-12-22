@@ -1,22 +1,22 @@
 {
-  "fetched_at": "2026-12-22T19:58:36Z",
+  "fetched_at": "2026-12-22T20:39:16Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1258,
+  "station_count": 1262,
   "by_state": {
     "ACT": 16,
-    "NSW": 1167,
+    "NSW": 1169,
     "NT": 6,
     "QLD": 28,
     "SA": 19,
     "TAS": 1,
-    "VIC": 21
+    "VIC": 23
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 76,
+    "Reddy Express": 78,
     "Chargefox": 69,
     "Independent": 64,
     "7-Eleven": 63,
@@ -24,7 +24,7 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
+    "Ampol": 18,
     "Shell": 14,
     "Caltex": 12,
     "Solar Hub Charge": 11,
@@ -8535,6 +8535,15 @@
     },
     {
       "brand": "Reddy Express",
+      "code": "NSW:56",
+      "name": "Shell Reddy Express Inverell",
+      "address": "176 Otho St, Inverell NSW 2360",
+      "state": "NSW",
+      "lat": -29.778219,
+      "lng": 151.115549
+    },
+    {
+      "brand": "Reddy Express",
       "code": "NSW:169",
       "name": "Shell Reddy Express Killarney Vale",
       "address": "102 - 106 Wyong Road, Killarney Vale NSW 2261",
@@ -8622,6 +8631,15 @@
       "state": "NSW",
       "lat": -33.775212,
       "lng": 151.105289
+    },
+    {
+      "brand": "Reddy Express",
+      "code": "NSW:46",
+      "name": "Shell Reddy Express Merewether",
+      "address": "87 Llewellyn St (Cnr Glebe Rd), Merewether NSW 2291",
+      "state": "NSW",
+      "lat": -32.938146,
+      "lng": 151.749567
     },
     {
       "brand": "Reddy Express",
@@ -11294,6 +11312,37 @@
       "state": "TAS",
       "lat": -42.38449097,
       "lng": 147.00801474
+    },
+    {
+      "brand": "Ampol",
+      "code": "VIC:qTss8+xUe0X5zdAIow7v5TlEDnlhObUrFsPcYyalllU=",
+      "name": "Ampol Foodary Tallarook (north Bound)",
+      "address": "2 Hume Fwy, TALLAROOK, 3659",
+      "state": "VIC",
+      "lat": -37.06361016140447,
+      "lng": 145.100401094373,
+      "unavailable_fuels": [
+        "Diesel",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Ampol",
+      "code": "VIC:3AGzyKzDZcb0H75lydSKseD23dyBlUFmMZzfUhZrhnc=",
+      "name": "Ampol Foodary Tallarook (south Bound)",
+      "address": "Hume FWY, Tallarook, 3659",
+      "state": "VIC",
+      "lat": -37.0629444231032,
+      "lng": 145.1018376788106,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Independent",

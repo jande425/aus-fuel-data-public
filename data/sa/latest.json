@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-23T11:43:49Z",
-  "station_count": 707,
+  "fetched_at": "2026-12-23T16:52:21Z",
+  "station_count": 708,
   "fuel_types": [
     "E10",
     "U91",
@@ -180,12 +180,12 @@
       "address": "351 Prospect Rd, SA 5084",
       "state": "SA",
       "prices": {
-        "U91": 174.9,
-        "U95": 184.9,
-        "U98": 194.9,
-        "Premium Diesel": 209.9
+        "U91": 184.9,
+        "U95": 194.9,
+        "U98": 204.9,
+        "Premium Diesel": 219.9
       },
-      "updated": "2026-12-23T09:46:46Z",
+      "updated": "2026-12-23T11:50:01Z",
       "lat": -34.86355166281097,
       "lng": 138.59275236441806
     },
@@ -1601,6 +1601,21 @@
       "updated": "2026-12-23T04:15:28Z",
       "lat": -34.924542,
       "lng": 138.549399
+    },
+    {
+      "brand": "X Convenience",
+      "code": "SA:61501190",
+      "name": "X Convenience Brooklyn Park",
+      "address": "299 Henley Beach Road, SA 5032",
+      "state": "SA",
+      "prices": {
+        "U91": 189.9,
+        "U98": 213.9,
+        "Premium Diesel": 233.9
+      },
+      "updated": "2026-12-23T12:45:31Z",
+      "lat": -34.924992,
+      "lng": 138.547632
     },
     {
       "brand": "Caltex",

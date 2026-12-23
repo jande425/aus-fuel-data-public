@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-23T11:43:49Z",
+  "fetched_at": "2026-12-23T16:52:21Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1264,
+  "station_count": 1261,
   "by_state": {
     "ACT": 16,
-    "NSW": 1169,
+    "NSW": 1168,
     "NT": 6,
     "QLD": 28,
-    "SA": 21,
+    "SA": 20,
     "TAS": 1,
-    "VIC": 23
+    "VIC": 22
   },
   "by_brand": {
     "Exploren": 236,
@@ -24,7 +24,7 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 19,
+    "Ampol": 18,
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
@@ -38,9 +38,9 @@
     "Everty": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "Ampol Foodary": 3,
     "EG Ampol": 3,
     "Metro Petroleum": 3,
+    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Solo": 2,
     "Lowes": 1,
@@ -52,7 +52,6 @@
     "IOR": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "X Convenience": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -2323,15 +2322,6 @@
       "state": "NSW",
       "lat": -32.54549,
       "lng": 151.149261
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:2608",
-      "name": "Ampol Foodary Thornleigh",
-      "address": "200-202 Pennant Hills Road, THORNLEIGH NSW 2120",
-      "state": "NSW",
-      "lat": -33.7266,
-      "lng": 151.08363
     },
     {
       "brand": "Ampol",
@@ -11322,20 +11312,6 @@
       "lng": 139.597512
     },
     {
-      "brand": "X Convenience",
-      "code": "SA:61501190",
-      "name": "X Convenience Brooklyn Park",
-      "address": "299 Henley Beach Road, SA 5032",
-      "state": "SA",
-      "lat": -34.924992,
-      "lng": 138.547632,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "Ampol",
       "code": "TAS:20094",
       "name": "Ampol IGA Bothwell",
@@ -11343,21 +11319,6 @@
       "state": "TAS",
       "lat": -42.38449097,
       "lng": 147.00801474
-    },
-    {
-      "brand": "Ampol",
-      "code": "VIC:yfl24Nk2mwYV5r/Y30MtHpr7mft5ca6FdLnnFKDT2P4=",
-      "name": "Ampol Foodary Sandringham",
-      "address": "73 Beach Road, Sandringham, 3191",
-      "state": "VIC",
-      "lat": -37.9446886,
-      "lng": 144.9989682,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "Ampol",

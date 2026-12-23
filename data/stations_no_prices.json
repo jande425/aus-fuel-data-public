@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-23T19:39:39Z",
+  "fetched_at": "2026-12-23T22:30:08Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1262,
+  "station_count": 1264,
   "by_state": {
     "ACT": 16,
-    "NSW": 1168,
-    "NT": 6,
+    "NSW": 1171,
+    "NT": 7,
     "QLD": 28,
     "SA": 20,
     "TAS": 1,
-    "VIC": 23
+    "VIC": 21
   },
   "by_brand": {
     "Exploren": 236,
@@ -20,7 +20,7 @@
     "Chargefox": 69,
     "Independent": 64,
     "7-Eleven": 64,
-    "BP": 51,
+    "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -31,20 +31,20 @@
     "EVUp": 9,
     "Mobil": 9,
     "Metro Fuel": 8,
-    "United": 8,
     "Evie Networks": 7,
+    "United": 7,
     "Pearl Energy": 5,
+    "Liberty": 5,
+    "Ampol Foodary": 4,
     "Budget": 4,
     "Everty": 4,
-    "Liberty": 4,
     "Speedway": 4,
     "EG Ampol": 3,
-    "Ampol Foodary": 3,
     "Metro Petroleum": 3,
-    "U-Go": 2,
     "Puma Energy": 2,
     "Solo": 2,
     "Lowes": 1,
+    "U-Go": 1,
     "Westside": 1,
     "Shell Express": 1,
     "Transwest Fuels": 1,
@@ -2298,6 +2298,15 @@
     },
     {
       "brand": "Ampol Foodary",
+      "code": "NSW:2204",
+      "name": "Ampol Foodary Concord",
+      "address": "87-89 Parramatta Rd, CONCORD NSW 2137",
+      "state": "NSW",
+      "lat": -33.867895,
+      "lng": 151.099444
+    },
+    {
+      "brand": "Ampol Foodary",
       "code": "NSW:20046",
       "name": "Ampol Foodary Halfway Creek",
       "address": "50 Kungala RD, Halfway Creek NSW 2460",
@@ -2871,6 +2880,15 @@
       "state": "NSW",
       "lat": -33.701788,
       "lng": 150.581847
+    },
+    {
+      "brand": "BP",
+      "code": "NSW:21013",
+      "name": "BP St Marys (Forrester Rd)",
+      "address": "120-128 Forrester RD, ST Marys NSW 2760",
+      "state": "NSW",
+      "lat": -33.755235,
+      "lng": 150.775288
     },
     {
       "brand": "BP",
@@ -6237,6 +6255,15 @@
       "state": "NSW",
       "lat": -32.771246,
       "lng": 151.302899
+    },
+    {
+      "brand": "Liberty",
+      "code": "NSW:21014",
+      "name": "Liberty Coonabarabran",
+      "address": "51 Charles ST, Coonabarabran NSW 2357",
+      "state": "NSW",
+      "lat": -31.271597,
+      "lng": 149.279637
     },
     {
       "brand": "Liberty",
@@ -10766,6 +10793,15 @@
       "lng": 134.528786
     },
     {
+      "brand": "BP",
+      "code": "NT:08220219",
+      "name": "The Bark Hut Inn",
+      "address": "3737 Arnhem Highway, Mount Bundey, 0822, NT",
+      "state": "NT",
+      "lat": -12.9001,
+      "lng": 131.67569
+    },
+    {
       "brand": "7-Eleven",
       "code": "QLD:61401471",
       "name": "7-Eleven Algester",
@@ -11605,37 +11641,6 @@
       "lng": 143.14631006,
       "unavailable_fuels": [
         "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "VIC:rLIVsaVU98Jc1YWX1zh6IXpiGo3iOuDpDp18c0DlYV0=",
-      "name": "U-Go Sandown",
-      "address": "754-768 Princes Highway, Springvale, 3171",
-      "state": "VIC",
-      "lat": -37.94125298682813,
-      "lng": 145.16679342589447,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "United",
-      "code": "VIC:wilMqAlyseMMWLDwU53a3uDF+Tv2tEBa6DzHPi6Sx7Q=",
-      "name": "United Moorooduc",
-      "address": "1051 Moorooduc Highway, Moorooduc, 3933",
-      "state": "VIC",
-      "lat": -38.25831787,
-      "lng": 145.07725075,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "LPG",
         "U91",
         "U98"
       ]

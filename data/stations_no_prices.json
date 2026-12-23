@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-23T02:43:09Z",
+  "fetched_at": "2026-12-23T08:43:15Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1264,
   "by_state": {
     "ACT": 16,
-    "NSW": 1168,
+    "NSW": 1170,
     "NT": 6,
-    "QLD": 29,
-    "SA": 20,
+    "QLD": 28,
+    "SA": 21,
     "TAS": 1,
-    "VIC": 24
+    "VIC": 22
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 78,
+    "Reddy Express": 79,
     "Chargefox": 69,
-    "7-Eleven": 66,
+    "7-Eleven": 65,
     "Independent": 64,
     "BP": 51,
     "NRMA": 45,
@@ -31,18 +31,18 @@
     "EVUp": 9,
     "Mobil": 9,
     "Metro Fuel": 8,
+    "United": 8,
     "Evie Networks": 7,
-    "United": 7,
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
     "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "Solo": 3,
     "Metro Petroleum": 3,
     "Ampol Foodary": 2,
     "Puma Energy": 2,
+    "Solo": 2,
     "Lowes": 1,
     "U-Go": 1,
     "Westside": 1,
@@ -51,8 +51,8 @@
     "PK's": 1,
     "IOR": 1,
     "Arko Energy": 1,
-    "Freedom Fuels": 1,
     "Pacific Fuel Solutions": 1,
+    "X Convenience": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -2317,12 +2317,12 @@
     },
     {
       "brand": "Ampol Foodary",
-      "code": "NSW:18110",
-      "name": "Ampol Foodary Yass",
-      "address": "228 Comur Street, YASS NSW 2582",
+      "code": "NSW:2025",
+      "name": "Ampol Foodary Mcdougalls Hill",
+      "address": "4949 New England Hwy, McDougalls Hill NSW 2330",
       "state": "NSW",
-      "lat": -34.84428,
-      "lng": 148.913971
+      "lat": -32.54549,
+      "lng": 151.149261
     },
     {
       "brand": "Ampol",
@@ -4384,6 +4384,15 @@
       "state": "NSW",
       "lat": -33.90031,
       "lng": 151.065549
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:664",
+      "name": "EG Ampol Newport",
+      "address": "348 Barrenjoey Road, Newport NSW 2106",
+      "state": "NSW",
+      "lat": -33.655608,
+      "lng": 151.320225
     },
     {
       "brand": "EG Ampol",
@@ -8437,15 +8446,6 @@
     },
     {
       "brand": "Reddy Express",
-      "code": "NSW:347",
-      "name": "Shell Reddy Express Forster",
-      "address": "2 The Lakes Way, Forster NSW 2428",
-      "state": "NSW",
-      "lat": -32.194513,
-      "lng": 152.514473
-    },
-    {
-      "brand": "Reddy Express",
       "code": "NSW:26",
       "name": "Shell Reddy Express Gilgandra",
       "address": "Portion 101 Newell Highway (Cnr Tooraweenah Road), Gilgandra NSW 2827",
@@ -8752,6 +8752,15 @@
     },
     {
       "brand": "Reddy Express",
+      "code": "NSW:447",
+      "name": "Shell Reddy Express Randwick Frenchmans",
+      "address": "Frenchmans Rd & Clovelly Rd, Randwick NSW 2031",
+      "state": "NSW",
+      "lat": -33.908364,
+      "lng": 151.247674
+    },
+    {
+      "brand": "Reddy Express",
       "code": "NSW:62",
       "name": "Shell Reddy Express Ryde",
       "address": "45 Lane Cove Rd & Myra Ave, Ryde NSW 2112",
@@ -8848,6 +8857,15 @@
       "state": "NSW",
       "lat": -34.026377,
       "lng": 151.120108
+    },
+    {
+      "brand": "Reddy Express",
+      "code": "NSW:591",
+      "name": "Shell Reddy Express Thornleigh",
+      "address": "188-190 Pennant Hills Rd, Thornleigh NSW 2120",
+      "state": "NSW",
+      "lat": -33.725031,
+      "lng": 151.085021
     },
     {
       "brand": "Reddy Express",
@@ -10767,6 +10785,22 @@
       "lng": 134.528786
     },
     {
+      "brand": "7-Eleven",
+      "code": "QLD:61401471",
+      "name": "7-Eleven Algester",
+      "address": "169 Algester Rd & Ridgewood Rd, QLD 4115",
+      "state": "QLD",
+      "lat": -27.612647,
+      "lng": 153.039653,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -10858,20 +10892,6 @@
       "state": "QLD",
       "lat": -24.865276497096275,
       "lng": 151.1198653325062
-    },
-    {
-      "brand": "Freedom Fuels",
-      "code": "QLD:61402484",
-      "name": "Freedom Fuels Pittsworth",
-      "address": "1 Murray St & Railway St, QLD 4356",
-      "state": "QLD",
-      "lat": -27.714199,
-      "lng": 151.637173,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
-      ]
     },
     {
       "brand": "Independent",
@@ -11021,20 +11041,6 @@
       "lng": 149.163056,
       "unavailable_fuels": [
         "Diesel"
-      ]
-    },
-    {
-      "brand": "Solo",
-      "code": "QLD:61402129",
-      "name": "Solo Southport",
-      "address": "64 Ferry Rd, QLD 4215",
-      "state": "QLD",
-      "lat": -27.976853,
-      "lng": 153.411357,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95"
       ]
     },
     {
@@ -11325,6 +11331,20 @@
       "lng": 139.597512
     },
     {
+      "brand": "X Convenience",
+      "code": "SA:61501190",
+      "name": "X Convenience Brooklyn Park",
+      "address": "299 Henley Beach Road, SA 5032",
+      "state": "SA",
+      "lat": -34.924992,
+      "lng": 138.547632,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "TAS:20094",
       "name": "Ampol IGA Bothwell",
@@ -11332,37 +11352,6 @@
       "state": "TAS",
       "lat": -42.38449097,
       "lng": 147.00801474
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
-      "name": "7-Eleven Hoppers Crossing Central",
-      "address": "289-293 Derrimut Road, Hoppers Crossing, 3029",
-      "state": "VIC",
-      "lat": -37.86298282,
-      "lng": 144.68437998,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:yHCDr5aBaFOH49hwQ885TrY3xXmG9QI8QWyBaa2lodc=",
-      "name": "7-Eleven Sunbury",
-      "address": "720 Sunbury Road, Sunbury, 3429",
-      "state": "VIC",
-      "lat": -37.59235782,
-      "lng": 144.756071,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "Ampol",
@@ -11463,21 +11452,6 @@
       "lng": 144.72831692,
       "unavailable_fuels": [
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "VIC:9LhaBDjISWESs68424f3gK6ysAGx6UsIgmsh6AASo+g=",
-      "name": "EG Ampol Forest Hill",
-      "address": "270 Canterbury Road, Forest Hills, 3131",
-      "state": "VIC",
-      "lat": -37.834303010647666,
-      "lng": 145.1636966968112,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },
@@ -11664,6 +11638,22 @@
       "lng": 143.14631006,
       "unavailable_fuels": [
         "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "United",
+      "code": "VIC:wilMqAlyseMMWLDwU53a3uDF+Tv2tEBa6DzHPi6Sx7Q=",
+      "name": "United Moorooduc",
+      "address": "1051 Moorooduc Highway, Moorooduc, 3933",
+      "state": "VIC",
+      "lat": -38.25831787,
+      "lng": 145.07725075,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "LPG",
         "U91",
         "U98"
       ]

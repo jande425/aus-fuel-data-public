@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-23T09:29:30Z",
+  "fetched_at": "2026-12-23T11:43:49Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1265,
+  "station_count": 1264,
   "by_state": {
     "ACT": 16,
-    "NSW": 1170,
+    "NSW": 1169,
     "NT": 6,
     "QLD": 28,
     "SA": 21,
@@ -16,7 +16,7 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 79,
+    "Reddy Express": 78,
     "Chargefox": 69,
     "7-Eleven": 65,
     "Independent": 64,
@@ -36,11 +36,11 @@
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
-    "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
+    "Ampol Foodary": 3,
+    "EG Ampol": 3,
     "Metro Petroleum": 3,
-    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Solo": 2,
     "Lowes": 1,
@@ -2325,6 +2325,15 @@
       "lng": 151.149261
     },
     {
+      "brand": "Ampol Foodary",
+      "code": "NSW:2608",
+      "name": "Ampol Foodary Thornleigh",
+      "address": "200-202 Pennant Hills Road, THORNLEIGH NSW 2120",
+      "state": "NSW",
+      "lat": -33.7266,
+      "lng": 151.08363
+    },
+    {
       "brand": "Ampol",
       "code": "NSW:20051",
       "name": "Ampol Guyra",
@@ -4384,15 +4393,6 @@
       "state": "NSW",
       "lat": -33.90031,
       "lng": 151.065549
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:664",
-      "name": "EG Ampol Newport",
-      "address": "348 Barrenjoey Road, Newport NSW 2106",
-      "state": "NSW",
-      "lat": -33.655608,
-      "lng": 151.320225
     },
     {
       "brand": "EG Ampol",
@@ -8749,15 +8749,6 @@
       "state": "NSW",
       "lat": -33.985745,
       "lng": 151.147385
-    },
-    {
-      "brand": "Reddy Express",
-      "code": "NSW:447",
-      "name": "Shell Reddy Express Randwick Frenchmans",
-      "address": "Frenchmans Rd & Clovelly Rd, Randwick NSW 2031",
-      "state": "NSW",
-      "lat": -33.908364,
-      "lng": 151.247674
     },
     {
       "brand": "Reddy Express",

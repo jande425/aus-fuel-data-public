@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-23T17:53:21Z",
+  "fetched_at": "2026-12-23T19:39:39Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1260,
+  "station_count": 1262,
   "by_state": {
     "ACT": 16,
-    "NSW": 1167,
+    "NSW": 1168,
     "NT": 6,
     "QLD": 28,
     "SA": 20,
     "TAS": 1,
-    "VIC": 22
+    "VIC": 23
   },
   "by_brand": {
     "Exploren": 236,
@@ -39,12 +39,12 @@
     "Liberty": 4,
     "Speedway": 4,
     "EG Ampol": 3,
+    "Ampol Foodary": 3,
     "Metro Petroleum": 3,
-    "Ampol Foodary": 2,
+    "U-Go": 2,
     "Puma Energy": 2,
     "Solo": 2,
     "Lowes": 1,
-    "U-Go": 1,
     "Westside": 1,
     "Shell Express": 1,
     "Transwest Fuels": 1,
@@ -2313,6 +2313,15 @@
       "state": "NSW",
       "lat": -32.54549,
       "lng": 151.149261
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:833",
+      "name": "Ampol Foodary Pendle Hill",
+      "address": "602-606 Great Western Hwy, Pendle Hill NSW 2145",
+      "state": "NSW",
+      "lat": -33.808324,
+      "lng": 150.942036
     },
     {
       "brand": "Ampol",
@@ -11597,6 +11606,21 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "U-Go",
+      "code": "VIC:rLIVsaVU98Jc1YWX1zh6IXpiGo3iOuDpDp18c0DlYV0=",
+      "name": "U-Go Sandown",
+      "address": "754-768 Princes Highway, Springvale, 3171",
+      "state": "VIC",
+      "lat": -37.94125298682813,
+      "lng": 145.16679342589447,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
         "U98"
       ]
     },

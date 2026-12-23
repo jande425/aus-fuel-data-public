@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-22T20:39:16Z",
+  "fetched_at": "2026-12-23T00:26:06Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1262,
+  "station_count": 1266,
   "by_state": {
     "ACT": 16,
     "NSW": 1169,
     "NT": 6,
     "QLD": 28,
-    "SA": 19,
+    "SA": 21,
     "TAS": 1,
-    "VIC": 23
+    "VIC": 25
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,15 +18,15 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
-    "Independent": 64,
-    "7-Eleven": 63,
+    "Independent": 65,
+    "7-Eleven": 64,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 18,
     "Shell": 14,
-    "Caltex": 12,
+    "Caltex": 13,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
     "EVUp": 9,
@@ -36,9 +36,9 @@
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
+    "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
-    "EG Ampol": 3,
     "Solo": 3,
     "Metro Petroleum": 3,
     "Ampol Foodary": 2,
@@ -11091,6 +11091,21 @@
       ]
     },
     {
+      "brand": "Caltex",
+      "code": "SA:61577064",
+      "name": "Caltex Woodville",
+      "address": "827-837 Port Road, SA 5011",
+      "state": "SA",
+      "lat": -34.878131,
+      "lng": 138.532059,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "SA:61501546",
       "name": "Cape Jervis Tavern And General Store",
@@ -11172,6 +11187,20 @@
       "lng": 138.708745,
       "unavailable_fuels": [
         "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Independent",
+      "code": "SA:61577437",
+      "name": "K&S Fuels Robe Pitstop and Boat Wash",
+      "address": "95 Millicent Rd, SA 5276",
+      "state": "SA",
+      "lat": -37.16843735402384,
+      "lng": 139.7872199191074,
+      "unavailable_fuels": [
+        "Premium Diesel",
         "U91",
         "U98"
       ]
@@ -11314,6 +11343,21 @@
       "lng": 147.00801474
     },
     {
+      "brand": "7-Eleven",
+      "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
+      "name": "7-Eleven Hoppers Crossing Central",
+      "address": "289-293 Derrimut Road, Hoppers Crossing, 3029",
+      "state": "VIC",
+      "lat": -37.86298282,
+      "lng": 144.68437998,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "VIC:qTss8+xUe0X5zdAIow7v5TlEDnlhObUrFsPcYyalllU=",
       "name": "Ampol Foodary Tallarook (north Bound)",
@@ -11426,6 +11470,21 @@
       "lng": 144.72831692,
       "unavailable_fuels": [
         "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "VIC:9LhaBDjISWESs68424f3gK6ysAGx6UsIgmsh6AASo+g=",
+      "name": "EG Ampol Forest Hill",
+      "address": "270 Canterbury Road, Forest Hills, 3131",
+      "state": "VIC",
+      "lat": -37.834303010647666,
+      "lng": 145.1636966968112,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
         "U98"
       ]
     },

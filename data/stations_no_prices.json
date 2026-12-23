@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-23T00:57:55Z",
+  "fetched_at": "2026-12-23T02:43:09Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1265,
+  "station_count": 1264,
   "by_state": {
     "ACT": 16,
     "NSW": 1168,
     "NT": 6,
-    "QLD": 28,
-    "SA": 21,
+    "QLD": 29,
+    "SA": 20,
     "TAS": 1,
-    "VIC": 25
+    "VIC": 24
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,25 +18,25 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
-    "Independent": 65,
-    "7-Eleven": 64,
+    "7-Eleven": 66,
+    "Independent": 64,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 18,
-    "Caltex": 13,
-    "Shell": 13,
+    "Caltex": 12,
+    "Shell": 12,
     "Solar Hub Charge": 11,
     "EVUp": 9,
     "Mobil": 9,
     "Metro Fuel": 8,
     "Evie Networks": 7,
     "United": 7,
-    "EG Ampol": 5,
     "Pearl Energy": 5,
     "Budget": 4,
     "Everty": 4,
+    "EG Ampol": 4,
     "Liberty": 4,
     "Speedway": 4,
     "Solo": 3,
@@ -51,6 +51,7 @@
     "PK's": 1,
     "IOR": 1,
     "Arko Energy": 1,
+    "Freedom Fuels": 1,
     "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
   },
@@ -594,6 +595,15 @@
       "state": "NSW",
       "lat": -33.951306,
       "lng": 151.24905
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "NSW:17120",
+      "name": "7-Eleven McGraths Hill",
+      "address": "142 Windsor RD, Mcgraths Hill NSW 2756",
+      "state": "NSW",
+      "lat": -33.616849,
+      "lng": 150.834184
     },
     {
       "brand": "7-Eleven",
@@ -4383,15 +4393,6 @@
       "state": "NSW",
       "lat": -33.700918,
       "lng": 151.299765
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:518",
-      "name": "EG Ampol Windsor",
-      "address": "11 Macquarie Street, Windsor NSW 2756",
-      "state": "NSW",
-      "lat": -33.605672,
-      "lng": 150.823313
     },
     {
       "brand": "EVUp",
@@ -10859,6 +10860,20 @@
       "lng": 151.1198653325062
     },
     {
+      "brand": "Freedom Fuels",
+      "code": "QLD:61402484",
+      "name": "Freedom Fuels Pittsworth",
+      "address": "1 Murray St & Railway St, QLD 4356",
+      "state": "QLD",
+      "lat": -27.714199,
+      "lng": 151.637173,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "QLD:61402451",
       "name": "Independent Capella",
@@ -11079,21 +11094,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91"
-      ]
-    },
-    {
-      "brand": "Caltex",
-      "code": "SA:61577064",
-      "name": "Caltex Woodville",
-      "address": "827-837 Port Road, SA 5011",
-      "state": "SA",
-      "lat": -34.878131,
-      "lng": 138.532059,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
       ]
     },
     {
@@ -11349,6 +11349,22 @@
       ]
     },
     {
+      "brand": "7-Eleven",
+      "code": "VIC:yHCDr5aBaFOH49hwQ885TrY3xXmG9QI8QWyBaa2lodc=",
+      "name": "7-Eleven Sunbury",
+      "address": "720 Sunbury Road, Sunbury, 3429",
+      "state": "VIC",
+      "lat": -37.59235782,
+      "lng": 144.756071,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "VIC:qTss8+xUe0X5zdAIow7v5TlEDnlhObUrFsPcYyalllU=",
       "name": "Ampol Foodary Tallarook (north Bound)",
@@ -11387,20 +11403,6 @@
       "state": "VIC",
       "lat": -35.9831608,
       "lng": 142.91046439,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Independent",
-      "code": "VIC:+3ilgEq9OuCV9hrPLrdOvkQjhTZA8qaBtvRvlUCZQtM=",
-      "name": "Bundalong Riverside Resort",
-      "address": "44 Old Murray Valley Highway, BRIMIN, 3685",
-      "state": "VIC",
-      "lat": -36.06930787,
-      "lng": 146.20500883,
       "unavailable_fuels": [
         "Diesel",
         "U91",
@@ -11506,20 +11508,6 @@
         "Diesel",
         "E10",
         "U91"
-      ]
-    },
-    {
-      "brand": "Shell",
-      "code": "VIC:hdaY5+3AfuxwhKsSELWVJ86JRSUtllK03m5SFkV26/M=",
-      "name": "Loch Motors",
-      "address": "29 Victoria Road, LOCH, 3945",
-      "state": "VIC",
-      "lat": -38.36853234,
-      "lng": 145.70633656,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U98"
       ]
     },
     {

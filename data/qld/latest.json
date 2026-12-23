@@ -2,7 +2,7 @@
   "source": "QLD_FuelData",
   "version": 2,
   "state": "QLD",
-  "fetched_at": "2026-12-23T16:52:21Z",
+  "fetched_at": "2026-12-23T17:53:21Z",
   "station_count": 1787,
   "fuel_types": [
     "E10",
@@ -1384,12 +1384,14 @@
         "U91": 184.9,
         "U95": 196.9,
         "U98": 199.9,
-        "E10": 182.9,
-        "Premium Diesel": 219.9
+        "E10": 182.9
       },
       "updated": "2026-12-22T09:12:13Z",
       "lat": -27.696645,
-      "lng": 153.038101
+      "lng": 153.038101,
+      "unavailable_fuels": [
+        "Premium Diesel"
+      ]
     },
     {
       "brand": "BP",
@@ -3212,10 +3214,10 @@
       "state": "QLD",
       "prices": {
         "U91": 185.3,
-        "Diesel": 222.9,
+        "Diesel": 231.9,
         "U95": 201.5
       },
-      "updated": "2026-12-23T07:57:46Z",
+      "updated": "2026-12-23T17:10:00Z",
       "lat": -27.621481,
       "lng": 152.789444
     },

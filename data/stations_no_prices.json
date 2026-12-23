@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-23T16:52:21Z",
+  "fetched_at": "2026-12-23T17:53:21Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1261,
+  "station_count": 1260,
   "by_state": {
     "ACT": 16,
-    "NSW": 1168,
+    "NSW": 1167,
     "NT": 6,
     "QLD": 28,
     "SA": 20,
@@ -18,8 +18,8 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
-    "7-Eleven": 65,
     "Independent": 64,
+    "7-Eleven": 64,
     "BP": 51,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -594,15 +594,6 @@
       "state": "NSW",
       "lat": -33.951306,
       "lng": 151.24905
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "NSW:17120",
-      "name": "7-Eleven McGraths Hill",
-      "address": "142 Windsor RD, Mcgraths Hill NSW 2756",
-      "state": "NSW",
-      "lat": -33.616849,
-      "lng": 150.834184
     },
     {
       "brand": "7-Eleven",

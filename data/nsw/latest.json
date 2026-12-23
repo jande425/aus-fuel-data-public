@@ -2,8 +2,8 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-23T16:52:21Z",
-  "station_count": 2115,
+  "fetched_at": "2026-12-23T17:53:21Z",
+  "station_count": 2116,
   "fuel_types": [
     "E10",
     "U91",
@@ -3412,6 +3412,22 @@
     },
     {
       "brand": "7-Eleven",
+      "code": "NSW:17120",
+      "name": "7-Eleven McGraths Hill",
+      "address": "142 Windsor RD, Mcgraths Hill NSW 2756",
+      "state": "NSW",
+      "prices": {
+        "E10": 192.9,
+        "U98": 220.9,
+        "Premium Diesel": 239.9,
+        "U91": 194.9
+      },
+      "updated": "2026-12-23T17:17:50Z",
+      "lat": -33.616849,
+      "lng": 150.834184
+    },
+    {
+      "brand": "7-Eleven",
       "code": "NSW:17121",
       "name": "7-Eleven Paddington",
       "address": "Cnr Oxford St & Greens Rd, PADDINGTON NSW 2021",
@@ -3768,13 +3784,13 @@
       "address": "515 Bunnerong Rd, MATRAVILLE NSW 2036",
       "state": "NSW",
       "prices": {
-        "E10": 197.9,
-        "U95": 216.9,
-        "U98": 225.9,
+        "E10": 196.9,
+        "U95": 215.9,
+        "U98": 224.9,
         "Premium Diesel": 239.9,
-        "U91": 199.9
+        "U91": 198.9
       },
-      "updated": "2026-12-23T08:51:12Z",
+      "updated": "2026-12-23T17:06:13Z",
       "lat": -33.959435,
       "lng": 151.231759
     },
@@ -5519,13 +5535,13 @@
       "address": "7 Raby RD, Leppington NSW 2179",
       "state": "NSW",
       "prices": {
-        "E10": 200.9,
-        "U95": 219.9,
-        "U98": 228.9,
+        "E10": 199.9,
+        "U95": 218.9,
+        "U98": 227.9,
         "Premium Diesel": 257.9,
-        "U91": 202.9
+        "U91": 201.9
       },
-      "updated": "2026-12-23T08:42:12Z",
+      "updated": "2026-12-23T17:09:13Z",
       "lat": -33.99533,
       "lng": 150.789746
     },
@@ -11032,13 +11048,13 @@
       "address": "4 Lancaster ST, Ingleburn NSW 2565",
       "state": "NSW",
       "prices": {
-        "E10": 196.9,
-        "U95": 215.9,
-        "U98": 224.9,
+        "E10": 197.9,
+        "U95": 216.9,
+        "U98": 225.9,
         "Premium Diesel": 243.9,
-        "U91": 198.9
+        "U91": 199.9
       },
-      "updated": "2026-12-22T19:24:14Z",
+      "updated": "2026-12-23T17:45:19Z",
       "lat": -33.98962,
       "lng": 150.866728
     },
@@ -12757,13 +12773,13 @@
       "address": "45 Spit Road, Mosman NSW 2088",
       "state": "NSW",
       "prices": {
-        "E10": 198.9,
-        "U95": 217.9,
-        "U98": 226.9,
+        "E10": 197.9,
+        "U95": 216.9,
+        "U98": 225.9,
         "Premium Diesel": 251.9,
-        "U91": 200.9
+        "U91": 199.9
       },
-      "updated": "2026-12-23T09:15:17Z",
+      "updated": "2026-12-23T17:42:12Z",
       "lat": -33.823058,
       "lng": 151.243459
     },
@@ -12908,13 +12924,13 @@
       "address": "56 Leabons Lane (Corner Blacktown Road), Blacktown East NSW 2148",
       "state": "NSW",
       "prices": {
-        "E10": 195.9,
+        "E10": 196.9,
         "LPG": 117.9,
-        "U98": 223.9,
+        "U98": 224.9,
         "Premium Diesel": 245.9,
-        "U91": 197.9
+        "U91": 198.9
       },
-      "updated": "2026-12-23T09:18:11Z",
+      "updated": "2026-12-23T17:45:19Z",
       "lat": -33.780107,
       "lng": 150.920677
     },
@@ -13635,13 +13651,13 @@
       "address": "Corner Pacific Highway and Boundary Street, Roseville NSW 2069",
       "state": "NSW",
       "prices": {
-        "E10": 201.9,
+        "E10": 200.9,
         "LPG": 112.7,
-        "U98": 223.9,
+        "U98": 222.9,
         "Premium Diesel": 245.9,
-        "U91": 203.9
+        "U91": 202.9
       },
-      "updated": "2026-12-23T08:51:12Z",
+      "updated": "2026-12-23T17:06:13Z",
       "lat": -33.78742,
       "lng": 151.17982
     },
@@ -19237,11 +19253,11 @@
       "state": "NSW",
       "prices": {
         "E10": 184.9,
-        "U98": 208.5,
+        "U98": 210.9,
         "Premium Diesel": 222.9,
         "U91": 186.9
       },
-      "updated": "2026-12-23T07:24:29Z",
+      "updated": "2026-12-23T17:44:51Z",
       "lat": -34.559476,
       "lng": 150.859503
     },
@@ -22472,13 +22488,13 @@
       "address": "Hume Highway, TARCUTTA NSW 2652",
       "state": "NSW",
       "prices": {
-        "Diesel": 236.9,
+        "Diesel": 238.9,
         "LPG": 126.9,
         "U98": 222.9,
-        "Premium Diesel": 239.9,
+        "Premium Diesel": 241.9,
         "U91": 199.9
       },
-      "updated": "2026-12-17T17:45:05Z",
+      "updated": "2026-12-23T17:40:21Z",
       "lat": -35.27747,
       "lng": 147.73585
     },
@@ -22505,11 +22521,11 @@
       "state": "NSW",
       "prices": {
         "LPG": 126.9,
-        "U98": 222.9,
-        "Premium Diesel": 237.9,
-        "U91": 199.9
+        "U98": 225.9,
+        "Premium Diesel": 239.9,
+        "U91": 202.9
       },
-      "updated": "2026-12-17T17:28:48Z",
+      "updated": "2026-12-23T17:29:37Z",
       "lat": -35.129978,
       "lng": 147.341985
     },
@@ -23053,11 +23069,11 @@
       "state": "NSW",
       "prices": {
         "Diesel": 240.9,
-        "E10": 188.9,
-        "U95": 213.9,
-        "U91": 197.9
+        "E10": 189.9,
+        "U95": 214.9,
+        "U91": 198.9
       },
-      "updated": "2026-12-22T17:57:37Z",
+      "updated": "2026-12-23T17:52:31Z",
       "lat": -33.944476,
       "lng": 151.128349
     },
@@ -29441,13 +29457,13 @@
       "address": "41 Broadarrow RD, Narwee NSW 2209",
       "state": "NSW",
       "prices": {
-        "E10": 189.9,
+        "E10": 194.9,
         "U95": 209.9,
         "U98": 219.9,
-        "Premium Diesel": 234.7,
+        "Premium Diesel": 239.7,
         "U91": 196.9
       },
-      "updated": "2026-12-23T08:43:39Z",
+      "updated": "2026-12-23T17:35:03Z",
       "lat": -33.948149,
       "lng": 151.070973
     },

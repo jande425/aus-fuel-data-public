@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-24T08:46:13Z",
+  "fetched_at": "2026-12-24T11:49:01Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1257,
+  "station_count": 1260,
   "by_state": {
     "ACT": 16,
-    "NSW": 1167,
+    "NSW": 1168,
     "NT": 7,
-    "QLD": 27,
+    "QLD": 28,
     "SA": 20,
     "TAS": 1,
-    "VIC": 19
+    "VIC": 20
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,13 +18,13 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
-    "Independent": 64,
+    "Independent": 65,
     "7-Eleven": 64,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
+    "Ampol": 17,
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
@@ -40,10 +40,10 @@
     "EG Ampol": 3,
     "Budget": 3,
     "Metro Petroleum": 3,
+    "U-Go": 2,
     "Shell Express": 2,
     "Puma Energy": 2,
     "Lowes": 1,
-    "U-Go": 1,
     "Westside": 1,
     "EBM Ampol": 1,
     "Transwest Fuels": 1,
@@ -52,8 +52,8 @@
     "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "Texan Petroleum": 1,
-    "Solo": 1
+    "Solo": 1,
+    "Texan Petroleum": 1
   },
   "stations": [
     {
@@ -10227,6 +10227,15 @@
       "lng": 151.742527
     },
     {
+      "brand": "U-Go",
+      "code": "NSW:18311",
+      "name": "U-Go Yamba (Self- serve)",
+      "address": "22 Treelands DR, Yamba NSW 2464",
+      "state": "NSW",
+      "lat": -29.427004,
+      "lng": 153.327922
+    },
+    {
       "brand": "United",
       "code": "NSW:2004",
       "name": "United Marulan",
@@ -10827,6 +10836,21 @@
       ]
     },
     {
+      "brand": "Independent",
+      "code": "QLD:61401869",
+      "name": "Aussie World Garage Palmview",
+      "address": "73 Frizzo Road, QLD 4553",
+      "state": "QLD",
+      "lat": -26.751733,
+      "lng": 153.046037,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "U91",
+        "U98"
+      ]
+    },
+    {
       "brand": "BP",
       "code": "QLD:61402572",
       "name": "BP Roadhouse & Tourist Park",
@@ -11311,6 +11335,22 @@
       "state": "TAS",
       "lat": -42.38449097,
       "lng": 147.00801474
+    },
+    {
+      "brand": "Ampol",
+      "code": "VIC:hwIbXE3lsDjOB0rG1STMMiK41H+hoeBq8/ErSky/y1M=",
+      "name": "Ampol Foodary Avenel",
+      "address": "Jones St Cnr, Ash Street, AVENEL, 3664",
+      "state": "VIC",
+      "lat": -36.90764042691814,
+      "lng": 145.24018996118943,
+      "unavailable_fuels": [
+        "Diesel",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Independent",

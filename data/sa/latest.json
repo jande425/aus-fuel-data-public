@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-24T08:46:13Z",
+  "fetched_at": "2026-12-24T11:49:01Z",
   "station_count": 708,
   "fuel_types": [
     "E10",
@@ -180,12 +180,12 @@
       "address": "351 Prospect Rd, SA 5084",
       "state": "SA",
       "prices": {
-        "U91": 184.9,
-        "U95": 194.9,
-        "U98": 204.9,
-        "Premium Diesel": 219.9
+        "U91": 174.9,
+        "U95": 184.9,
+        "U98": 194.9,
+        "Premium Diesel": 209.9
       },
-      "updated": "2026-12-23T11:50:01Z",
+      "updated": "2026-12-24T09:54:09Z",
       "lat": -34.86355166281097,
       "lng": 138.59275236441806
     },
@@ -1042,14 +1042,12 @@
       "state": "SA",
       "prices": {
         "U91": 187.9,
+        "Diesel": 223.9,
         "U98": 207.9
       },
-      "updated": "2026-12-24T03:15:34Z",
+      "updated": "2026-12-24T09:45:59Z",
       "lat": -34.82108227708438,
-      "lng": 138.719252,
-      "unavailable_fuels": [
-        "Diesel"
-      ]
+      "lng": 138.719252
     },
     {
       "brand": "On the Run",
@@ -1918,17 +1916,15 @@
       "address": "89 Main S Rd, SA 5161",
       "state": "SA",
       "prices": {
+        "U91": 192.9,
         "LPG": 119.9,
         "U95": 208.9,
         "U98": 217.9,
         "Premium Diesel": 249.9
       },
-      "updated": "2026-12-24T03:15:02Z",
+      "updated": "2026-12-24T10:02:00Z",
       "lat": -35.09929822215118,
-      "lng": 138.53247861226845,
-      "unavailable_fuels": [
-        "U91"
-      ]
+      "lng": 138.53247861226845
     },
     {
       "brand": "Ampol",
@@ -2089,12 +2085,12 @@
       "address": "2 Ramrod Av, SA 5158",
       "state": "SA",
       "prices": {
-        "U91": 189.9,
+        "U91": 191.9,
         "LPG": 119.9,
-        "U98": 214.9,
-        "Premium Diesel": 235.9
+        "U98": 216.9,
+        "Premium Diesel": 236.9
       },
-      "updated": "2026-12-23T02:10:14Z",
+      "updated": "2026-12-24T11:32:58Z",
       "lat": -35.077844,
       "lng": 138.517967
     },
@@ -5852,13 +5848,13 @@
       "address": "97-99 Greenock Rd, SA 5355",
       "state": "SA",
       "prices": {
-        "U91": 188.9,
+        "U91": 195.9,
         "LPG": 119.9,
         "U95": 211.9,
         "U98": 219.9,
         "Premium Diesel": 241.9
       },
-      "updated": "2026-12-24T04:13:20Z",
+      "updated": "2026-12-24T08:51:37Z",
       "lat": -34.468928,
       "lng": 138.976913
     },
@@ -8115,11 +8111,11 @@
       "address": "8-10 Edithburgh Road, SA 5576",
       "state": "SA",
       "prices": {
-        "U91": 199.9,
-        "Diesel": 235.9,
+        "U91": 208.9,
+        "Diesel": 240.9,
         "U98": 230.9
       },
-      "updated": "2026-12-22T21:27:48Z",
+      "updated": "2026-12-24T10:41:57Z",
       "lat": -35.019776,
       "lng": 137.606299
     },

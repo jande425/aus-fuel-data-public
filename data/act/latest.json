@@ -2,8 +2,8 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-12-24T17:41:24Z",
-  "station_count": 62,
+  "fetched_at": "2026-12-24T19:37:13Z",
+  "station_count": 61,
   "fuel_types": [
     "E10",
     "U91",
@@ -737,10 +737,10 @@
         "E10": 192.9,
         "LPG": 120.9,
         "U98": 220.9,
-        "Premium Diesel": 258.9,
+        "Premium Diesel": 259.9,
         "U91": 194.9
       },
-      "updated": "2026-12-24T06:42:15Z",
+      "updated": "2026-12-24T19:24:13Z",
       "lat": -35.365,
       "lng": 149.094
     },
@@ -868,29 +868,14 @@
       "address": "2 Chinner Cres, Melba ACT 2615",
       "state": "ACT",
       "prices": {
-        "E10": 199.9,
-        "U98": 227.9,
+        "E10": 200.9,
+        "U98": 228.9,
         "Premium Diesel": 259.9,
-        "U91": 201.9
+        "U91": 202.9
       },
-      "updated": "2026-12-23T19:21:14Z",
+      "updated": "2026-12-24T19:24:13Z",
       "lat": -35.2078,
       "lng": 149.048
-    },
-    {
-      "brand": "Costco",
-      "code": "ACT:18815",
-      "name": "Costco Canberra Airport (Members Only)",
-      "address": "39-41 Mustang Avenue, Canberra Airport ACT 2609",
-      "state": "ACT",
-      "prices": {
-        "U98": 212.7,
-        "Premium Diesel": 232.7,
-        "U91": 192.7
-      },
-      "updated": "2026-12-21T19:08:23Z",
-      "lat": -35.2966,
-      "lng": 149.189
     },
     {
       "brand": "7-Eleven",
@@ -902,10 +887,10 @@
         "E10": 192.9,
         "U95": 211.9,
         "U98": 220.9,
-        "Premium Diesel": 258.9,
+        "Premium Diesel": 259.9,
         "U91": 194.9
       },
-      "updated": "2026-12-24T09:43:57Z",
+      "updated": "2026-12-24T19:27:12Z",
       "lat": -35.355061,
       "lng": 149.091106
     },
@@ -1014,12 +999,12 @@
       "address": "Service Station 53 Lambrigg ST, Farrer ACT 2607",
       "state": "ACT",
       "prices": {
-        "E10": 187.7,
-        "U98": 214.7,
-        "Premium Diesel": 244.9,
-        "U91": 189.7
+        "E10": 192.7,
+        "U98": 219.7,
+        "Premium Diesel": 249.9,
+        "U91": 194.7
       },
-      "updated": "2026-12-24T08:05:59Z",
+      "updated": "2026-12-24T17:52:31Z",
       "lat": -35.375911,
       "lng": 149.101739
     }

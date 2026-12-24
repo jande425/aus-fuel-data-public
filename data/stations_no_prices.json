@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-24T11:49:01Z",
+  "fetched_at": "2026-12-24T13:07:41Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1260,
+  "station_count": 1259,
   "by_state": {
     "ACT": 16,
     "NSW": 1168,
@@ -9,7 +9,7 @@
     "QLD": 28,
     "SA": 20,
     "TAS": 1,
-    "VIC": 20
+    "VIC": 19
   },
   "by_brand": {
     "Exploren": 236,
@@ -24,7 +24,7 @@
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 17,
+    "Ampol": 16,
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
@@ -11335,22 +11335,6 @@
       "state": "TAS",
       "lat": -42.38449097,
       "lng": 147.00801474
-    },
-    {
-      "brand": "Ampol",
-      "code": "VIC:hwIbXE3lsDjOB0rG1STMMiK41H+hoeBq8/ErSky/y1M=",
-      "name": "Ampol Foodary Avenel",
-      "address": "Jones St Cnr, Ash Street, AVENEL, 3664",
-      "state": "VIC",
-      "lat": -36.90764042691814,
-      "lng": 145.24018996118943,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "Independent",

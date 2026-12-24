@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-24T13:07:41Z",
+  "fetched_at": "2026-12-24T17:41:24Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1259,
+  "station_count": 1261,
   "by_state": {
     "ACT": 16,
     "NSW": 1168,
     "NT": 7,
     "QLD": 28,
-    "SA": 20,
+    "SA": 21,
     "TAS": 1,
-    "VIC": 19
+    "VIC": 20
   },
   "by_brand": {
     "Exploren": 236,
@@ -37,10 +37,10 @@
     "Liberty": 5,
     "Everty": 4,
     "Speedway": 4,
+    "U-Go": 3,
     "EG Ampol": 3,
     "Budget": 3,
     "Metro Petroleum": 3,
-    "U-Go": 2,
     "Shell Express": 2,
     "Puma Energy": 2,
     "Lowes": 1,
@@ -52,6 +52,7 @@
     "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
+    "Costco": 1,
     "Solo": 1,
     "Texan Petroleum": 1
   },
@@ -11139,6 +11140,15 @@
       ]
     },
     {
+      "brand": "Costco",
+      "code": "SA:61577032",
+      "name": "Costco Kilburn",
+      "address": "404-406 Churchill Road, SA 5084",
+      "state": "SA",
+      "lat": -34.8639728811947,
+      "lng": 138.58272886725658
+    },
+    {
       "brand": "Independent",
       "code": "SA:61577291",
       "name": "Earles Transport",
@@ -11589,6 +11599,20 @@
       "lng": 143.14631006,
       "unavailable_fuels": [
         "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "U-Go",
+      "code": "VIC:1BunhMmV5hX07nGYdd2zpfsjhyguWFsoGzv5wNybGo4=",
+      "name": "U-Go Echuca",
+      "address": "200 Ogilvie Avenue, Echuca, 3564",
+      "state": "VIC",
+      "lat": -36.14029532,
+      "lng": 144.75306563,
+      "unavailable_fuels": [
+        "Premium Diesel",
         "U91",
         "U98"
       ]

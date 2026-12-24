@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-24T04:40:10Z",
+  "fetched_at": "2026-12-24T08:46:13Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1256,
+  "station_count": 1257,
   "by_state": {
     "ACT": 16,
     "NSW": 1167,
     "NT": 7,
     "QLD": 27,
-    "SA": 19,
+    "SA": 20,
     "TAS": 1,
     "VIC": 19
   },
@@ -18,8 +18,8 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
+    "Independent": 64,
     "7-Eleven": 64,
-    "Independent": 63,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -52,8 +52,8 @@
     "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "Solo": 1,
-    "Texan Petroleum": 1
+    "Texan Petroleum": 1,
+    "Solo": 1
   },
   "stations": [
     {
@@ -11061,6 +11061,20 @@
       "state": "QLD",
       "lat": -16.916483,
       "lng": 145.871647
+    },
+    {
+      "brand": "Independent",
+      "code": "SA:61577228",
+      "name": "Angaston Motors",
+      "address": "23-25 Murray Street, SA 5353",
+      "state": "SA",
+      "lat": -34.500793,
+      "lng": 139.049377,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "Independent",

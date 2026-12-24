@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-23T22:30:08Z",
+  "fetched_at": "2026-12-24T00:15:05Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1264,
+  "station_count": 1263,
   "by_state": {
     "ACT": 16,
-    "NSW": 1171,
+    "NSW": 1170,
     "NT": 7,
     "QLD": 28,
     "SA": 20,
@@ -18,13 +18,13 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
+    "7-Eleven": 65,
     "Independent": 64,
-    "7-Eleven": 64,
     "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 18,
+    "Ampol": 16,
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
@@ -35,18 +35,18 @@
     "United": 7,
     "Pearl Energy": 5,
     "Liberty": 5,
-    "Ampol Foodary": 4,
     "Budget": 4,
     "Everty": 4,
     "Speedway": 4,
     "EG Ampol": 3,
+    "Ampol Foodary": 3,
     "Metro Petroleum": 3,
+    "Shell Express": 2,
     "Puma Energy": 2,
     "Solo": 2,
     "Lowes": 1,
     "U-Go": 1,
     "Westside": 1,
-    "Shell Express": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
@@ -2295,15 +2295,6 @@
       "state": "NSW",
       "lat": -32.719967,
       "lng": 152.135661
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:2204",
-      "name": "Ampol Foodary Concord",
-      "address": "87-89 Parramatta Rd, CONCORD NSW 2137",
-      "state": "NSW",
-      "lat": -33.867895,
-      "lng": 151.099444
     },
     {
       "brand": "Ampol Foodary",
@@ -11357,31 +11348,16 @@
       "lng": 147.00801474
     },
     {
-      "brand": "Ampol",
-      "code": "VIC:qTss8+xUe0X5zdAIow7v5TlEDnlhObUrFsPcYyalllU=",
-      "name": "Ampol Foodary Tallarook (north Bound)",
-      "address": "2 Hume Fwy, TALLAROOK, 3659",
+      "brand": "7-Eleven",
+      "code": "VIC:bxMqIBjAFj7qsx4AOKyEXlJnhyd1hiQ9HamtUWeMciU=",
+      "name": "7-Eleven Doreen",
+      "address": "Corner Painted Hills and Bridge Inn Road, Doreen, 3754",
       "state": "VIC",
-      "lat": -37.06361016140447,
-      "lng": 145.100401094373,
+      "lat": -37.60314527271201,
+      "lng": 145.12337998346314,
       "unavailable_fuels": [
-        "Diesel",
+        "E10",
         "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
-      "code": "VIC:3AGzyKzDZcb0H75lydSKseD23dyBlUFmMZzfUhZrhnc=",
-      "name": "Ampol Foodary Tallarook (south Bound)",
-      "address": "Hume FWY, Tallarook, 3659",
-      "state": "VIC",
-      "lat": -37.0629444231032,
-      "lng": 145.1018376788106,
-      "unavailable_fuels": [
-        "Diesel",
         "U91",
         "U95",
         "U98"
@@ -11581,6 +11557,21 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Shell Express",
+      "code": "VIC:/iriY+1pTxumQkrgSvKAcOhZ9+RLaMC2hYX+3jES3bI=",
+      "name": "Shell Express Ponderosa",
+      "address": "465 Raglan Parade, WARRNAMBOOL, 3280",
+      "state": "VIC",
+      "lat": -38.383499490079465,
+      "lng": 142.49125854992366,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95",
         "U98"
       ]
     },

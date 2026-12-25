@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-25T19:24:14Z",
+  "fetched_at": "2026-12-25T23:12:18Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1286,
+  "station_count": 1268,
   "by_state": {
-    "ACT": 17,
-    "NSW": 1187,
+    "ACT": 16,
+    "NSW": 1171,
     "NT": 7,
-    "QLD": 30,
-    "SA": 26,
-    "TAS": 2,
-    "VIC": 17
+    "QLD": 29,
+    "SA": 23,
+    "TAS": 1,
+    "VIC": 21
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,11 +18,10 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
-    "Independent": 64,
-    "7-Eleven": 64,
+    "Independent": 65,
+    "7-Eleven": 65,
     "BP": 52,
     "NRMA": 45,
-    "EG Ampol": 27,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 19,
@@ -34,14 +33,15 @@
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
-    "Liberty": 6,
+    "Liberty": 7,
     "Pearl Energy": 5,
     "Everty": 4,
+    "EG Ampol": 4,
     "Speedway": 4,
+    "Costco": 4,
     "Budget": 3,
     "Ampol Foodary": 2,
     "Puma Energy": 2,
-    "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
     "Lowes": 1,
     "U-Go": 1,
@@ -52,7 +52,7 @@
     "PK's": 1,
     "IOR": 1,
     "Arko Energy": 1,
-    "Costco": 1,
+    "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -73,15 +73,6 @@
       "state": "ACT",
       "lat": -35.28194,
       "lng": 149.150075
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "ACT:18823",
-      "name": "EG Ampol Mawson",
-      "address": "15 Mawson Place, Mawson ACT 2607",
-      "state": "ACT",
-      "lat": -35.3665,
-      "lng": 149.094
     },
     {
       "brand": "Chargefox",
@@ -4369,21 +4360,12 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:579",
-      "name": "EG Ampol Bonnyrigg",
-      "address": "100 Bonnyrigg Avenue, Bonnyrigg NSW 2177",
+      "code": "NSW:508",
+      "name": "EG Ampol Bulli",
+      "address": "261-265 Princes Highway, Bulli NSW 2516",
       "state": "NSW",
-      "lat": -33.886886,
-      "lng": 150.887134
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:694",
-      "name": "EG Ampol Broken Hill",
-      "address": "Cnr Galena & Mercury Sts, Broken Hill NSW 2880",
-      "state": "NSW",
-      "lat": -31.961944,
-      "lng": 141.449201
+      "lat": -34.335613,
+      "lng": 150.913262
     },
     {
       "brand": "EG Ampol",
@@ -4396,42 +4378,6 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:630",
-      "name": "EG Ampol Cessnock",
-      "address": "220 Wollombi Road, Cessnock NSW 2325",
-      "state": "NSW",
-      "lat": -32.832469,
-      "lng": 151.354367
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:541",
-      "name": "EG Ampol Cooma",
-      "address": "Cnr Bombala & Massie Streets, Cooma NSW 2630",
-      "state": "NSW",
-      "lat": -36.233592,
-      "lng": 149.12668
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:641",
-      "name": "EG Ampol Corrimal",
-      "address": "275-277 Princes Highway, Corrimal NSW 2518",
-      "state": "NSW",
-      "lat": -34.375297,
-      "lng": 150.896293
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:515",
-      "name": "EG Ampol Cowra",
-      "address": "13 Railway Lane, Cowra NSW 2646",
-      "state": "NSW",
-      "lat": -33.836289,
-      "lng": 148.692688
-    },
-    {
-      "brand": "EG Ampol",
       "code": "NSW:670",
       "name": "EG Ampol Fairy Meadow",
       "address": "47 Princes Highway, Fairy Meadow NSW 2519",
@@ -4441,129 +4387,12 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:581",
-      "name": "EG Ampol Forbes",
-      "address": "26 Dowling Street (Cnr Newell Hwy), Forbes NSW 2871",
-      "state": "NSW",
-      "lat": -33.381408,
-      "lng": 148.011117
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:549",
-      "name": "EG Ampol Glendale",
-      "address": "Stockland Drive (Stockland Shopping Centre), Glendale NSW 2285",
-      "state": "NSW",
-      "lat": -32.932449,
-      "lng": 151.64031
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:532",
-      "name": "EG Ampol Goulburn",
-      "address": "12 Verner Street, GOULBURN NSW 2580",
-      "state": "NSW",
-      "lat": -34.758332,
-      "lng": 149.716775
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:540",
-      "name": "EG Ampol Green Hills",
-      "address": "Molly Morgan Drive (Stockland Green Hills), East Maitland NSW 2323",
-      "state": "NSW",
-      "lat": -32.761794,
-      "lng": 151.592765
-    },
-    {
-      "brand": "EG Ampol",
       "code": "NSW:682",
       "name": "EG Ampol Greenacre",
       "address": "51 Roberts Road (Cnr Amarina St), Greenacre NSW 2190",
       "state": "NSW",
       "lat": -33.90031,
       "lng": 151.065549
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:516",
-      "name": "EG Ampol Kempsey",
-      "address": "77 Smith Street, Kempsey NSW 2440",
-      "state": "NSW",
-      "lat": -31.077739,
-      "lng": 152.843013
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:577",
-      "name": "EG Ampol Moree",
-      "address": "215 Balo Street, Moree NSW 2400",
-      "state": "NSW",
-      "lat": -29.467022,
-      "lng": 149.841302
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:575",
-      "name": "EG Ampol Nowra",
-      "address": "58 North Street, Nowra NSW 2541",
-      "state": "NSW",
-      "lat": -34.872606,
-      "lng": 150.601471
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:572",
-      "name": "EG Ampol Parkes",
-      "address": "78 Currajong St (Cnr Bushman Street), Parkes NSW 2870",
-      "state": "NSW",
-      "lat": -33.133565,
-      "lng": 148.175244
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:639",
-      "name": "EG Ampol Prospect",
-      "address": "360 Flushcombe Road, Prospect NSW 2148",
-      "state": "NSW",
-      "lat": -33.796389,
-      "lng": 150.904594
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:633",
-      "name": "EG Ampol Singleton",
-      "address": "Cnr Ryan Avenue & Burn Lane, Singleton NSW 2330",
-      "state": "NSW",
-      "lat": -32.564936,
-      "lng": 151.165807
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:573",
-      "name": "EG Ampol Tamworth",
-      "address": "119 Bridge Street (Cnr Belmore St), Tamworth NSW 2340",
-      "state": "NSW",
-      "lat": -31.093607,
-      "lng": 150.916778
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:552",
-      "name": "EG Ampol Temora",
-      "address": "Cnr. Polaris & Hoskins Streets, Temora NSW 2666",
-      "state": "NSW",
-      "lat": -34.443265,
-      "lng": 147.53186
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:548",
-      "name": "EG Ampol Warilla",
-      "address": "43-57 Shellharbour Rd (Warilla Grove Shopping Centre), Warilla NSW 2528",
-      "state": "NSW",
-      "lat": -34.547275,
-      "lng": 150.863711
     },
     {
       "brand": "EVUp",
@@ -5410,6 +5239,15 @@
       "state": "NSW",
       "lat": -33.225288,
       "lng": 151.420676
+    },
+    {
+      "brand": "Independent",
+      "code": "NSW:1729",
+      "name": "Independent Carroll",
+      "address": "70 76 Breeza Street, Carroll NSW 2340",
+      "state": "NSW",
+      "lat": -30.985902,
+      "lng": 150.446131
     },
     {
       "brand": "Independent",
@@ -6423,6 +6261,15 @@
       "brand": "Liberty",
       "code": "NSW:21014",
       "name": "Liberty Coonabarabran",
+      "address": "51 Charles ST, Coonabarabran NSW 2357",
+      "state": "NSW",
+      "lat": -31.271597,
+      "lng": 149.279637
+    },
+    {
+      "brand": "Liberty",
+      "code": "NSW:18504",
+      "name": "Liberty Coonabarbran",
       "address": "51 Charles ST, Coonabarabran NSW 2357",
       "state": "NSW",
       "lat": -31.271597,
@@ -11181,21 +11028,6 @@
       "lng": 151.225169
     },
     {
-      "brand": "Pacific Fuel Solutions",
-      "code": "QLD:61451705",
-      "name": "Pacific Fuels Cannonvale",
-      "address": "138 Shute Harbour Rd, QLD 4802",
-      "state": "QLD",
-      "lat": -20.278555,
-      "lng": 148.691745,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "QLD:61478300",
       "name": "Peachester Fuel & General Store",
@@ -11388,48 +11220,6 @@
         "Premium Diesel",
         "U91",
         "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "SA:61501664",
-      "name": "EG Ampol Murray Bridge",
-      "address": "1 Standan St & Princes Hwy, SA 5253",
-      "state": "SA",
-      "lat": -35.120259,
-      "lng": 139.273748,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "SA:61501636",
-      "name": "EG Ampol Naracoorte",
-      "address": "12 Mcrae St, SA 5271",
-      "state": "SA",
-      "lat": -36.957228,
-      "lng": 140.741764,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "SA:61501714",
-      "name": "EG Ampol Port Lincoln",
-      "address": "Mortlock Tce & Boston St, SA 5606",
-      "state": "SA",
-      "lat": -34.724927,
-      "lng": 135.858734,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95"
       ]
     },
     {
@@ -11631,13 +11421,17 @@
       "lng": 147.00801474
     },
     {
-      "brand": "EG Ampol",
-      "code": "TAS:38",
-      "name": "EG Ampol Mowbray",
-      "address": "262 Invermay Road, Mowbray TAS 7248",
-      "state": "TAS",
-      "lat": -41.4050213,
-      "lng": 147.1342124
+      "brand": "7-Eleven",
+      "code": "VIC:rjmxp6nJgN5eaq0fBF+Q9VrRDMBEtkbXXjnek/ybjJU=",
+      "name": "7-Eleven Caulfield",
+      "address": "355 Hawthorn Road, Caulfield South, 3162",
+      "state": "VIC",
+      "lat": -37.88603947107637,
+      "lng": 145.02244668796305,
+      "unavailable_fuels": [
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "Ampol",
@@ -11708,6 +11502,48 @@
       "lng": 142.31476345,
       "unavailable_fuels": [
         "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Costco",
+      "code": "VIC:UnpYiWqsze0MquoYd4qG0UEzKkOtPrRqTzkvwyKsPSU=",
+      "name": "Costco Ardeer (Members only)",
+      "address": "740 Ballarat  Road, Ardeer, 3022",
+      "state": "VIC",
+      "lat": -37.77115854,
+      "lng": 144.79914822,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Costco",
+      "code": "VIC:z/N/es9RGJgt1E0CWIz/cyUASe2rNRW4XSsUO05NAAc=",
+      "name": "Costco Epping (Members only)",
+      "address": "60 Deveny Road, Epping, 3076",
+      "state": "VIC",
+      "lat": -37.65739978,
+      "lng": 145.01491694,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Costco",
+      "code": "VIC:bePBUZpJAzCWoYUMjgWe2FXw/9MaAMYuIhAyPT8k1sg=",
+      "name": "Costco Moorabbin (Members only)",
+      "address": "8 Chifley Drive, Moorabbin, 3194",
+      "state": "VIC",
+      "lat": -37.977429145414966,
+      "lng": 145.10821813928175,
+      "unavailable_fuels": [
+        "Premium Diesel",
         "U91",
         "U98"
       ]

@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-24T20:26:10Z",
-  "station_count": 707,
+  "fetched_at": "2026-12-25T00:09:40Z",
+  "station_count": 702,
   "fuel_types": [
     "E10",
     "U91",
@@ -144,14 +144,14 @@
       "address": "876 Main North Rd & Diagonal Rd, SA 5095",
       "state": "SA",
       "prices": {
-        "U91": 187.9,
-        "Diesel": 223.9,
+        "U91": 187.5,
+        "Diesel": 223.5,
         "LPG": 109.9,
-        "U95": 201.9,
-        "U98": 210.9,
-        "E10": 183.9
+        "U95": 201.5,
+        "U98": 210.5,
+        "E10": 183.5
       },
-      "updated": "2026-12-24T19:55:13Z",
+      "updated": "2026-12-24T22:35:06Z",
       "lat": -34.826301,
       "lng": 138.615323
     },
@@ -629,12 +629,12 @@
       "address": "1004 South Rd, SA 5039",
       "state": "SA",
       "prices": {
-        "U91": 177.9,
-        "U95": 194.9,
-        "U98": 200.9,
+        "U91": 180.9,
+        "U95": 197.9,
+        "U98": 203.9,
         "Premium Diesel": 237.9
       },
-      "updated": "2026-12-22T22:07:07Z",
+      "updated": "2026-12-24T22:52:07Z",
       "lat": -34.982011,
       "lng": 138.573878
     },
@@ -757,12 +757,12 @@
       "address": "1003 North East Rd & Montague Rd, SA 5092",
       "state": "SA",
       "prices": {
-        "U91": 189.9,
+        "U91": 190.4,
         "U95": 207.4,
         "U98": 210.9,
         "Premium Diesel": 245.9
       },
-      "updated": "2026-12-24T01:22:06Z",
+      "updated": "2026-12-24T22:07:06Z",
       "lat": -34.828314,
       "lng": 138.692099
     },
@@ -1285,12 +1285,12 @@
       "address": "1 Sunnybrook Dr, SA 5127",
       "state": "SA",
       "prices": {
-        "U91": 188.5,
+        "U91": 189.5,
         "Diesel": 243.9,
         "LPG": 108.9,
-        "U98": 211.5
+        "U98": 212.5
       },
-      "updated": "2026-12-23T20:25:17Z",
+      "updated": "2026-12-24T23:00:13Z",
       "lat": -34.7991945406731,
       "lng": 138.68603267361067
     },
@@ -1319,13 +1319,13 @@
       "address": "385 Grand Junction Road, SA 5013",
       "state": "SA",
       "prices": {
-        "U91": 187.5,
+        "U91": 185.5,
         "Diesel": 229.5,
-        "U95": 201.5,
-        "U98": 210.5,
-        "E10": 183.5
+        "U95": 199.5,
+        "U98": 208.5,
+        "E10": 181.5
       },
-      "updated": "2026-12-24T02:20:07Z",
+      "updated": "2026-12-24T23:40:06Z",
       "lat": -34.850164,
       "lng": 138.547197
     },
@@ -1352,16 +1352,16 @@
       "address": "128 Grand Junction Rd, SA 5013",
       "state": "SA",
       "prices": {
-        "U91": 187.5,
+        "U91": 185.5,
         "Diesel": 229.5,
         "LPG": 105.9,
-        "U95": 201.5,
-        "U98": 210.5,
-        "E10": 183.5,
+        "U95": 199.5,
+        "U98": 208.5,
+        "E10": 181.5,
         "Premium Diesel": 231.5,
         "E85": 249.9
       },
-      "updated": "2026-12-24T02:10:07Z",
+      "updated": "2026-12-24T23:45:07Z",
       "lat": -34.851699,
       "lng": 138.524799
     },
@@ -1729,13 +1729,13 @@
       "address": "780 Port Road, SA 5011",
       "state": "SA",
       "prices": {
-        "U91": 185.5,
+        "U91": 187.5,
         "Diesel": 231.5,
-        "U95": 200.5,
-        "U98": 208.5,
-        "E10": 181.5
+        "U95": 202.5,
+        "U98": 210.5,
+        "E10": 183.5
       },
-      "updated": "2026-12-22T02:35:23Z",
+      "updated": "2026-12-24T23:45:47Z",
       "lat": -34.884809,
       "lng": 138.540145
     },
@@ -1831,13 +1831,13 @@
       "address": "150 Brighton Rd, SA 5044",
       "state": "SA",
       "prices": {
-        "U91": 191.9,
+        "U91": 189.9,
         "Diesel": 233.9,
         "LPG": 104.5,
-        "U95": 205.9,
-        "U98": 214.9
+        "U95": 203.9,
+        "U98": 212.9
       },
-      "updated": "2026-12-24T00:55:05Z",
+      "updated": "2026-12-24T22:35:06Z",
       "lat": -34.991152,
       "lng": 138.521292,
       "unavailable_fuels": [
@@ -1884,12 +1884,12 @@
       "address": "1129-1131 South Rd & Southern Av, SA 5042",
       "state": "SA",
       "prices": {
-        "U91": 182.8,
-        "U95": 193.6,
-        "U98": 198.9,
+        "U91": 183.8,
+        "U95": 195.9,
+        "U98": 201.9,
         "Premium Diesel": 231.5
       },
-      "updated": "2026-12-24T04:02:06Z",
+      "updated": "2026-12-24T23:17:07Z",
       "lat": -34.994294,
       "lng": 138.575128
     },
@@ -2649,13 +2649,13 @@
       "address": "Cnr Morphett Rd and Mooringe Ave Road, SA 5038",
       "state": "SA",
       "prices": {
-        "U91": 185.5,
+        "U91": 187.5,
         "Diesel": 231.5,
         "LPG": 102.5,
-        "U98": 208.5,
-        "E10": 181.5
+        "U98": 210.5,
+        "E10": 183.5
       },
-      "updated": "2026-12-23T01:25:12Z",
+      "updated": "2026-12-24T23:20:39Z",
       "lat": -34.960675,
       "lng": 138.536778
     },
@@ -2666,13 +2666,13 @@
       "address": "107 Hanson Rd, SA 5012",
       "state": "SA",
       "prices": {
-        "U91": 184.9,
+        "U91": 186.9,
         "Diesel": 233.9,
         "LPG": 104.5,
-        "U95": 198.9,
-        "E10": 180.9
+        "U95": 200.9,
+        "E10": 182.9
       },
-      "updated": "2026-12-23T00:55:07Z",
+      "updated": "2026-12-24T22:45:07Z",
       "lat": -34.865500128698216,
       "lng": 138.54758320122338
     },
@@ -2972,21 +2972,6 @@
       "lng": 138.570275
     },
     {
-      "brand": "Ampol",
-      "code": "SA:61501369",
-      "name": "Ampol Foodary Gillman",
-      "address": "202 Eastern Pde, SA 5013",
-      "state": "SA",
-      "prices": {
-        "U91": 190.9,
-        "Diesel": 247.9,
-        "U98": 213.9
-      },
-      "updated": "2026-12-24T04:27:07Z",
-      "lat": -34.837261,
-      "lng": 138.520259
-    },
-    {
       "brand": "Liberty",
       "code": "SA:61501372",
       "name": "Shell Regency Park Truck Stop",
@@ -3106,13 +3091,13 @@
       "address": "61 Seaford Road, SA 5169",
       "state": "SA",
       "prices": {
-        "U91": 187.1,
+        "U91": 188.6,
         "Diesel": 241.5,
         "U95": 207.1,
         "U98": 213.4,
         "Premium Diesel": 244.5
       },
-      "updated": "2026-12-24T04:32:07Z",
+      "updated": "2026-12-24T22:07:07Z",
       "lat": -35.180373,
       "lng": 138.483225
     },
@@ -3825,11 +3810,11 @@
       "address": "Cnr Almein St & Maryatt St, SA 5700",
       "state": "SA",
       "prices": {
-        "U91": 185.9,
-        "U95": 202.9,
+        "U91": 188.9,
+        "U95": 205.9,
         "Premium Diesel": 236.9
       },
-      "updated": "2026-12-22T21:52:18Z",
+      "updated": "2026-12-24T22:52:07Z",
       "lat": -32.489335,
       "lng": 137.762861
     },
@@ -4648,21 +4633,6 @@
       "lng": 138.495663
     },
     {
-      "brand": "EG Ampol",
-      "code": "SA:61501636",
-      "name": "EG Ampol Naracoorte",
-      "address": "12 Mcrae St, SA 5271",
-      "state": "SA",
-      "prices": {
-        "U91": 208.9,
-        "U95": 225.9,
-        "Premium Diesel": 255.9
-      },
-      "updated": "2026-12-22T21:52:20Z",
-      "lat": -36.957228,
-      "lng": 140.741764
-    },
-    {
       "brand": "Independent",
       "code": "SA:61501640",
       "name": "Bulls Garage Coober Pedy",
@@ -4851,21 +4821,6 @@
       "updated": "2026-12-24T00:45:28Z",
       "lat": -34.476613,
       "lng": 138.995205
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "SA:61501664",
-      "name": "EG Ampol Murray Bridge",
-      "address": "1 Standan St & Princes Hwy, SA 5253",
-      "state": "SA",
-      "prices": {
-        "U91": 196.9,
-        "U95": 213.9,
-        "Premium Diesel": 253.9
-      },
-      "updated": "2026-12-22T22:07:07Z",
-      "lat": -35.120259,
-      "lng": 139.273748
     },
     {
       "brand": "EG Ampol",
@@ -5128,12 +5083,12 @@
       "address": "2 Main Coast Rd, SA 5571",
       "state": "SA",
       "prices": {
-        "U91": 201.9,
-        "Diesel": 238.9,
-        "U98": 221.9,
-        "Premium Diesel": 240.9
+        "U91": 203.9,
+        "Diesel": 236.9,
+        "U98": 223.9,
+        "Premium Diesel": 238.9
       },
-      "updated": "2026-12-20T12:15:06Z",
+      "updated": "2026-12-24T21:01:37Z",
       "lat": -34.415395,
       "lng": 137.912951
     },
@@ -5280,21 +5235,6 @@
       "updated": "2026-12-23T02:23:53Z",
       "lat": -35.182132,
       "lng": 138.756032
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "SA:61501714",
-      "name": "EG Ampol Port Lincoln",
-      "address": "Mortlock Tce & Boston St, SA 5606",
-      "state": "SA",
-      "prices": {
-        "U91": 214.9,
-        "U95": 231.9,
-        "Premium Diesel": 253.9
-      },
-      "updated": "2026-12-22T21:57:12Z",
-      "lat": -34.724927,
-      "lng": 135.858734
     },
     {
       "brand": "EG Ampol",
@@ -5848,13 +5788,13 @@
       "address": "97-99 Greenock Rd, SA 5355",
       "state": "SA",
       "prices": {
-        "U91": 195.9,
+        "U91": 188.9,
         "LPG": 119.9,
-        "U95": 211.9,
-        "U98": 219.9,
+        "U95": 204.9,
+        "U98": 212.9,
         "Premium Diesel": 241.9
       },
-      "updated": "2026-12-24T08:51:37Z",
+      "updated": "2026-12-24T23:36:28Z",
       "lat": -34.468928,
       "lng": 138.976913
     },
@@ -6239,12 +6179,12 @@
       "address": "131-145 Griffiths Dv, SA 5169",
       "state": "SA",
       "prices": {
-        "U91": 186.9,
-        "U95": 203.9,
-        "U98": 209.9,
+        "U91": 187.9,
+        "U95": 204.9,
+        "U98": 210.9,
         "Premium Diesel": 240.9
       },
-      "updated": "2026-12-23T22:42:11Z",
+      "updated": "2026-12-24T22:17:08Z",
       "lat": -35.192267,
       "lng": 138.480479
     },
@@ -6481,12 +6421,12 @@
       "address": "176 Penola Road, SA 5290",
       "state": "SA",
       "prices": {
-        "U91": 189.5,
-        "U95": 199.5,
-        "U98": 209.5,
+        "U91": 190.9,
+        "U95": 199.9,
+        "U98": 209.9,
         "Premium Diesel": 237.5
       },
-      "updated": "2026-12-21T06:12:08Z",
+      "updated": "2026-12-24T22:42:07Z",
       "lat": -37.807688,
       "lng": 140.791503
     },
@@ -7139,11 +7079,11 @@
       "state": "SA",
       "prices": {
         "U91": 195.9,
-        "Diesel": 244.9,
+        "Diesel": 246.9,
         "U98": 218.9,
         "E10": 191.9
       },
-      "updated": "2026-12-24T04:50:05Z",
+      "updated": "2026-12-24T23:10:06Z",
       "lat": -34.409348,
       "lng": 139.129015
     },
@@ -8397,12 +8337,12 @@
       "state": "SA",
       "prices": {
         "U91": 198.4,
-        "Diesel": 245.4,
+        "Diesel": 246.9,
         "U95": 211.4,
         "U98": 218.4,
         "Premium Diesel": 247.4
       },
-      "updated": "2026-12-24T04:27:08Z",
+      "updated": "2026-12-24T22:07:07Z",
       "lat": -34.457321,
       "lng": 139.003159
     },
@@ -8517,23 +8457,6 @@
       "updated": "2026-12-24T03:27:07Z",
       "lat": -34.854245,
       "lng": 138.662346
-    },
-    {
-      "brand": "Ampol",
-      "code": "SA:61577219",
-      "name": "Ampol Foodary Dry Creek",
-      "address": "2 Cavan Road, SA 5094",
-      "state": "SA",
-      "prices": {
-        "U91": 196.9,
-        "Diesel": 242.9,
-        "U95": 213.9,
-        "U98": 219.9,
-        "Premium Diesel": 245.9
-      },
-      "updated": "2026-12-23T20:57:08Z",
-      "lat": -34.834645,
-      "lng": 138.598304
     },
     {
       "brand": "On the Run",
@@ -8876,12 +8799,12 @@
       "address": "839 North East Road, SA 5093",
       "state": "SA",
       "prices": {
-        "U91": 188.5,
+        "U91": 189.5,
         "Diesel": 243.9,
-        "U95": 203.5,
-        "U98": 211.5
+        "U95": 204.5,
+        "U98": 212.5
       },
-      "updated": "2026-12-23T19:52:37Z",
+      "updated": "2026-12-24T22:22:58Z",
       "lat": -34.84006936926389,
       "lng": 138.67490129828644
     },
@@ -8892,13 +8815,13 @@
       "address": "Cnr St Vincents & Perkins Drive, SA 5015",
       "state": "SA",
       "prices": {
-        "U91": 185.5,
+        "U91": 187.5,
         "Diesel": 229.5,
-        "U98": 208.5,
-        "E10": 181.5,
+        "U98": 210.5,
+        "E10": 183.5,
         "Premium Diesel": 235.5
       },
-      "updated": "2026-12-22T00:20:36Z",
+      "updated": "2026-12-24T23:25:41Z",
       "lat": -34.843167,
       "lng": 138.514511,
       "unavailable_fuels": [
@@ -9092,13 +9015,13 @@
       "address": "19 Clare St, SA 5015",
       "state": "SA",
       "prices": {
-        "U91": 187.5,
+        "U91": 185.5,
         "Diesel": 229.5,
-        "U98": 209.5,
-        "E10": 183.5,
+        "U98": 207.5,
+        "E10": 181.5,
         "Premium Diesel": 231.5
       },
-      "updated": "2026-12-24T01:45:58Z",
+      "updated": "2026-12-24T23:25:51Z",
       "lat": -34.85258014938609,
       "lng": 138.50803313128284
     },
@@ -10342,14 +10265,12 @@
         "U95": 201.5,
         "U98": 210.5,
         "E10": 183.5,
-        "Premium Diesel": 231.9
+        "Premium Diesel": 231.9,
+        "E85": 249.9
       },
-      "updated": "2026-12-21T23:40:11Z",
+      "updated": "2026-12-24T20:35:08Z",
       "lat": -34.74515852342621,
-      "lng": 138.65822570720903,
-      "unavailable_fuels": [
-        "E85"
-      ]
+      "lng": 138.65822570720903
     },
     {
       "brand": "Independent",
@@ -10660,13 +10581,13 @@
       "address": "Lot 100 Dukes Hwy, Cnr Creecoona Terrace, SA 5268",
       "state": "SA",
       "prices": {
-        "U91": 202.9,
+        "U91": 200.9,
         "Diesel": 229.9,
-        "U98": 227.9,
-        "E10": 200.9,
+        "U98": 225.9,
+        "E10": 198.9,
         "Premium Diesel": 231.9
       },
-      "updated": "2026-12-11T20:40:32Z",
+      "updated": "2026-12-24T21:46:35Z",
       "lat": -36.30958569113464,
       "lng": 140.78702229234312
     },
@@ -10766,14 +10687,16 @@
       "state": "SA",
       "prices": {
         "U91": 178.9,
-        "Diesel": 228.9,
         "U98": 201.9,
         "E10": 174.9,
         "Premium Diesel": 231.9
       },
       "updated": "2026-12-19T20:40:14Z",
       "lat": -34.25634499857608,
-      "lng": 140.4632381374344
+      "lng": 140.4632381374344,
+      "unavailable_fuels": [
+        "Diesel"
+      ]
     },
     {
       "brand": "Shell",
@@ -11126,7 +11049,6 @@
       "address": "2 Augusta Hwy, SA 5700",
       "state": "SA",
       "prices": {
-        "U91": 187.9,
         "Diesel": 231.9,
         "U95": 203.9,
         "U98": 212.9,
@@ -11134,7 +11056,10 @@
       },
       "updated": "2026-12-22T01:15:13Z",
       "lat": -32.50606165185453,
-      "lng": 137.7852673579904
+      "lng": 137.7852673579904,
+      "unavailable_fuels": [
+        "U91"
+      ]
     },
     {
       "brand": "BP",

@@ -2,8 +2,8 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-25T17:41:09Z",
-  "station_count": 2092,
+  "fetched_at": "2026-12-25T18:14:31Z",
+  "station_count": 2093,
   "fuel_types": [
     "E10",
     "U91",
@@ -4594,6 +4594,23 @@
       "updated": "2026-12-15T06:23:37Z",
       "lat": -36.087045,
       "lng": 146.910019
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:17310",
+      "name": "Ampol Foodary St Ives North",
+      "address": "363 Mona Vale Road, ST IVES NORTH NSW 2075",
+      "state": "NSW",
+      "prices": {
+        "E10": 203.9,
+        "U95": 225.4,
+        "U98": 232.9,
+        "Premium Diesel": 258.4,
+        "U91": 205.4
+      },
+      "updated": "2026-12-25T17:52:16Z",
+      "lat": -33.716381,
+      "lng": 151.173316
     },
     {
       "brand": "Independent",

@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-25T17:41:09Z",
+  "fetched_at": "2026-12-25T18:14:31Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1295,
+  "station_count": 1294,
   "by_state": {
     "ACT": 18,
-    "NSW": 1192,
+    "NSW": 1191,
     "NT": 7,
     "QLD": 33,
     "SA": 26,
@@ -40,7 +40,6 @@
     "Everty": 4,
     "Speedway": 4,
     "Budget": 3,
-    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
@@ -52,6 +51,7 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
+    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Texan Petroleum": 1
   },
@@ -2323,15 +2323,6 @@
       "state": "NSW",
       "lat": -29.919141,
       "lng": 153.06953
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:17310",
-      "name": "Ampol Foodary St Ives North",
-      "address": "363 Mona Vale Road, ST IVES NORTH NSW 2075",
-      "state": "NSW",
-      "lat": -33.716381,
-      "lng": 151.173316
     },
     {
       "brand": "Ampol",

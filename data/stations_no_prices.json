@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-25T18:14:31Z",
+  "fetched_at": "2026-12-25T19:24:14Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1294,
+  "station_count": 1286,
   "by_state": {
-    "ACT": 18,
-    "NSW": 1191,
+    "ACT": 17,
+    "NSW": 1187,
     "NT": 7,
-    "QLD": 33,
+    "QLD": 30,
     "SA": 26,
     "TAS": 2,
     "VIC": 17
@@ -29,17 +29,17 @@
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
-    "Costco": 9,
     "Metro Fuel": 9,
     "EVUp": 9,
-    "United": 8,
     "Mobil": 8,
     "Evie Networks": 7,
+    "United": 7,
     "Liberty": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
     "Budget": 3,
+    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
@@ -51,8 +51,8 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
+    "Costco": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -73,15 +73,6 @@
       "state": "ACT",
       "lat": -35.28194,
       "lng": 149.150075
-    },
-    {
-      "brand": "Costco",
-      "code": "ACT:18815",
-      "name": "Costco Canberra Airport (Members Only)",
-      "address": "39-41 Mustang Avenue, Canberra Airport ACT 2609",
-      "state": "ACT",
-      "lat": -35.2966,
-      "lng": 149.189
     },
     {
       "brand": "EG Ampol",
@@ -2317,6 +2308,15 @@
     },
     {
       "brand": "Ampol Foodary",
+      "code": "NSW:2459",
+      "name": "Ampol Foodary Forresters Beach",
+      "address": "The Entrance, FORRESTERS BEACH NSW 2260",
+      "state": "NSW",
+      "lat": -33.40061,
+      "lng": 151.468836
+    },
+    {
+      "brand": "Ampol Foodary",
       "code": "NSW:20046",
       "name": "Ampol Foodary Halfway Creek",
       "address": "50 Kungala RD, Halfway Creek NSW 2460",
@@ -4150,42 +4150,6 @@
       "state": "NSW",
       "lat": -35.72962,
       "lng": 150.196106
-    },
-    {
-      "brand": "Costco",
-      "code": "NSW:20550",
-      "name": "Costco Auburn (Members only)",
-      "address": "Costco 17-21 Parramatta RD, Lidcombe NSW 2141",
-      "state": "NSW",
-      "lat": -33.848086,
-      "lng": 151.049695
-    },
-    {
-      "brand": "Costco",
-      "code": "NSW:1185",
-      "name": "Costco Casula (Members only)",
-      "address": "20 Parkersfarm Place, Casula NSW 2170",
-      "state": "NSW",
-      "lat": -33.958521,
-      "lng": 150.880116
-    },
-    {
-      "brand": "Costco",
-      "code": "NSW:18553",
-      "name": "Costco Lake Macquarie (Members only)",
-      "address": "1 Cressy RD, Boolaroo NSW 2284",
-      "state": "NSW",
-      "lat": -32.946111,
-      "lng": 151.628054
-    },
-    {
-      "brand": "Costco",
-      "code": "NSW:2430",
-      "name": "Costco Marsden Park (Members only)",
-      "address": "10 Langford Drive, MARSDEN PARK NSW 2765",
-      "state": "NSW",
-      "lat": -33.722985,
-      "lng": 150.840858
     },
     {
       "brand": "Tesla",
@@ -10462,15 +10426,6 @@
     },
     {
       "brand": "United",
-      "code": "NSW:466",
-      "name": "United Petroleum Mayfield",
-      "address": "40 Industrial Drive, Mayfield NSW 2304",
-      "state": "NSW",
-      "lat": -32.897243,
-      "lng": 151.751809
-    },
-    {
-      "brand": "United",
       "code": "NSW:2218",
       "name": "United Petroleum Pty Ltd",
       "address": "7 Merinee Rd, WEST GOSFORD NSW 2250",
@@ -11110,48 +11065,6 @@
       "lng": 151.1198653325062
     },
     {
-      "brand": "Costco",
-      "code": "QLD:61478203",
-      "name": "Costco Fuel Gold Coast",
-      "address": "47 Creek Road, QLD 4209",
-      "state": "QLD",
-      "lat": -27.850878536050548,
-      "lng": 153.31430851324464,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Costco",
-      "code": "QLD:61477898",
-      "name": "Costco Ipswich Fuel Station",
-      "address": "1 Wood Street, QLD 4304",
-      "state": "QLD",
-      "lat": -27.590576,
-      "lng": 152.820621,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Costco",
-      "code": "QLD:61477077",
-      "name": "Costco Northlakes",
-      "address": "17 to 39 Cook Court, QLD 4509",
-      "state": "QLD",
-      "lat": -27.213447,
-      "lng": 152.996606,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "QLD:61402451",
       "name": "Independent Capella",
@@ -11470,7 +11383,12 @@
       "address": "404-406 Churchill Road, SA 5084",
       "state": "SA",
       "lat": -34.8639728811947,
-      "lng": 138.58272886725658
+      "lng": 138.58272886725658,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "EG Ampol",

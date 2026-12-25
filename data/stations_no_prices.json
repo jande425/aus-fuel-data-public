@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-25T08:56:44Z",
+  "fetched_at": "2026-12-25T09:49:01Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1301,
+  "station_count": 1299,
   "by_state": {
     "ACT": 18,
     "NSW": 1195,
     "NT": 7,
-    "QLD": 35,
+    "QLD": 34,
     "SA": 26,
     "TAS": 2,
-    "VIC": 18
+    "VIC": 17
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,8 +18,8 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
-    "7-Eleven": 66,
     "Independent": 65,
+    "7-Eleven": 64,
     "BP": 52,
     "NRMA": 45,
     "EG Ampol": 28,
@@ -11053,23 +11053,6 @@
       ]
     },
     {
-      "brand": "7-Eleven",
-      "code": "QLD:61401324",
-      "name": "7-Eleven Newmarket",
-      "address": "85 Enoggera Rd & Edmondstone St, QLD 4051",
-      "state": "QLD",
-      "lat": -27.438767,
-      "lng": 153.007379,
-      "unavailable_fuels": [
-        "E10",
-        "LPG",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -11788,21 +11771,6 @@
       "state": "TAS",
       "lat": -41.4050213,
       "lng": 147.1342124
-    },
-    {
-      "brand": "7-Eleven",
-      "code": "VIC:aIpf5c+FbIFIqjsnktLA+kzJT6XxVXCNbtB6Xfo1iqE=",
-      "name": "7-Eleven Hoppers Crossing Central",
-      "address": "289-293 Derrimut Road, Hoppers Crossing, 3029",
-      "state": "VIC",
-      "lat": -37.86298282,
-      "lng": 144.68437998,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "Ampol",

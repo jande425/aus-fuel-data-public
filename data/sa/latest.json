@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-25T02:41:50Z",
+  "fetched_at": "2026-12-25T08:56:44Z",
   "station_count": 702,
   "fuel_types": [
     "E10",
@@ -2185,12 +2185,14 @@
       "prices": {
         "U91": 169.9,
         "Diesel": 219.9,
-        "U95": 184.9,
-        "U98": 192.9
+        "U95": 184.9
       },
       "updated": "2026-12-24T04:49:25Z",
       "lat": -34.914374793251525,
-      "lng": 138.65649714821575
+      "lng": 138.65649714821575,
+      "unavailable_fuels": [
+        "U98"
+      ]
     },
     {
       "brand": "X Convenience",
@@ -3936,11 +3938,11 @@
       "address": "5 Stenhouse Bay Road, SA 5575",
       "state": "SA",
       "prices": {
-        "U91": 206.0,
+        "U91": 214.0,
         "Diesel": 245.0,
-        "U95": 225.0
+        "U95": 234.0
       },
-      "updated": "2026-12-14T04:09:08Z",
+      "updated": "2026-12-25T07:56:36Z",
       "lat": -35.235738,
       "lng": 136.980618
     },
@@ -4877,14 +4879,16 @@
       "state": "SA",
       "prices": {
         "U91": 199.9,
-        "Diesel": 228.9,
         "LPG": 124.5,
         "U98": 222.9,
         "E10": 195.9
       },
       "updated": "2026-12-20T21:10:08Z",
       "lat": -34.283472,
-      "lng": 140.596303
+      "lng": 140.596303,
+      "unavailable_fuels": [
+        "Diesel"
+      ]
     },
     {
       "brand": "On the Run",
@@ -5899,12 +5903,14 @@
       "state": "SA",
       "prices": {
         "U91": 209.9,
-        "U98": 229.9,
-        "Premium Diesel": 249.9
+        "U98": 229.9
       },
-      "updated": "2026-12-21T19:40:23Z",
+      "updated": "2026-12-25T03:11:21Z",
       "lat": -33.929323,
-      "lng": 137.631827
+      "lng": 137.631827,
+      "unavailable_fuels": [
+        "Premium Diesel"
+      ]
     },
     {
       "brand": "Perrys",
@@ -8652,12 +8658,12 @@
       "address": "Hanson Road (Cnr First Avenue), SA 5009",
       "state": "SA",
       "prices": {
-        "U91": 186.9,
-        "U95": 203.9,
-        "U98": 209.9,
+        "U91": 188.9,
+        "U95": 205.9,
+        "U98": 211.9,
         "Premium Diesel": 237.9
       },
-      "updated": "2026-12-23T04:57:07Z",
+      "updated": "2026-12-25T02:47:07Z",
       "lat": -34.872353,
       "lng": 138.548368
     },
@@ -10705,11 +10711,11 @@
       "address": "33-35 Main S Rd, SA 5202",
       "state": "SA",
       "prices": {
-        "U91": 194.9,
-        "Diesel": 249.9,
+        "U91": 197.9,
+        "Diesel": 250.9,
         "U98": 229.9
       },
-      "updated": "2026-12-21T08:14:45Z",
+      "updated": "2026-12-25T05:50:23Z",
       "lat": -35.39365865437315,
       "lng": 138.46164690767213
     },

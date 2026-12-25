@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-25T02:41:50Z",
+  "fetched_at": "2026-12-25T08:56:44Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1295,
+  "station_count": 1301,
   "by_state": {
     "ACT": 18,
-    "NSW": 1191,
+    "NSW": 1195,
     "NT": 7,
-    "QLD": 33,
+    "QLD": 35,
     "SA": 26,
     "TAS": 2,
     "VIC": 18
@@ -18,41 +18,41 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
+    "7-Eleven": 66,
     "Independent": 65,
-    "7-Eleven": 65,
     "BP": 52,
     "NRMA": 45,
-    "EG Ampol": 27,
+    "EG Ampol": 28,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 18,
+    "Ampol": 19,
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
+    "Metro Fuel": 10,
     "Costco": 9,
-    "Metro Fuel": 9,
     "EVUp": 9,
+    "United": 8,
     "Mobil": 8,
     "Evie Networks": 7,
-    "United": 7,
     "Liberty": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
-    "U-Go": 3,
+    "Ampol Foodary": 3,
     "Budget": 3,
     "Puma Energy": 2,
+    "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
     "Lowes": 1,
+    "U-Go": 1,
     "Westside": 1,
     "Shell Express": 1,
     "EBM Ampol": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
-    "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -2325,6 +2325,24 @@
       "lng": 153.06953
     },
     {
+      "brand": "Ampol Foodary",
+      "code": "NSW:2676",
+      "name": "Ampol Foodary New Lambton",
+      "address": "148 Bridges Rd, NEW LAMBTON NSW 2305",
+      "state": "NSW",
+      "lat": -32.932783,
+      "lng": 151.713774
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:17310",
+      "name": "Ampol Foodary St Ives North",
+      "address": "363 Mona Vale Road, ST IVES NORTH NSW 2075",
+      "state": "NSW",
+      "lat": -33.716381,
+      "lng": 151.173316
+    },
+    {
       "brand": "Ampol",
       "code": "NSW:20051",
       "name": "Ampol Guyra",
@@ -4537,6 +4555,15 @@
       "state": "NSW",
       "lat": -29.467022,
       "lng": 149.841302
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:664",
+      "name": "EG Ampol Newport",
+      "address": "348 Barrenjoey Road, Newport NSW 2106",
+      "state": "NSW",
+      "lat": -33.655608,
+      "lng": 151.320225
     },
     {
       "brand": "EG Ampol",
@@ -6913,6 +6940,15 @@
       "state": "NSW",
       "lat": -34.479927,
       "lng": 150.845923
+    },
+    {
+      "brand": "Metro Fuel",
+      "code": "NSW:1243",
+      "name": "Metro Castle Cove",
+      "address": "327 Eastern Valley Way, Castle Cove NSW 2069",
+      "state": "NSW",
+      "lat": -33.784861,
+      "lng": 151.201044
     },
     {
       "brand": "Metro Fuel",
@@ -10452,15 +10488,6 @@
       "lng": 151.742527
     },
     {
-      "brand": "U-Go",
-      "code": "NSW:18311",
-      "name": "U-Go Yamba (Self- serve)",
-      "address": "22 Treelands DR, Yamba NSW 2464",
-      "state": "NSW",
-      "lat": -29.427004,
-      "lng": 153.327922
-    },
-    {
       "brand": "United",
       "code": "NSW:2004",
       "name": "United Marulan",
@@ -10468,6 +10495,15 @@
       "state": "NSW",
       "lat": -34.708406,
       "lng": 150.008593
+    },
+    {
+      "brand": "United",
+      "code": "NSW:466",
+      "name": "United Petroleum Mayfield",
+      "address": "40 Industrial Drive, Mayfield NSW 2304",
+      "state": "NSW",
+      "lat": -32.897243,
+      "lng": 151.751809
     },
     {
       "brand": "United",
@@ -11017,6 +11053,23 @@
       ]
     },
     {
+      "brand": "7-Eleven",
+      "code": "QLD:61401324",
+      "name": "7-Eleven Newmarket",
+      "address": "85 Enoggera Rd & Edmondstone St, QLD 4051",
+      "state": "QLD",
+      "lat": -27.438767,
+      "lng": 153.007379,
+      "unavailable_fuels": [
+        "E10",
+        "LPG",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Ampol",
       "code": "QLD:61402893",
       "name": "Ampol Blackwater Diesel Stop",
@@ -11281,6 +11334,21 @@
       "state": "QLD",
       "lat": -23.853963,
       "lng": 151.225169
+    },
+    {
+      "brand": "Pacific Fuel Solutions",
+      "code": "QLD:61451705",
+      "name": "Pacific Fuels Cannonvale",
+      "address": "138 Shute Harbour Rd, QLD 4802",
+      "state": "QLD",
+      "lat": -20.278555,
+      "lng": 148.691745,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
     },
     {
       "brand": "Independent",
@@ -11737,6 +11805,21 @@
       ]
     },
     {
+      "brand": "Ampol",
+      "code": "VIC:vYMNcxk/D5az1PNJFSo59ypwt1rKjwtOpvVnI4D1jFo=",
+      "name": "Ampol Foodary Roxburgh Park",
+      "address": "124-130 Somerton Road, Roxburgh Park, 3064",
+      "state": "VIC",
+      "lat": -37.6415259,
+      "lng": 144.9367828,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "VIC:mCLy5LVa9a0SixEFe/OR+X+ByeAARLmlUYE3eNnzwMs=",
       "name": "Birchip Motel & Caravan Park",
@@ -11943,20 +12026,6 @@
       "lng": 143.14631006,
       "unavailable_fuels": [
         "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "VIC:1BunhMmV5hX07nGYdd2zpfsjhyguWFsoGzv5wNybGo4=",
-      "name": "U-Go Echuca",
-      "address": "200 Ogilvie Avenue, Echuca, 3564",
-      "state": "VIC",
-      "lat": -36.14029532,
-      "lng": 144.75306563,
-      "unavailable_fuels": [
-        "Premium Diesel",
         "U91",
         "U98"
       ]

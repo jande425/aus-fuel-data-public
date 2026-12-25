@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-25T01:01:24Z",
+  "fetched_at": "2026-12-25T02:41:50Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1295,
   "by_state": {
     "ACT": 18,
-    "NSW": 1190,
+    "NSW": 1191,
     "NT": 7,
     "QLD": 33,
     "SA": 26,
     "TAS": 2,
-    "VIC": 19
+    "VIC": 18
   },
   "by_brand": {
     "Exploren": 236,
@@ -22,7 +22,7 @@
     "7-Eleven": 65,
     "BP": 52,
     "NRMA": 45,
-    "EG Ampol": 26,
+    "EG Ampol": 27,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 18,
@@ -41,11 +41,11 @@
     "Speedway": 4,
     "U-Go": 3,
     "Budget": 3,
-    "Shell Express": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "Lowes": 1,
     "Westside": 1,
+    "Shell Express": 1,
     "EBM Ampol": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
@@ -4465,6 +4465,15 @@
       "state": "NSW",
       "lat": -33.836289,
       "lng": 148.692688
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:670",
+      "name": "EG Ampol Fairy Meadow",
+      "address": "47 Princes Highway, Fairy Meadow NSW 2519",
+      "state": "NSW",
+      "lat": -34.393972,
+      "lng": 150.892534
     },
     {
       "brand": "EG Ampol",
@@ -11906,21 +11915,6 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Shell Express",
-      "code": "VIC:/iriY+1pTxumQkrgSvKAcOhZ9+RLaMC2hYX+3jES3bI=",
-      "name": "Shell Express Ponderosa",
-      "address": "465 Raglan Parade, WARRNAMBOOL, 3280",
-      "state": "VIC",
-      "lat": -38.383499490079465,
-      "lng": 142.49125854992366,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },

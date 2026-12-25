@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-25T09:49:01Z",
+  "fetched_at": "2026-12-25T11:42:47Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1299,
+  "station_count": 1298,
   "by_state": {
     "ACT": 18,
-    "NSW": 1195,
+    "NSW": 1194,
     "NT": 7,
     "QLD": 34,
     "SA": 26,
@@ -39,8 +39,8 @@
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
-    "Ampol Foodary": 3,
     "Budget": 3,
+    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Pacific Fuel Solutions": 2,
     "Metro Petroleum": 2,
@@ -2323,15 +2323,6 @@
       "state": "NSW",
       "lat": -29.919141,
       "lng": 153.06953
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:2676",
-      "name": "Ampol Foodary New Lambton",
-      "address": "148 Bridges Rd, NEW LAMBTON NSW 2305",
-      "state": "NSW",
-      "lat": -32.932783,
-      "lng": 151.713774
     },
     {
       "brand": "Ampol Foodary",

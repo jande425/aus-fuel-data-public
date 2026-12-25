@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-25T23:12:18Z",
+  "fetched_at": "2026-12-25T23:29:51Z",
   "station_count": 705,
   "fuel_types": [
     "E10",
@@ -9397,13 +9397,15 @@
       "address": "49 Main Street, SA 5602",
       "state": "SA",
       "prices": {
-        "U91": 196.0,
         "Diesel": 229.0,
         "U98": 225.0
       },
-      "updated": "2026-12-23T03:44:41Z",
+      "updated": "2026-12-25T23:15:31Z",
       "lat": -33.682956,
-      "lng": 136.922231
+      "lng": 136.922231,
+      "unavailable_fuels": [
+        "U91"
+      ]
     },
     {
       "brand": "Perrys",
@@ -10360,17 +10362,15 @@
       "prices": {
         "U91": 187.5,
         "Diesel": 229.9,
+        "LPG": 99.9,
         "U95": 201.5,
         "U98": 210.5,
         "E10": 183.5,
         "Premium Diesel": 231.9
       },
-      "updated": "2026-12-22T00:00:06Z",
+      "updated": "2026-12-25T23:25:12Z",
       "lat": -34.75075838835483,
-      "lng": 138.6567932539673,
-      "unavailable_fuels": [
-        "LPG"
-      ]
+      "lng": 138.6567932539673
     },
     {
       "brand": "Perrys",

@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-25T11:42:47Z",
+  "fetched_at": "2026-12-25T17:41:09Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1298,
+  "station_count": 1295,
   "by_state": {
     "ACT": 18,
-    "NSW": 1194,
+    "NSW": 1192,
     "NT": 7,
-    "QLD": 34,
+    "QLD": 33,
     "SA": 26,
     "TAS": 2,
     "VIC": 17
@@ -18,19 +18,19 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
-    "Independent": 65,
+    "Independent": 64,
     "7-Eleven": 64,
     "BP": 52,
     "NRMA": 45,
-    "EG Ampol": 28,
+    "EG Ampol": 27,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 19,
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
-    "Metro Fuel": 10,
     "Costco": 9,
+    "Metro Fuel": 9,
     "EVUp": 9,
     "United": 8,
     "Mobil": 8,
@@ -4549,15 +4549,6 @@
     },
     {
       "brand": "EG Ampol",
-      "code": "NSW:664",
-      "name": "EG Ampol Newport",
-      "address": "348 Barrenjoey Road, Newport NSW 2106",
-      "state": "NSW",
-      "lat": -33.655608,
-      "lng": 151.320225
-    },
-    {
-      "brand": "EG Ampol",
       "code": "NSW:575",
       "name": "EG Ampol Nowra",
       "address": "58 North Street, Nowra NSW 2541",
@@ -6931,15 +6922,6 @@
       "state": "NSW",
       "lat": -34.479927,
       "lng": 150.845923
-    },
-    {
-      "brand": "Metro Fuel",
-      "code": "NSW:1243",
-      "name": "Metro Castle Cove",
-      "address": "327 Eastern Valley Way, Castle Cove NSW 2069",
-      "state": "NSW",
-      "lat": -33.784861,
-      "lng": 151.201044
     },
     {
       "brand": "Metro Fuel",
@@ -11085,21 +11067,6 @@
       "unavailable_fuels": [
         "Diesel",
         "Premium Diesel"
-      ]
-    },
-    {
-      "brand": "Independent",
-      "code": "QLD:61401869",
-      "name": "Aussie World Garage Palmview",
-      "address": "73 Frizzo Road, QLD 4553",
-      "state": "QLD",
-      "lat": -26.751733,
-      "lng": 153.046037,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
-        "U91",
-        "U98"
       ]
     },
     {

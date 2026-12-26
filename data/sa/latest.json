@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-26T20:49:35Z",
-  "station_count": 706,
+  "fetched_at": "2026-12-26T21:18:35Z",
+  "station_count": 705,
   "fuel_types": [
     "E10",
     "U91",
@@ -3437,11 +3437,11 @@
       "address": "32-34 Princes Highway, SA 5260",
       "state": "SA",
       "prices": {
-        "U91": 191.9,
+        "U91": 193.9,
         "Diesel": 233.9,
         "U95": 207.9
       },
-      "updated": "2026-12-23T20:42:35Z",
+      "updated": "2026-12-26T21:06:56Z",
       "lat": -35.263197,
       "lng": 139.456869
     },
@@ -4419,21 +4419,6 @@
       "updated": "2026-12-20T20:01:04Z",
       "lat": -32.12178645482599,
       "lng": 133.68715273313524
-    },
-    {
-      "brand": "Liberty",
-      "code": "SA:61501603",
-      "name": "Liberty Ceduna",
-      "address": "19 Mckenzie St, SA 5690",
-      "state": "SA",
-      "prices": {
-        "U91": 210.9,
-        "Diesel": 238.9,
-        "U98": 245.9
-      },
-      "updated": "2026-12-09T06:01:05Z",
-      "lat": -32.125712,
-      "lng": 133.676283
     },
     {
       "brand": "Perrys",
@@ -8952,16 +8937,16 @@
       "address": "993-997 South Road, SA 5039",
       "state": "SA",
       "prices": {
-        "U91": 177.9,
-        "Diesel": 229.5,
+        "U91": 179.9,
+        "Diesel": 231.5,
         "LPG": 107.9,
-        "U95": 191.9,
-        "U98": 200.9,
-        "E10": 173.9,
-        "Premium Diesel": 231.5,
+        "U95": 193.9,
+        "U98": 202.9,
+        "E10": 175.9,
+        "Premium Diesel": 233.5,
         "E85": 249.9
       },
-      "updated": "2026-12-22T22:30:15Z",
+      "updated": "2026-12-26T20:55:08Z",
       "lat": -34.982234,
       "lng": 138.574606
     },

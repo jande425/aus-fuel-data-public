@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-26T04:19:45Z",
+  "fetched_at": "2026-12-26T07:36:56Z",
   "station_count": 705,
   "fuel_types": [
     "E10",
@@ -2829,12 +2829,14 @@
       "prices": {
         "U91": 197.4,
         "U95": 214.9,
-        "U98": 220.4,
-        "Premium Diesel": 241.4
+        "U98": 220.4
       },
-      "updated": "2026-12-24T01:15:31Z",
+      "updated": "2026-12-23T20:01:04Z",
       "lat": -34.62254186946981,
-      "lng": 138.73896792394257
+      "lng": 138.73896792394257,
+      "unavailable_fuels": [
+        "Premium Diesel"
+      ]
     },
     {
       "brand": "AM/PM",
@@ -8464,14 +8466,16 @@
       "state": "SA",
       "prices": {
         "U91": 187.5,
-        "Diesel": 218.5,
         "U98": 209.5,
         "E10": 186.5,
         "Premium Diesel": 221.5
       },
       "updated": "2026-12-24T01:50:48Z",
       "lat": -34.863954,
-      "lng": 138.600776
+      "lng": 138.600776,
+      "unavailable_fuels": [
+        "Diesel"
+      ]
     },
     {
       "brand": "X Convenience",
@@ -8864,7 +8868,6 @@
       "prices": {
         "U91": 185.5,
         "Diesel": 229.5,
-        "U98": 208.5,
         "E10": 181.5,
         "Premium Diesel": 235.5
       },
@@ -8872,7 +8875,8 @@
       "lat": -34.843167,
       "lng": 138.514511,
       "unavailable_fuels": [
-        "LPG"
+        "LPG",
+        "U98"
       ]
     },
     {
@@ -11094,15 +11098,17 @@
       "address": "2 Augusta Hwy, SA 5700",
       "state": "SA",
       "prices": {
-        "U91": 187.9,
         "Diesel": 231.9,
         "U95": 203.9,
         "U98": 212.9,
         "Premium Diesel": 234.9
       },
-      "updated": "2026-12-26T00:08:01Z",
+      "updated": "2026-12-22T01:15:13Z",
       "lat": -32.50606165185453,
-      "lng": 137.7852673579904
+      "lng": 137.7852673579904,
+      "unavailable_fuels": [
+        "U91"
+      ]
     },
     {
       "brand": "BP",

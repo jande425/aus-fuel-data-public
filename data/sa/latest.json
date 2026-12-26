@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-25T23:55:56Z",
+  "fetched_at": "2026-12-26T04:19:45Z",
   "station_count": 705,
   "fuel_types": [
     "E10",
@@ -2185,14 +2185,12 @@
       "prices": {
         "U91": 169.9,
         "Diesel": 219.9,
-        "U95": 184.9
+        "U95": 184.9,
+        "U98": 192.9
       },
-      "updated": "2026-12-24T04:49:25Z",
+      "updated": "2026-12-26T00:22:00Z",
       "lat": -34.914374793251525,
-      "lng": 138.65649714821575,
-      "unavailable_fuels": [
-        "U98"
-      ]
+      "lng": 138.65649714821575
     },
     {
       "brand": "X Convenience",
@@ -4909,16 +4907,14 @@
       "state": "SA",
       "prices": {
         "U91": 199.9,
+        "Diesel": 228.9,
         "LPG": 124.5,
         "U98": 222.9,
         "E10": 195.9
       },
-      "updated": "2026-12-20T21:10:08Z",
+      "updated": "2026-12-26T00:35:06Z",
       "lat": -34.283472,
-      "lng": 140.596303,
-      "unavailable_fuels": [
-        "Diesel"
-      ]
+      "lng": 140.596303
     },
     {
       "brand": "On the Run",
@@ -5947,14 +5943,14 @@
       "address": "5 Charles Tce, SA 5556",
       "state": "SA",
       "prices": {
-        "U91": 209.9,
         "U98": 229.9
       },
-      "updated": "2026-12-25T03:11:21Z",
+      "updated": "2026-12-26T00:56:52Z",
       "lat": -33.929323,
       "lng": 137.631827,
       "unavailable_fuels": [
-        "Premium Diesel"
+        "Premium Diesel",
+        "U91"
       ]
     },
     {
@@ -8903,13 +8899,13 @@
       "state": "SA",
       "prices": {
         "U91": 187.5,
-        "Diesel": 218.5,
         "U98": 207.5
       },
-      "updated": "2026-12-24T08:16:03Z",
+      "updated": "2026-12-24T08:16:02Z",
       "lat": -34.821243,
       "lng": 138.638303,
       "unavailable_fuels": [
+        "Diesel",
         "E10",
         "Premium Diesel"
       ]
@@ -9397,15 +9393,13 @@
       "address": "49 Main Street, SA 5602",
       "state": "SA",
       "prices": {
+        "U91": 196.0,
         "Diesel": 229.0,
         "U98": 225.0
       },
-      "updated": "2026-12-25T23:15:31Z",
+      "updated": "2026-12-26T01:21:58Z",
       "lat": -33.682956,
-      "lng": 136.922231,
-      "unavailable_fuels": [
-        "U91"
-      ]
+      "lng": 136.922231
     },
     {
       "brand": "Perrys",
@@ -11100,17 +11094,15 @@
       "address": "2 Augusta Hwy, SA 5700",
       "state": "SA",
       "prices": {
+        "U91": 187.9,
         "Diesel": 231.9,
         "U95": 203.9,
         "U98": 212.9,
         "Premium Diesel": 234.9
       },
-      "updated": "2026-12-22T01:15:13Z",
+      "updated": "2026-12-26T00:08:01Z",
       "lat": -32.50606165185453,
-      "lng": 137.7852673579904,
-      "unavailable_fuels": [
-        "U91"
-      ]
+      "lng": 137.7852673579904
     },
     {
       "brand": "BP",

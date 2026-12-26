@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-25T23:55:56Z",
+  "fetched_at": "2026-12-26T04:19:45Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1268,
+  "station_count": 1277,
   "by_state": {
     "ACT": 16,
     "NSW": 1171,
@@ -9,7 +9,7 @@
     "QLD": 29,
     "SA": 23,
     "TAS": 1,
-    "VIC": 21
+    "VIC": 30
   },
   "by_brand": {
     "Exploren": 236,
@@ -28,13 +28,13 @@
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
+    "Mobil": 11,
+    "Pearl Energy": 10,
     "Metro Fuel": 9,
     "EVUp": 9,
-    "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
     "Liberty": 7,
-    "Pearl Energy": 5,
     "Everty": 4,
     "EG Ampol": 4,
     "Speedway": 4,
@@ -53,7 +53,8 @@
     "IOR": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "Texan Petroleum": 1
+    "Texan Petroleum": 1,
+    "YGS": 1
   },
   "stations": [
     {
@@ -11605,6 +11606,51 @@
       ]
     },
     {
+      "brand": "Mobil",
+      "code": "VIC:WyBJeQH8RCHwbekIYTPp8nhoWXz+KP6Qe78v0QtN8LY=",
+      "name": "Mobil Ararat",
+      "address": "68 Vincent  Street, Ararat, 3377",
+      "state": "VIC",
+      "lat": -37.28465765,
+      "lng": 142.93153813,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Mobil",
+      "code": "VIC:xD8UOdTpyz/Tgi6hmJmQ3EfmPP7G5i6sae8wUgdyoYs=",
+      "name": "Mobil Moe",
+      "address": "81 Lloyd Street, MOE, 3825",
+      "state": "VIC",
+      "lat": -38.17798413,
+      "lng": 146.25736587,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Mobil",
+      "code": "VIC:GOO1DtUrHivREM99sV3QzkomULtFbP6KTJDmcKkQ0gw=",
+      "name": "Mobil Wangaratta",
+      "address": "187-189 TONE   ROAD, Wangaratta, 3677",
+      "state": "VIC",
+      "lat": -36.36921977,
+      "lng": 146.29400713,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Caltex",
       "code": "VIC:0pWX7gsGXigZH+i7Z8WC19D0MMbudvZqlOpkmgN6ZkQ=",
       "name": "Octane Newport",
@@ -11627,6 +11673,79 @@
       "lng": 147.5926446,
       "unavailable_fuels": [
         "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Pearl Energy",
+      "code": "VIC:K8nxVZ4GBXg+aRON7kKthW5lnfb3DyOijLgId7eQpyw=",
+      "name": "Pearl Energy Bakery Hill",
+      "address": "110 Humffray Street S, Bakery Hill, 3350",
+      "state": "VIC",
+      "lat": -37.56473445,
+      "lng": 143.86459559,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Pearl Energy",
+      "code": "VIC:7LwajMkkx0hWrAHjx7yEMKF3/0IkDHS0WAObfQBWGhE=",
+      "name": "Pearl Energy Sebastopol",
+      "address": "3 Hertford  Street, Sebastopol, 3356",
+      "state": "VIC",
+      "lat": -37.58552399,
+      "lng": 143.83989914,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Pearl Energy",
+      "code": "VIC:ck0ChDUQosLhOS9dLEiDvHpR2Ria25z39/WG3DH0Xwo=",
+      "name": "Pearl Energy Wangaratta",
+      "address": "73-75 Greta  ROAD, Wangaratta, 3677",
+      "state": "VIC",
+      "lat": -36.36986391,
+      "lng": 146.31353023,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U95"
+      ]
+    },
+    {
+      "brand": "Pearl Energy",
+      "code": "VIC:m8MPOErddplYczmHfunciwC9lef8P5TIhrCiGnFZARk=",
+      "name": "Pearl Energy Wodonga",
+      "address": "177 Lawrence Street, Wodonga, 3690",
+      "state": "VIC",
+      "lat": -36.12479065,
+      "lng": 146.88881143,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Pearl Energy",
+      "code": "VIC:EXwENrBIgYuiiu2R29q4wHsShhDV2zgqI6maNt4xuPo=",
+      "name": "Pearl energy Shepparton",
+      "address": "1 187-205 Wyndham street, SHEPPARTON, 3630",
+      "state": "VIC",
+      "lat": -36.37737267,
+      "lng": 145.4003468,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
         "U91",
         "U98"
       ]
@@ -11695,6 +11814,20 @@
       "state": "VIC",
       "lat": -38.22783637,
       "lng": 143.14631006,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "YGS",
+      "code": "VIC:zJLi1UidMW+lg9aqZYaflneV14xgN1AYUpqu0GXCDMw=",
+      "name": "Yambuk General Store & Post Office",
+      "address": "4252 Princes Highway, Yambuk, 3285",
+      "state": "VIC",
+      "lat": -38.31541174,
+      "lng": 142.0646952,
       "unavailable_fuels": [
         "Diesel",
         "U91",

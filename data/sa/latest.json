@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-26T17:50:50Z",
-  "station_count": 705,
+  "fetched_at": "2026-12-26T20:49:35Z",
+  "station_count": 706,
   "fuel_types": [
     "E10",
     "U91",
@@ -5384,12 +5384,12 @@
       "state": "SA",
       "prices": {
         "U91": 185.9,
-        "Diesel": 252.9,
+        "Diesel": 253.9,
         "U98": 212.9,
         "E10": 183.9,
-        "Premium Diesel": 254.9
+        "Premium Diesel": 255.9
       },
-      "updated": "2026-12-23T20:59:09Z",
+      "updated": "2026-12-26T20:44:45Z",
       "lat": -35.53867770525654,
       "lng": 138.6382512711639
     },
@@ -7893,6 +7893,21 @@
       "lng": 138.681396
     },
     {
+      "brand": "Costco",
+      "code": "SA:61577032",
+      "name": "Costco Kilburn",
+      "address": "404-406 Churchill Road, SA 5084",
+      "state": "SA",
+      "prices": {
+        "U91": 182.7,
+        "U98": 202.7,
+        "Premium Diesel": 218.7
+      },
+      "updated": "2026-12-26T19:15:09Z",
+      "lat": -34.8639728811947,
+      "lng": 138.58272886725658
+    },
+    {
       "brand": "Mogas",
       "code": "SA:61577033",
       "name": "Bascombe Autoag",
@@ -10293,13 +10308,13 @@
       "address": "837 South Rd, SA 5039",
       "state": "SA",
       "prices": {
-        "U91": 177.9,
-        "Diesel": 229.5,
-        "U98": 202.9,
-        "E10": 175.9,
-        "Premium Diesel": 231.5
+        "U91": 179.9,
+        "Diesel": 234.9,
+        "U98": 204.9,
+        "E10": 177.9,
+        "Premium Diesel": 236.9
       },
-      "updated": "2026-12-16T03:06:18Z",
+      "updated": "2026-12-26T20:25:00Z",
       "lat": -34.97095223714421,
       "lng": 138.5737597147499
     },

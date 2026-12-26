@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-26T21:18:35Z",
+  "fetched_at": "2026-12-26T22:55:46Z",
   "station_count": 705,
   "fuel_types": [
     "E10",
@@ -1091,9 +1091,9 @@
       "prices": {
         "U91": 196.5,
         "U98": 220.5,
-        "Premium Diesel": 250.5
+        "Premium Diesel": 249.5
       },
-      "updated": "2026-12-24T04:26:24Z",
+      "updated": "2026-12-26T22:32:03Z",
       "lat": -34.779615,
       "lng": 138.722329
     },
@@ -8866,17 +8866,17 @@
       "address": "Cnr St Vincents & Perkins Drive, SA 5015",
       "state": "SA",
       "prices": {
+        "U91": 185.5,
         "Diesel": 229.5,
+        "U98": 208.5,
         "E10": 181.5,
         "Premium Diesel": 235.5
       },
-      "updated": "2026-12-25T21:55:24Z",
+      "updated": "2026-12-26T22:20:38Z",
       "lat": -34.843167,
       "lng": 138.514511,
       "unavailable_fuels": [
-        "LPG",
-        "U91",
-        "U98"
+        "LPG"
       ]
     },
     {

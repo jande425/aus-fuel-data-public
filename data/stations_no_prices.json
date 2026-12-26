@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-26T21:18:35Z",
+  "fetched_at": "2026-12-26T22:55:46Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1276,
+  "station_count": 1274,
   "by_state": {
     "ACT": 16,
-    "NSW": 1172,
+    "NSW": 1171,
     "NT": 7,
     "QLD": 30,
     "SA": 23,
     "TAS": 1,
-    "VIC": 27
+    "VIC": 26
   },
   "by_brand": {
     "Exploren": 236,
@@ -28,16 +28,16 @@
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
-    "Mobil": 11,
     "Pearl Energy": 10,
+    "Mobil": 10,
     "Metro Fuel": 9,
     "Liberty": 9,
     "EVUp": 9,
     "Evie Networks": 7,
     "United": 7,
     "Everty": 4,
-    "EG Ampol": 4,
     "Speedway": 4,
+    "EG Ampol": 3,
     "Budget": 3,
     "Ampol Foodary": 2,
     "U-Go": 2,
@@ -52,8 +52,8 @@
     "IOR": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "Texan Petroleum": 1,
-    "YGS": 1
+    "YGS": 1,
+    "Texan Petroleum": 1
   },
   "stations": [
     {
@@ -4357,15 +4357,6 @@
       "state": "NSW",
       "lat": -35.10262,
       "lng": 150.650238
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "NSW:508",
-      "name": "EG Ampol Bulli",
-      "address": "261-265 Princes Highway, Bulli NSW 2516",
-      "state": "NSW",
-      "lat": -34.335613,
-      "lng": 150.913262
     },
     {
       "brand": "EG Ampol",
@@ -11610,22 +11601,6 @@
       "lat": -38.17798413,
       "lng": 146.25736587,
       "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Mobil",
-      "code": "VIC:GOO1DtUrHivREM99sV3QzkomULtFbP6KTJDmcKkQ0gw=",
-      "name": "Mobil Wangaratta",
-      "address": "187-189 TONE   ROAD, Wangaratta, 3677",
-      "state": "VIC",
-      "lat": -36.36921977,
-      "lng": 146.29400713,
-      "unavailable_fuels": [
-        "E10",
         "Premium Diesel",
         "U91",
         "U95",

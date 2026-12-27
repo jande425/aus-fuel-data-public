@@ -2,7 +2,7 @@
   "source": "TAS_FuelData",
   "version": 2,
   "state": "TAS",
-  "fetched_at": "2026-12-27T09:45:23Z",
+  "fetched_at": "2026-12-27T11:44:44Z",
   "station_count": 300,
   "fuel_types": [
     "E10",
@@ -1759,12 +1759,12 @@
       "address": "32-36 Main Road, George Town TAS 7253",
       "state": "TAS",
       "prices": {
-        "E10": 192.9,
+        "E10": 194.9,
         "U95": 214.9,
         "Diesel": 239.9,
         "U91": 201.9
       },
-      "updated": "2026-12-27T02:06:17Z",
+      "updated": "2026-12-27T10:42:12Z",
       "lat": -41.1082991,
       "lng": 146.8312461
     },
@@ -1998,14 +1998,14 @@
       "address": "64 Sandy Bay Road, Battery Point TAS 7004",
       "state": "TAS",
       "prices": {
-        "E10": 196.9,
+        "E10": 195.9,
         "LPG": 120.9,
         "U98": 262.9,
         "Premium Diesel": 255.9,
         "U91": 205.9,
         "U95": 228.9
       },
-      "updated": "2026-12-27T00:42:14Z",
+      "updated": "2026-12-27T10:06:14Z",
       "lat": -42.8895283,
       "lng": 147.3306035
     },
@@ -2456,7 +2456,7 @@
         "Premium Diesel": 263.9,
         "U91": 209.9
       },
-      "updated": "2026-12-27T06:45:28Z",
+      "updated": "2026-12-27T11:39:15Z",
       "lat": -41.443077,
       "lng": 147.138069
     },
@@ -2570,14 +2570,14 @@
       "address": "41 Main Street, St. Marys TAS 7215",
       "state": "TAS",
       "prices": {
-        "E10": 208.9,
+        "E10": 210.9,
         "U95": 223.9,
         "U98": 229.9,
         "Premium Diesel": 257.9,
         "U91": 206.9,
         "Diesel": 239.9
       },
-      "updated": "2026-12-26T03:12:13Z",
+      "updated": "2026-12-27T10:09:14Z",
       "lat": -41.5786152,
       "lng": 148.1878919
     },
@@ -3034,13 +3034,14 @@
       "address": "6959 Arthur HWY, Port Arthur TAS 7182",
       "state": "TAS",
       "prices": {
+        "E10": 210.9,
         "U95": 223.9,
-        "U98": 236.9,
+        "U98": 238.9,
         "Premium Diesel": 251.9,
-        "Diesel": 237.9,
-        "U91": 209.9
+        "U91": 209.9,
+        "Diesel": 237.9
       },
-      "updated": "2026-12-27T09:09:14Z",
+      "updated": "2026-12-27T10:22:00Z",
       "lat": -43.1398441,
       "lng": 147.8511617
     },

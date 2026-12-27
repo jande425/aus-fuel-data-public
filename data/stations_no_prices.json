@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-27T18:50:50Z",
+  "fetched_at": "2026-12-27T21:49:51Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1273,
+  "station_count": 1268,
   "by_state": {
     "ACT": 16,
-    "NSW": 1172,
+    "NSW": 1171,
     "NT": 7,
     "QLD": 30,
     "SA": 23,
     "TAS": 1,
-    "VIC": 24
+    "VIC": 20
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,8 +18,8 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
-    "Independent": 65,
     "7-Eleven": 65,
+    "Independent": 64,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
@@ -28,13 +28,13 @@
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
-    "Mobil": 10,
     "Metro Fuel": 9,
     "Liberty": 9,
     "EVUp": 9,
-    "Pearl Energy": 8,
+    "Mobil": 9,
     "Evie Networks": 7,
     "United": 7,
+    "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
     "EG Ampol": 3,
@@ -52,8 +52,8 @@
     "IOR": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "YGS": 1,
-    "Texan Petroleum": 1
+    "Texan Petroleum": 1,
+    "YGS": 1
   },
   "stations": [
     {
@@ -5239,15 +5239,6 @@
       "state": "NSW",
       "lat": -33.225288,
       "lng": 151.420676
-    },
-    {
-      "brand": "Independent",
-      "code": "NSW:1729",
-      "name": "Independent Carroll",
-      "address": "70 76 Breeza Street, Carroll NSW 2340",
-      "state": "NSW",
-      "lat": -30.985902,
-      "lng": 150.446131
     },
     {
       "brand": "Independent",
@@ -11600,21 +11591,6 @@
       ]
     },
     {
-      "brand": "Mobil",
-      "code": "VIC:xD8UOdTpyz/Tgi6hmJmQ3EfmPP7G5i6sae8wUgdyoYs=",
-      "name": "Mobil Moe",
-      "address": "81 Lloyd Street, MOE, 3825",
-      "state": "VIC",
-      "lat": -38.17798413,
-      "lng": 146.25736587,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Caltex",
       "code": "VIC:0pWX7gsGXigZH+i7Z8WC19D0MMbudvZqlOpkmgN6ZkQ=",
       "name": "Octane Newport",
@@ -11637,50 +11613,6 @@
       "lng": 147.5926446,
       "unavailable_fuels": [
         "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Pearl Energy",
-      "code": "VIC:K8nxVZ4GBXg+aRON7kKthW5lnfb3DyOijLgId7eQpyw=",
-      "name": "Pearl Energy Bakery Hill",
-      "address": "110 Humffray Street S, Bakery Hill, 3350",
-      "state": "VIC",
-      "lat": -37.56473445,
-      "lng": 143.86459559,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Pearl Energy",
-      "code": "VIC:ck0ChDUQosLhOS9dLEiDvHpR2Ria25z39/WG3DH0Xwo=",
-      "name": "Pearl Energy Wangaratta",
-      "address": "73-75 Greta  ROAD, Wangaratta, 3677",
-      "state": "VIC",
-      "lat": -36.36986391,
-      "lng": 146.31353023,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
-      ]
-    },
-    {
-      "brand": "Pearl Energy",
-      "code": "VIC:EXwENrBIgYuiiu2R29q4wHsShhDV2zgqI6maNt4xuPo=",
-      "name": "Pearl energy Shepparton",
-      "address": "1 187-205 Wyndham street, SHEPPARTON, 3630",
-      "state": "VIC",
-      "lat": -36.37737267,
-      "lng": 145.4003468,
-      "unavailable_fuels": [
-        "Diesel",
-        "E10",
         "U91",
         "U98"
       ]

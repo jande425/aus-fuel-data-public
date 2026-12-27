@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T11:44:44Z",
-  "total_stations": 7920,
+  "last_updated": "2026-12-27T16:39:50Z",
+  "total_stations": 7922,
   "total_states": 8,
   "fuel_types": [
     "B20",
@@ -21,57 +21,57 @@
       "station_count": 62,
       "price_count": 264,
       "file": "act/latest.json",
-      "checksum": "48df0ee0",
+      "checksum": "76de1748",
       "size_bytes": 25269
     },
     "NSW": {
       "station_count": 2112,
       "price_count": 8455,
       "file": "nsw/latest.json",
-      "checksum": "6ea424a4",
-      "size_bytes": 839497
+      "checksum": "1907951a",
+      "size_bytes": 839493
     },
     "NT": {
       "station_count": 208,
       "price_count": 562,
       "file": "nt/latest.json",
-      "checksum": "7b06bcd3",
+      "checksum": "efd4eca4",
       "size_bytes": 78623
     },
     "QLD": {
       "station_count": 1785,
       "price_count": 6934,
       "file": "qld/latest.json",
-      "checksum": "550a88e0",
+      "checksum": "919e6cd5",
       "size_bytes": 705538
     },
     "SA": {
       "station_count": 705,
-      "price_count": 2492,
+      "price_count": 2491,
       "file": "sa/latest.json",
-      "checksum": "a480158e",
-      "size_bytes": 273175
+      "checksum": "3e3c5651",
+      "size_bytes": 273205
     },
     "TAS": {
       "station_count": 300,
-      "price_count": 1447,
+      "price_count": 1445,
       "file": "tas/latest.json",
-      "checksum": "8007b3d0",
-      "size_bytes": 126275
+      "checksum": "4d7d3603",
+      "size_bytes": 126220
     },
     "VIC": {
       "station_count": 1748,
       "price_count": 7157,
       "file": "vic/latest.json",
-      "checksum": "865a4736",
+      "checksum": "33ce6b9f",
       "size_bytes": 784605
     },
     "WA": {
-      "station_count": 1000,
-      "price_count": 3398,
+      "station_count": 1002,
+      "price_count": 3405,
       "file": "wa/latest.json",
-      "checksum": "af8790c1",
-      "size_bytes": 628253
+      "checksum": "bc208e76",
+      "size_bytes": 513599
     }
   },
   "files": {

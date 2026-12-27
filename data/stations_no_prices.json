@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-27T23:06:21Z",
+  "fetched_at": "2026-12-27T23:46:25Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1267,
+  "station_count": 1268,
   "by_state": {
     "ACT": 16,
     "NSW": 1171,
     "NT": 6,
-    "QLD": 30,
+    "QLD": 31,
     "SA": 23,
     "TAS": 1,
     "VIC": 20
@@ -20,7 +20,7 @@
     "Chargefox": 69,
     "7-Eleven": 65,
     "Independent": 63,
-    "BP": 52,
+    "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "Ampol": 21,
@@ -10865,6 +10865,20 @@
       "unavailable_fuels": [
         "Diesel",
         "Premium Diesel"
+      ]
+    },
+    {
+      "brand": "BP",
+      "code": "QLD:61402283",
+      "name": "BP Favero Motors",
+      "address": "55 High St, QLD 4380",
+      "state": "QLD",
+      "lat": -28.648489,
+      "lng": 151.944485,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
       ]
     },
     {

@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-27T21:49:51Z",
+  "fetched_at": "2026-12-27T23:06:21Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1268,
+  "station_count": 1267,
   "by_state": {
     "ACT": 16,
     "NSW": 1171,
-    "NT": 7,
+    "NT": 6,
     "QLD": 30,
     "SA": 23,
     "TAS": 1,
@@ -19,19 +19,19 @@
     "Reddy Express": 78,
     "Chargefox": 69,
     "7-Eleven": 65,
-    "Independent": 64,
+    "Independent": 63,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "Ampol": 21,
     "JOLT": 20,
-    "Caltex": 12,
+    "Caltex": 13,
     "Shell": 12,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
     "Liberty": 9,
     "EVUp": 9,
-    "Mobil": 9,
+    "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
     "Pearl Energy": 5,
@@ -10750,15 +10750,6 @@
     },
     {
       "brand": "Independent",
-      "code": "NT:08720176",
-      "name": "Discovery Parks - Glen Helen 24/7 Fuel",
-      "address": "Byrnes Road / 1 Namatjira Drive, West MacDonnell Ranges, 0872, NT",
-      "state": "NT",
-      "lat": -23.685993,
-      "lng": 132.673207
-    },
-    {
-      "brand": "Independent",
       "code": "NT:08220002",
       "name": "Douglas Daly Holiday Park",
       "address": "Portion 3360 Oolloo Road, Douglas Daly , 0822, NT",
@@ -11522,6 +11513,20 @@
     },
     {
       "brand": "Caltex",
+      "code": "VIC:aAznq5HQjMOVDcip7kqKQVzoWuJ8A+F1SRsotQv9L2Y=",
+      "name": "Caltex Tarwin Lower",
+      "address": "49 River Drive, TARWIN LOWER, 3956",
+      "state": "VIC",
+      "lat": -38.70136882,
+      "lng": 145.86888524,
+      "unavailable_fuels": [
+        "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Caltex",
       "code": "VIC:W5IVJ9MKnzoV724qmlRrKonlxzo26ctDm2JV5dooXB8=",
       "name": "Croad Motors",
       "address": "131 Hotham Road, Sorrento, 3943",
@@ -11570,20 +11575,6 @@
       "state": "VIC",
       "lat": -37.57233499,
       "lng": 145.63890948,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Mobil",
-      "code": "VIC:WyBJeQH8RCHwbekIYTPp8nhoWXz+KP6Qe78v0QtN8LY=",
-      "name": "Mobil Ararat",
-      "address": "68 Vincent  Street, Ararat, 3377",
-      "state": "VIC",
-      "lat": -37.28465765,
-      "lng": 142.93153813,
       "unavailable_fuels": [
         "Premium Diesel",
         "U91",

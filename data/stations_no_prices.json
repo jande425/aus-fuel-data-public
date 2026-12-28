@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-28T04:27:42Z",
+  "fetched_at": "2026-12-28T08:35:38Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1266,
+  "station_count": 1265,
   "by_state": {
     "ACT": 16,
-    "NSW": 1172,
+    "NSW": 1171,
     "NT": 5,
     "QLD": 30,
     "SA": 23,
@@ -28,7 +28,7 @@
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
-    "Metro Fuel": 10,
+    "Metro Fuel": 9,
     "EVUp": 9,
     "Liberty": 8,
     "Mobil": 8,
@@ -6733,15 +6733,6 @@
       "state": "NSW",
       "lat": -34.07299,
       "lng": 150.841894
-    },
-    {
-      "brand": "Metro Fuel",
-      "code": "NSW:1356",
-      "name": "Metro Minto",
-      "address": "1 Brookfield Road, Minto NSW 2566",
-      "state": "NSW",
-      "lat": -34.031695,
-      "lng": 150.847906
     },
     {
       "brand": "Metro Fuel",

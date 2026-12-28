@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-27T23:46:25Z",
+  "fetched_at": "2026-12-28T04:27:42Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1268,
+  "station_count": 1266,
   "by_state": {
     "ACT": 16,
-    "NSW": 1171,
-    "NT": 6,
-    "QLD": 31,
+    "NSW": 1172,
+    "NT": 5,
+    "QLD": 30,
     "SA": 23,
     "TAS": 1,
-    "VIC": 20
+    "VIC": 19
   },
   "by_brand": {
     "Exploren": 236,
@@ -20,17 +20,17 @@
     "Chargefox": 69,
     "7-Eleven": 65,
     "Independent": 63,
-    "BP": 53,
+    "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
     "Ampol": 21,
     "JOLT": 20,
-    "Caltex": 13,
+    "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
-    "Metro Fuel": 9,
-    "Liberty": 9,
+    "Metro Fuel": 10,
     "EVUp": 9,
+    "Liberty": 8,
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
@@ -52,8 +52,8 @@
     "IOR": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "Texan Petroleum": 1,
-    "YGS": 1
+    "YGS": 1,
+    "Texan Petroleum": 1
   },
   "stations": [
     {
@@ -6736,6 +6736,15 @@
     },
     {
       "brand": "Metro Fuel",
+      "code": "NSW:1356",
+      "name": "Metro Minto",
+      "address": "1 Brookfield Road, Minto NSW 2566",
+      "state": "NSW",
+      "lat": -34.031695,
+      "lng": 150.847906
+    },
+    {
+      "brand": "Metro Fuel",
       "code": "NSW:20031",
       "name": "Metro Petroleum Redhead",
       "address": "100 Collier ST, Redhead NSW 2290",
@@ -10785,15 +10794,6 @@
       "lng": 134.528786
     },
     {
-      "brand": "BP",
-      "code": "NT:08220219",
-      "name": "The Bark Hut Inn",
-      "address": "3737 Arnhem Highway, Mount Bundey, 0822, NT",
-      "state": "NT",
-      "lat": -12.9001,
-      "lng": 131.67569
-    },
-    {
       "brand": "7-Eleven",
       "code": "QLD:61401471",
       "name": "7-Eleven Algester",
@@ -10956,20 +10956,6 @@
       "state": "QLD",
       "lat": -17.215901,
       "lng": 145.543411
-    },
-    {
-      "brand": "Liberty",
-      "code": "QLD:61451576",
-      "name": "Liberty Rockhampton",
-      "address": "49 Gladstone Rd, QLD 4700",
-      "state": "QLD",
-      "lat": -23.389561,
-      "lng": 150.506979,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
-      ]
     },
     {
       "brand": "Metro Fuel",
@@ -11519,20 +11505,6 @@
       "state": "VIC",
       "lat": -35.07161985,
       "lng": 142.31476345,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Caltex",
-      "code": "VIC:aAznq5HQjMOVDcip7kqKQVzoWuJ8A+F1SRsotQv9L2Y=",
-      "name": "Caltex Tarwin Lower",
-      "address": "49 River Drive, TARWIN LOWER, 3956",
-      "state": "VIC",
-      "lat": -38.70136882,
-      "lng": 145.86888524,
       "unavailable_fuels": [
         "Diesel",
         "U91",

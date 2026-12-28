@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-28T09:43:26Z",
+  "fetched_at": "2026-12-28T15:25:49Z",
   "station_count": 705,
   "fuel_types": [
     "E10",
@@ -180,12 +180,12 @@
       "address": "351 Prospect Rd, SA 5084",
       "state": "SA",
       "prices": {
-        "U91": 176.9,
-        "U95": 189.9,
-        "U98": 198.9,
-        "Premium Diesel": 207.9
+        "U91": 186.9,
+        "U95": 199.9,
+        "U98": 208.9,
+        "Premium Diesel": 217.9
       },
-      "updated": "2026-12-28T09:32:07Z",
+      "updated": "2026-12-28T12:25:07Z",
       "lat": -34.86355166281097,
       "lng": 138.59275236441806
     },
@@ -3076,14 +3076,14 @@
       "prices": {
         "U91": 202.9,
         "U95": 220.4,
-        "U98": 225.9,
-        "Premium Diesel": 252.9
+        "U98": 225.9
       },
       "updated": "2026-12-28T01:30:38Z",
       "lat": -35.26815594158466,
       "lng": 138.48447780985643,
       "unavailable_fuels": [
-        "LPG"
+        "LPG",
+        "Premium Diesel"
       ]
     },
     {
@@ -3486,13 +3486,15 @@
       "state": "SA",
       "prices": {
         "U91": 186.5,
-        "Diesel": 225.9,
         "U95": 201.5,
         "U98": 209.5
       },
       "updated": "2026-12-27T06:36:29Z",
       "lat": -34.69139920686908,
-      "lng": 138.6875776351656
+      "lng": 138.6875776351656,
+      "unavailable_fuels": [
+        "Diesel"
+      ]
     },
     {
       "brand": "Reddy Express",
@@ -3732,12 +3734,12 @@
       "address": "32651 Eyre Hwy, SA 5655",
       "state": "SA",
       "prices": {
-        "U91": 211.9,
-        "Diesel": 249.9,
-        "U98": 239.9,
-        "Premium Diesel": 251.9
+        "U91": 208.9,
+        "Diesel": 239.9,
+        "U98": 234.9,
+        "Premium Diesel": 241.9
       },
-      "updated": "2026-11-29T09:54:06Z",
+      "updated": "2026-12-28T12:39:13Z",
       "lat": -32.72227584817803,
       "lng": 134.83717056812287
     },
@@ -4256,10 +4258,10 @@
       "address": "1934 Bookpurnong Road, SA 5333",
       "state": "SA",
       "prices": {
-        "U91": 209.9,
-        "Diesel": 242.9
+        "U91": 199.9,
+        "Diesel": 235.9
       },
-      "updated": "2026-12-22T23:24:08Z",
+      "updated": "2026-12-28T12:15:42Z",
       "lat": -34.445279,
       "lng": 140.580357
     },
@@ -5711,13 +5713,13 @@
       "address": "122 Main Street, SA 5373",
       "state": "SA",
       "prices": {
-        "U91": 208.4,
+        "U91": 210.9,
         "LPG": 119.9,
-        "U95": 225.9,
-        "U98": 231.4,
-        "Premium Diesel": 253.4
+        "U95": 228.9,
+        "U98": 233.9,
+        "Premium Diesel": 254.9
       },
-      "updated": "2026-12-22T21:23:39Z",
+      "updated": "2026-12-28T12:19:50Z",
       "lat": -34.345846,
       "lng": 138.912049
     },
@@ -9847,9 +9849,9 @@
       "address": "14 Dukes Highway, SA 5268",
       "state": "SA",
       "prices": {
-        "Diesel": 242.9
+        "Diesel": 237.9
       },
-      "updated": "2026-12-16T21:29:08Z",
+      "updated": "2026-12-28T12:16:16Z",
       "lat": -36.299974,
       "lng": 140.760048
     },
@@ -10232,12 +10234,12 @@
       "address": "Shop 8, 88 Elizabeth Way, SA 5112",
       "state": "SA",
       "prices": {
-        "U91": 187.5,
-        "U95": 203.5,
-        "U98": 212.5,
+        "U91": 189.9,
+        "U95": 205.9,
+        "U98": 214.9,
         "Premium Diesel": 226.9
       },
-      "updated": "2026-12-21T06:03:01Z",
+      "updated": "2026-12-28T09:53:06Z",
       "lat": -34.715242,
       "lng": 138.672154
     },
@@ -10376,9 +10378,9 @@
       "address": "61 Airport Rd, SA 5341",
       "state": "SA",
       "prices": {
-        "Diesel": 249.9
+        "Diesel": 245.9
       },
-      "updated": "2026-12-13T00:12:50Z",
+      "updated": "2026-12-28T12:17:16Z",
       "lat": -34.20772917008083,
       "lng": 140.69406436923097
     },

@@ -2,8 +2,8 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2026-12-29T20:54:28Z",
-  "station_count": 2115,
+  "fetched_at": "2026-12-29T21:10:13Z",
+  "station_count": 2116,
   "fuel_types": [
     "E10",
     "U91",
@@ -2502,9 +2502,9 @@
       "address": "Shop 1 531 Ocean Dr, NORTH HAVEN NSW 2443",
       "state": "NSW",
       "prices": {
-        "Premium Diesel": 231.9
+        "Premium Diesel": 229.9
       },
-      "updated": "2026-12-28T23:47:14Z",
+      "updated": "2026-12-29T21:03:30Z",
       "lat": -31.642115,
       "lng": 152.810203
     },
@@ -6260,13 +6260,13 @@
       "address": "61 Maitland Road, SANDGATE NSW 2304",
       "state": "NSW",
       "prices": {
-        "E10": 189.5,
+        "E10": 197.9,
         "LPG": 109.9,
-        "U98": 213.5,
+        "U98": 219.9,
         "Premium Diesel": 227.5,
-        "U91": 191.5
+        "U91": 199.9
       },
-      "updated": "2026-12-23T00:13:24Z",
+      "updated": "2026-12-29T21:03:03Z",
       "lat": -32.873154,
       "lng": 151.712036
     },
@@ -6406,10 +6406,10 @@
       "prices": {
         "Diesel": 249.9,
         "EV": 1,
-        "U98": 219.9,
-        "U91": 196.9
+        "U98": 221.9,
+        "U91": 199.9
       },
-      "updated": "2026-12-17T00:57:42Z",
+      "updated": "2026-12-29T21:09:47Z",
       "lat": -29.561623,
       "lng": 153.14942
     },
@@ -11495,13 +11495,13 @@
       "address": "73-75 Bulahdelah WAY, Bulahdelah NSW 2423",
       "state": "NSW",
       "prices": {
-        "Diesel": 232.5,
-        "E10": 197.5,
-        "U98": 221.5,
-        "Premium Diesel": 235.5,
-        "U91": 199.5
+        "Diesel": 229.5,
+        "E10": 195.5,
+        "U98": 227.5,
+        "Premium Diesel": 232.5,
+        "U91": 197.5
       },
-      "updated": "2026-12-29T18:34:34Z",
+      "updated": "2026-12-29T21:09:38Z",
       "lat": -32.40971,
       "lng": 152.210578
     },
@@ -11921,13 +11921,13 @@
       "address": "10 George ST, Marulan NSW 2579",
       "state": "NSW",
       "prices": {
-        "Diesel": 225.9,
+        "Diesel": 224.9,
         "U95": 207.9,
         "U98": 219.9,
         "Premium Diesel": 229.9,
         "U91": 189.9
       },
-      "updated": "2026-12-29T00:41:35Z",
+      "updated": "2026-12-29T20:57:59Z",
       "lat": -34.71544,
       "lng": 149.99957
     },
@@ -17468,6 +17468,22 @@
       "updated": "2026-12-28T23:22:25Z",
       "lat": -34.375297,
       "lng": 150.896293
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:642",
+      "name": "EG Ampol Leeton",
+      "address": "Cnr Warnoon & Palm Avenue, Leeton NSW 2705",
+      "state": "NSW",
+      "prices": {
+        "U95": 230.9,
+        "U98": 240.9,
+        "Premium Diesel": 259.9,
+        "U91": 213.9
+      },
+      "updated": "2026-12-29T21:07:17Z",
+      "lat": -34.549975,
+      "lng": 146.399071
     },
     {
       "brand": "EG Ampol",
@@ -27047,13 +27063,13 @@
       "address": "Trentham Cliffs Caravan Park 6603 Sturt HWY, Trentham Cliffs NSW 2738",
       "state": "NSW",
       "prices": {
-        "Diesel": 241.9,
-        "U95": 216.9,
+        "Diesel": 239.9,
+        "U95": 218.9,
         "U98": 229.9,
-        "Premium Diesel": 244.9,
-        "U91": 199.9
+        "Premium Diesel": 242.9,
+        "U91": 201.9
       },
-      "updated": "2026-12-23T21:46:12Z",
+      "updated": "2026-12-29T21:06:59Z",
       "lat": -34.224963,
       "lng": 142.247358
     },
@@ -29036,12 +29052,12 @@
       "address": "69 Richmond RD, Blacktown NSW 2148",
       "state": "NSW",
       "prices": {
-        "E10": 181.9,
+        "E10": 195.9,
         "U98": 223.9,
-        "Premium Diesel": 237.9,
+        "Premium Diesel": 245.9,
         "U91": 199.9
       },
-      "updated": "2026-12-29T03:55:34Z",
+      "updated": "2026-12-29T21:05:11Z",
       "lat": -33.763866,
       "lng": 150.902445
     },
@@ -29837,10 +29853,10 @@
       "prices": {
         "E10": 201.9,
         "U98": 223.9,
-        "Premium Diesel": 229.9,
+        "Premium Diesel": 228.9,
         "U91": 203.9
       },
-      "updated": "2026-12-29T02:05:18Z",
+      "updated": "2026-12-29T20:59:22Z",
       "lat": -33.916224,
       "lng": 151.013734
     },
@@ -29932,13 +29948,13 @@
       "address": "449 Captain Cook DR, Woolooware NSW 2230",
       "state": "NSW",
       "prices": {
-        "E10": 194.9,
-        "U95": 209.9,
-        "U98": 219.9,
+        "E10": 201.9,
+        "U95": 213.9,
+        "U98": 223.9,
         "Premium Diesel": 237.9,
-        "U91": 196.9
+        "U91": 203.9
       },
-      "updated": "2026-12-21T19:53:37Z",
+      "updated": "2026-12-29T21:03:22Z",
       "lat": -34.038624,
       "lng": 151.143826
     },
@@ -30775,12 +30791,12 @@
       "address": "189 Yamba RD, Yamba NSW 2464",
       "state": "NSW",
       "prices": {
-        "E10": 190.5,
-        "U98": 210.5,
-        "Premium Diesel": 229.5,
-        "U91": 192.5
+        "E10": 192.5,
+        "U98": 215.5,
+        "Premium Diesel": 228.5,
+        "U91": 194.5
       },
-      "updated": "2026-12-25T19:34:52Z",
+      "updated": "2026-12-29T21:05:31Z",
       "lat": -29.429309,
       "lng": 153.32771
     },
@@ -31782,13 +31798,13 @@
       "address": "108 Canterbury RD, Bankstown NSW 2200",
       "state": "NSW",
       "prices": {
-        "Diesel": 224.9,
+        "Diesel": 229.9,
         "E10": 186.7,
         "E85": 229.5,
         "U98": 214.7,
         "U91": 190.7
       },
-      "updated": "2026-12-29T09:50:52Z",
+      "updated": "2026-12-29T21:06:49Z",
       "lat": -33.93436,
       "lng": 151.0313
     },
@@ -33652,12 +33668,12 @@
       "address": "12 Randall DR, Salamander Bay NSW 2317",
       "state": "NSW",
       "prices": {
-        "E10": 189.5,
-        "U98": 212.5,
+        "E10": 197.9,
+        "U98": 219.9,
         "Premium Diesel": 232.5,
-        "U91": 191.5
+        "U91": 199.9
       },
-      "updated": "2026-12-10T20:47:33Z",
+      "updated": "2026-12-29T21:00:33Z",
       "lat": -32.721548,
       "lng": 152.077802
     },

@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-29T00:17:52Z",
+  "fetched_at": "2026-12-29T04:19:06Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1266,
+  "station_count": 1265,
   "by_state": {
     "ACT": 16,
     "NSW": 1172,
     "NT": 5,
-    "QLD": 30,
+    "QLD": 29,
     "SA": 21,
     "TAS": 1,
     "VIC": 21
@@ -16,7 +16,7 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 78,
+    "Reddy Express": 79,
     "Chargefox": 69,
     "7-Eleven": 66,
     "Independent": 63,
@@ -26,8 +26,8 @@
     "Ampol": 20,
     "JOLT": 20,
     "Caltex": 12,
-    "Shell": 12,
     "Solar Hub Charge": 11,
+    "Shell": 11,
     "Metro Fuel": 9,
     "EVUp": 9,
     "Mobil": 8,
@@ -40,7 +40,6 @@
     "EG Ampol": 3,
     "Budget": 3,
     "Metro Petroleum": 3,
-    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Lowes": 1,
     "U-Go": 1,
@@ -50,10 +49,11 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
+    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "YGS": 1,
-    "Texan Petroleum": 1
+    "Texan Petroleum": 1,
+    "YGS": 1
   },
   "stations": [
     {
@@ -2305,15 +2305,6 @@
       "state": "NSW",
       "lat": -30.30597,
       "lng": 153.101212
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:2459",
-      "name": "Ampol Foodary Forresters Beach",
-      "address": "The Entrance, FORRESTERS BEACH NSW 2260",
-      "state": "NSW",
-      "lat": -33.40061,
-      "lng": 151.468836
     },
     {
       "brand": "Ampol Foodary",
@@ -8707,6 +8698,15 @@
     },
     {
       "brand": "Reddy Express",
+      "code": "NSW:83",
+      "name": "Shell Reddy Express Motto Farm",
+      "address": "2137 Pacific Highway, Heatherbrae NSW 2324",
+      "state": "NSW",
+      "lat": -32.798345,
+      "lng": 151.717716
+    },
+    {
+      "brand": "Reddy Express",
       "code": "NSW:6",
       "name": "Shell Reddy Express Mudgee",
       "address": "47 Church St (Cnr Mortimer St), Mudgee NSW 2850",
@@ -11072,18 +11072,6 @@
       "state": "QLD",
       "lat": -25.634965,
       "lng": 149.797847
-    },
-    {
-      "brand": "Shell",
-      "code": "QLD:61477678",
-      "name": "Shell Mackay Truckstop",
-      "address": "1 Interlink Court, QLD 4740",
-      "state": "QLD",
-      "lat": -21.187148,
-      "lng": 149.163056,
-      "unavailable_fuels": [
-        "Diesel"
-      ]
     },
     {
       "brand": "Independent",

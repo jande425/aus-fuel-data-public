@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-29T21:10:13Z",
+  "fetched_at": "2026-12-29T22:59:49Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1260,
+  "station_count": 1261,
   "by_state": {
     "ACT": 16,
     "NSW": 1168,
     "NT": 6,
-    "QLD": 28,
+    "QLD": 29,
     "SA": 21,
     "TAS": 1,
     "VIC": 20
@@ -16,11 +16,11 @@
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 78,
+    "Reddy Express": 79,
     "Chargefox": 69,
     "7-Eleven": 66,
     "Independent": 63,
-    "BP": 52,
+    "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
@@ -33,7 +33,7 @@
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
-    "Liberty": 7,
+    "Liberty": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
@@ -6248,15 +6248,6 @@
     },
     {
       "brand": "Liberty",
-      "code": "NSW:18504",
-      "name": "Liberty Coonabarbran",
-      "address": "51 Charles ST, Coonabarabran NSW 2357",
-      "state": "NSW",
-      "lat": -31.271597,
-      "lng": 149.279637
-    },
-    {
-      "brand": "Liberty",
       "code": "NSW:20978",
       "name": "Liberty Gurley",
       "address": "34 Bellata ST, Gurley NSW 2398",
@@ -8669,6 +8660,15 @@
     },
     {
       "brand": "Reddy Express",
+      "code": "NSW:83",
+      "name": "Shell Reddy Express Motto Farm",
+      "address": "2137 Pacific Highway, Heatherbrae NSW 2324",
+      "state": "NSW",
+      "lat": -32.798345,
+      "lng": 151.717716
+    },
+    {
+      "brand": "Reddy Express",
       "code": "NSW:6",
       "name": "Shell Reddy Express Mudgee",
       "address": "47 Church St (Cnr Mortimer St), Mudgee NSW 2850",
@@ -10846,6 +10846,15 @@
       "state": "QLD",
       "lat": -18.147174,
       "lng": 144.318352
+    },
+    {
+      "brand": "BP",
+      "code": "QLD:61401377",
+      "name": "BP The Gap",
+      "address": "850 Waterworks Rd, QLD 4061",
+      "state": "QLD",
+      "lat": -27.446887,
+      "lng": 152.959528
     },
     {
       "brand": "Independent",

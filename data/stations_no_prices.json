@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-28T21:28:23Z",
+  "fetched_at": "2026-12-29T00:17:52Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1267,
+  "station_count": 1266,
   "by_state": {
     "ACT": 16,
     "NSW": 1172,
     "NT": 5,
     "QLD": 30,
-    "SA": 23,
+    "SA": 21,
     "TAS": 1,
-    "VIC": 20
+    "VIC": 21
   },
   "by_brand": {
     "Exploren": 236,
@@ -18,22 +18,22 @@
     "Independent EV": 100,
     "Reddy Express": 78,
     "Chargefox": 69,
-    "7-Eleven": 65,
+    "7-Eleven": 66,
     "Independent": 63,
-    "BP": 52,
+    "BP": 53,
     "NRMA": 45,
     "ChargePoint": 23,
-    "Ampol": 22,
+    "Ampol": 20,
     "JOLT": 20,
     "Caltex": 12,
     "Shell": 12,
     "Solar Hub Charge": 11,
     "Metro Fuel": 9,
     "EVUp": 9,
-    "Liberty": 8,
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
+    "Liberty": 7,
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
@@ -52,8 +52,8 @@
     "IOR": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "Texan Petroleum": 1,
-    "YGS": 1
+    "YGS": 1,
+    "Texan Petroleum": 1
   },
   "stations": [
     {
@@ -2566,6 +2566,15 @@
       "state": "NSW",
       "lat": -30.938466,
       "lng": 152.942578
+    },
+    {
+      "brand": "BP",
+      "code": "NSW:19077",
+      "name": "BP Coffs Harbour South",
+      "address": "380 Pacific HWY, North Boambee Valley NSW 2450",
+      "state": "NSW",
+      "lat": -30.318343,
+      "lng": 153.089242
     },
     {
       "brand": "BP",
@@ -10452,15 +10461,6 @@
       "lng": 150.887542
     },
     {
-      "brand": "Liberty",
-      "code": "NSW:1026",
-      "name": "Warren Fuels Liberty",
-      "address": "1 Coonamble Road (Warren Fuels), Warren NSW 2824",
-      "state": "NSW",
-      "lat": -31.69537,
-      "lng": 147.840414
-    },
-    {
       "brand": "Chargefox",
       "code": "NSW:20122",
       "name": "Warriewood Square Shopping Centre",
@@ -11132,36 +11132,6 @@
       "lng": 145.871647
     },
     {
-      "brand": "Ampol",
-      "code": "SA:61577219",
-      "name": "Ampol Foodary Dry Creek",
-      "address": "2 Cavan Road, SA 5094",
-      "state": "SA",
-      "lat": -34.834645,
-      "lng": 138.598304,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
-      "code": "SA:61501369",
-      "name": "Ampol Foodary Gillman",
-      "address": "202 Eastern Pde, SA 5013",
-      "state": "SA",
-      "lat": -34.837261,
-      "lng": 138.520259,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "SA:61577228",
       "name": "Angaston Motors",
@@ -11435,6 +11405,23 @@
       "lng": 145.02244668796305,
       "unavailable_fuels": [
         "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "7-Eleven",
+      "code": "VIC:Q8M9z9z9m+UPovYhiBYXojA/tBrQDq6+K/kjNxjM57U=",
+      "name": "7-Eleven Hallam",
+      "address": "25-29 Belgrave-Hallam Road, Hallam, 3803",
+      "state": "VIC",
+      "lat": -38.00223039,
+      "lng": 145.27385874,
+      "unavailable_fuels": [
+        "E10",
+        "LPG",
+        "Premium Diesel",
+        "U91",
+        "U95",
         "U98"
       ]
     },

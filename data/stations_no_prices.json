@@ -1,30 +1,30 @@
 {
-  "fetched_at": "2026-12-29T16:55:43Z",
+  "fetched_at": "2026-12-29T20:54:28Z",
   "description": "Stations excluded from main data due to no current price information",
   "station_count": 1262,
   "by_state": {
     "ACT": 16,
-    "NSW": 1171,
-    "NT": 5,
+    "NSW": 1169,
+    "NT": 6,
     "QLD": 28,
     "SA": 21,
     "TAS": 1,
-    "VIC": 20
+    "VIC": 21
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 79,
+    "Reddy Express": 78,
     "Chargefox": 69,
     "7-Eleven": 66,
     "Independent": 63,
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
+    "Ampol": 20,
     "JOLT": 20,
-    "Ampol": 19,
     "Caltex": 12,
     "Solar Hub Charge": 11,
     "Shell": 11,
@@ -36,19 +36,19 @@
     "Liberty": 7,
     "Pearl Energy": 5,
     "Everty": 4,
+    "EG Ampol": 4,
     "Speedway": 4,
-    "EG Ampol": 3,
     "Budget": 3,
-    "Metro Petroleum": 3,
-    "Ampol Foodary": 2,
+    "U-Go": 2,
     "Puma Energy": 2,
-    "U-Go": 1,
+    "Metro Petroleum": 2,
     "Westside": 1,
     "Shell Express": 1,
     "EBM Ampol": 1,
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
+    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
@@ -2297,30 +2297,12 @@
     },
     {
       "brand": "Ampol",
-      "code": "NSW:571",
-      "name": "Ampol Albion Park",
-      "address": "Cnr Russell & Terry Street, Albion Park NSW 2527",
-      "state": "NSW",
-      "lat": -34.572038,
-      "lng": 150.775133
-    },
-    {
-      "brand": "Ampol",
       "code": "NSW:18669",
       "name": "Ampol Foodary Coffs Harbour Halls Rd",
       "address": "Corner Pacific Hwy and Halls Road Coffs Harbour NSW 2450",
       "state": "NSW",
       "lat": -30.30597,
       "lng": 153.101212
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:2338",
-      "name": "Ampol Foodary Ermington",
-      "address": "560-562 Victoria Road, ERMINGTON NSW 2115",
-      "state": "NSW",
-      "lat": -33.81396,
-      "lng": 151.054799
     },
     {
       "brand": "Ampol Foodary",
@@ -4400,6 +4382,15 @@
       "state": "NSW",
       "lat": -33.90031,
       "lng": 151.065549
+    },
+    {
+      "brand": "EG Ampol",
+      "code": "NSW:642",
+      "name": "EG Ampol Leeton",
+      "address": "Cnr Warnoon & Palm Avenue, Leeton NSW 2705",
+      "state": "NSW",
+      "lat": -34.549975,
+      "lng": 146.399071
     },
     {
       "brand": "EVUp",
@@ -8687,15 +8678,6 @@
     },
     {
       "brand": "Reddy Express",
-      "code": "NSW:83",
-      "name": "Shell Reddy Express Motto Farm",
-      "address": "2137 Pacific Highway, Heatherbrae NSW 2324",
-      "state": "NSW",
-      "lat": -32.798345,
-      "lng": 151.717716
-    },
-    {
-      "brand": "Reddy Express",
       "code": "NSW:6",
       "name": "Shell Reddy Express Mudgee",
       "address": "47 Church St (Cnr Mortimer St), Mudgee NSW 2850",
@@ -10774,6 +10756,15 @@
       "lng": 133.067712
     },
     {
+      "brand": "Ampol",
+      "code": "NT:08700191",
+      "name": "Refuel Australia Truckstop Smith Street",
+      "address": "Lot 913 Smith Street, ALICE SPRINGS, 0870, NT",
+      "state": "NT",
+      "lat": -23.692967,
+      "lng": 133.871034
+    },
+    {
       "brand": "Independent",
       "code": "NT:08200181",
       "name": "Roper Bar ",
@@ -11404,6 +11395,21 @@
       ]
     },
     {
+      "brand": "Ampol",
+      "code": "VIC:3ZQT3dPa35dCOfvZqSVFmqP5S0hoChHg9XWXhY3V6Rk=",
+      "name": "Ampol Foodary Wandong",
+      "address": "3272 Epping-Kilmore Road, Wandong, 3758",
+      "state": "VIC",
+      "lat": -37.36005074,
+      "lng": 145.02620228,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "VIC:mCLy5LVa9a0SixEFe/OR+X+ByeAARLmlUYE3eNnzwMs=",
       "name": "Birchip Motel & Caravan Park",
@@ -11518,22 +11524,6 @@
       ]
     },
     {
-      "brand": "Metro Petroleum",
-      "code": "VIC:BEgX9kri55HCmy1HyBipXMioZYY7cIWiwLgdIjH+TAU=",
-      "name": "Metro petroleum",
-      "address": "97 Ferguson Street, WILLIAMSTOWN, 3016",
-      "state": "VIC",
-      "lat": -37.85894524,
-      "lng": 144.8964565,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
       "brand": "Caltex",
       "code": "VIC:0pWX7gsGXigZH+i7Z8WC19D0MMbudvZqlOpkmgN6ZkQ=",
       "name": "Octane Newport",
@@ -11627,6 +11617,21 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "U-Go",
+      "code": "VIC:vtG8AHYF05WWz4KrO6wbwC9wx3RTsEZPdOk1WbtyrIo=",
+      "name": "U-Go Lilydale",
+      "address": "346, Main Street, LILYDALE, 3140",
+      "state": "VIC",
+      "lat": -37.757788,
+      "lng": 145.355254,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
         "U98"
       ]
     },

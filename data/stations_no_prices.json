@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-29T07:40:26Z",
+  "fetched_at": "2026-12-29T12:55:29Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1262,
+  "station_count": 1263,
   "by_state": {
     "ACT": 16,
-    "NSW": 1170,
+    "NSW": 1171,
     "NT": 5,
     "QLD": 28,
     "SA": 21,
@@ -20,11 +20,11 @@
     "Chargefox": 69,
     "7-Eleven": 66,
     "Independent": 63,
-    "BP": 53,
+    "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
+    "Ampol": 20,
     "JOLT": 20,
-    "Ampol": 18,
     "Caltex": 12,
     "Solar Hub Charge": 11,
     "Shell": 11,
@@ -40,6 +40,7 @@
     "EG Ampol": 3,
     "Budget": 3,
     "Metro Petroleum": 3,
+    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "U-Go": 1,
     "Westside": 1,
@@ -48,10 +49,8 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "YGS": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -2298,12 +2297,30 @@
     },
     {
       "brand": "Ampol",
+      "code": "NSW:571",
+      "name": "Ampol Albion Park",
+      "address": "Cnr Russell & Terry Street, Albion Park NSW 2527",
+      "state": "NSW",
+      "lat": -34.572038,
+      "lng": 150.775133
+    },
+    {
+      "brand": "Ampol",
       "code": "NSW:18669",
       "name": "Ampol Foodary Coffs Harbour Halls Rd",
       "address": "Corner Pacific Hwy and Halls Road Coffs Harbour NSW 2450",
       "state": "NSW",
       "lat": -30.30597,
       "lng": 153.101212
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:2338",
+      "name": "Ampol Foodary Ermington",
+      "address": "560-562 Victoria Road, ERMINGTON NSW 2115",
+      "state": "NSW",
+      "lat": -33.81396,
+      "lng": 151.054799
     },
     {
       "brand": "Ampol Foodary",
@@ -2547,15 +2564,6 @@
       "state": "NSW",
       "lat": -30.938466,
       "lng": 152.942578
-    },
-    {
-      "brand": "BP",
-      "code": "NSW:19077",
-      "name": "BP Coffs Harbour South",
-      "address": "380 Pacific HWY, North Boambee Valley NSW 2450",
-      "state": "NSW",
-      "lat": -30.318343,
-      "lng": 153.089242
     },
     {
       "brand": "BP",
@@ -11396,6 +11404,22 @@
       ]
     },
     {
+      "brand": "Ampol",
+      "code": "VIC:WBFaHuuhOLnLqn7Mx3OCR5/6bgINNBKrMWgfqTDZxq8=",
+      "name": "Ampol Foodary Wahring",
+      "address": "Goulburn Valley Highway, Wahring, 3608",
+      "state": "VIC",
+      "lat": -36.70738057382522,
+      "lng": 145.19852931371278,
+      "unavailable_fuels": [
+        "Diesel",
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "VIC:mCLy5LVa9a0SixEFe/OR+X+ByeAARLmlUYE3eNnzwMs=",
       "name": "Birchip Motel & Caravan Park",
@@ -11616,20 +11640,6 @@
       "state": "VIC",
       "lat": -38.22783637,
       "lng": 143.14631006,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "YGS",
-      "code": "VIC:zJLi1UidMW+lg9aqZYaflneV14xgN1AYUpqu0GXCDMw=",
-      "name": "Yambuk General Store & Post Office",
-      "address": "4252 Princes Highway, Yambuk, 3285",
-      "state": "VIC",
-      "lat": -38.31541174,
-      "lng": 142.0646952,
       "unavailable_fuels": [
         "Diesel",
         "U91",

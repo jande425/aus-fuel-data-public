@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T20:44:55Z",
+  "last_updated": "2026-12-30T21:00:26Z",
   "total_stations": 7936,
   "total_states": 8,
   "fuel_types": [
@@ -21,56 +21,56 @@
       "station_count": 62,
       "price_count": 265,
       "file": "act/latest.json",
-      "checksum": "64a73479",
+      "checksum": "cfd5b7b2",
       "size_bytes": 25291
     },
     "NSW": {
       "station_count": 2118,
       "price_count": 8473,
       "file": "nsw/latest.json",
-      "checksum": "e2d43c8a",
+      "checksum": "1613451b",
       "size_bytes": 841756
     },
     "NT": {
       "station_count": 210,
       "price_count": 566,
       "file": "nt/latest.json",
-      "checksum": "af095227",
+      "checksum": "978d4dab",
       "size_bytes": 79363
     },
     "QLD": {
       "station_count": 1787,
       "price_count": 6943,
       "file": "qld/latest.json",
-      "checksum": "d381b4bc",
+      "checksum": "585ed339",
       "size_bytes": 706049
     },
     "SA": {
       "station_count": 708,
       "price_count": 2506,
       "file": "sa/latest.json",
-      "checksum": "f845ee5e",
+      "checksum": "a40ee06d",
       "size_bytes": 274220
     },
     "TAS": {
       "station_count": 300,
       "price_count": 1451,
       "file": "tas/latest.json",
-      "checksum": "b606af8c",
+      "checksum": "c0913b58",
       "size_bytes": 126368
     },
     "VIC": {
       "station_count": 1750,
-      "price_count": 7145,
+      "price_count": 7148,
       "file": "vic/latest.json",
-      "checksum": "0b495ff2",
-      "size_bytes": 785222
+      "checksum": "1354b4cd",
+      "size_bytes": 785168
     },
     "WA": {
       "station_count": 1001,
       "price_count": 3402,
       "file": "wa/latest.json",
-      "checksum": "6340f501",
+      "checksum": "ec4f10ab",
       "size_bytes": 513158
     }
   },

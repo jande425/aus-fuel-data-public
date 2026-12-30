@@ -2,7 +2,7 @@
   "source": "TAS_FuelData",
   "version": 2,
   "state": "TAS",
-  "fetched_at": "2026-12-30T20:21:34Z",
+  "fetched_at": "2026-12-30T20:44:55Z",
   "station_count": 300,
   "fuel_types": [
     "E10",
@@ -1145,13 +1145,13 @@
       "address": "74 -76 Mount Street, BURNIE TAS 7320",
       "state": "TAS",
       "prices": {
+        "Diesel": 241.9,
         "E10": 196.9,
         "U95": 226.4,
         "U98": 224.9,
-        "Diesel": 241.9,
         "U91": 201.9
       },
-      "updated": "2026-12-29T01:10:05Z",
+      "updated": "2026-12-30T20:35:16Z",
       "lat": -41.054208,
       "lng": 145.9042558
     },

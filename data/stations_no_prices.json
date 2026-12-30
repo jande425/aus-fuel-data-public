@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-30T13:34:17Z",
+  "fetched_at": "2026-12-30T20:21:34Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1263,
+  "station_count": 1259,
   "by_state": {
     "ACT": 16,
     "NSW": 1166,
@@ -9,7 +9,7 @@
     "QLD": 28,
     "SA": 20,
     "TAS": 1,
-    "VIC": 26
+    "VIC": 22
   },
   "by_brand": {
     "Exploren": 236,
@@ -23,8 +23,8 @@
     "BP": 52,
     "NRMA": 45,
     "ChargePoint": 23,
-    "Ampol": 21,
     "JOLT": 20,
+    "Ampol": 19,
     "Caltex": 12,
     "Solar Hub Charge": 11,
     "Shell": 11,
@@ -33,11 +33,11 @@
     "Mobil": 8,
     "Evie Networks": 7,
     "United": 7,
-    "EG Ampol": 5,
     "Pearl Energy": 5,
     "Liberty": 5,
     "Everty": 4,
     "Speedway": 4,
+    "EG Ampol": 3,
     "Budget": 3,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
@@ -11377,37 +11377,6 @@
     },
     {
       "brand": "Ampol",
-      "code": "VIC:0DFVlPnpTqQDGkRhIEUTd2v5z61QCnAPJK5mHKOM7Tc=",
-      "name": "Ampol Foodary Apollo Bay",
-      "address": "177 Great Ocean Road, Apollo Bay, 3233",
-      "state": "VIC",
-      "lat": -38.75258716,
-      "lng": 143.66893068,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
-      "code": "VIC:EGSugYs6DH+6jGUN3H3NsJ3FlS0TyZW8b4yOGx9P3RA=",
-      "name": "Ampol Foodary Bass",
-      "address": "Bass Highway Cnr, Soldiers Road, BASS, 3991",
-      "state": "VIC",
-      "lat": -38.4728473,
-      "lng": 145.4707242,
-      "unavailable_fuels": [
-        "Diesel",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
       "code": "VIC:DvlZL0RefCJHcYB0vt7FChyhoQ7za8hUODsZR4NRX94=",
       "name": "Ampol Foodary Newcomb",
       "address": "187-189 Bellarine Highway, Moolap, 3224",
@@ -11505,35 +11474,6 @@
       "lng": 144.72831692,
       "unavailable_fuels": [
         "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "VIC:JBx6bekPIOEf8ZF0SZVHxprmZuyvYO5sfSQOnp+1ztM=",
-      "name": "EG Ampol Cowes",
-      "address": "124-128 Thompson Avenue, Cowes, 3922",
-      "state": "VIC",
-      "lat": -38.45325261870202,
-      "lng": 145.23852391462913,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "EG Ampol",
-      "code": "VIC:hL/AWT0gdiLHNRBuJKD+T24p8Xlv/nvhh8jjWDMa5Zk=",
-      "name": "EG Ampol Wonthaggi",
-      "address": "4 Murray Street, Wonthaggi, 3995",
-      "state": "VIC",
-      "lat": -38.60454608,
-      "lng": 145.5921964,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
         "U98"
       ]
     },

@@ -1,44 +1,45 @@
 {
-  "fetched_at": "2026-12-31T03:41:00Z",
+  "fetched_at": "2026-12-31T10:05:47Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1255,
+  "station_count": 1259,
   "by_state": {
     "ACT": 16,
-    "NSW": 1167,
+    "NSW": 1168,
     "NT": 5,
-    "QLD": 29,
+    "QLD": 31,
     "SA": 20,
     "TAS": 1,
-    "VIC": 17
+    "VIC": 18
   },
   "by_brand": {
     "Exploren": 236,
     "Tesla": 220,
     "AGL": 153,
     "Independent EV": 100,
-    "Reddy Express": 78,
+    "Reddy Express": 77,
     "Chargefox": 69,
+    "Independent": 64,
     "7-Eleven": 64,
-    "Independent": 63,
-    "BP": 52,
+    "BP": 54,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
-    "Ampol": 16,
+    "Ampol": 17,
     "Caltex": 12,
     "Solar Hub Charge": 11,
     "Shell": 11,
     "Metro Fuel": 9,
     "EVUp": 9,
+    "United": 8,
     "Mobil": 8,
     "Evie Networks": 7,
-    "United": 7,
     "Liberty": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
     "EG Ampol": 3,
     "Budget": 3,
+    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "U-Go": 1,
@@ -49,10 +50,8 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
     "Pacific Fuel Solutions": 1,
-    "Mogas": 1,
     "Texan Petroleum": 1
   },
   "stations": [
@@ -2305,6 +2304,15 @@
       "state": "NSW",
       "lat": -29.919141,
       "lng": 153.06953
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:17356",
+      "name": "Ampol Foodary Kyogle",
+      "address": "24-26 Summerland Way, KYOGLE NSW 2474",
+      "state": "NSW",
+      "lat": -28.618106,
+      "lng": 153.003848
     },
     {
       "brand": "Ampol",
@@ -5221,6 +5229,15 @@
       "state": "NSW",
       "lat": -33.225288,
       "lng": 151.420676
+    },
+    {
+      "brand": "Independent",
+      "code": "NSW:1729",
+      "name": "Independent Carroll",
+      "address": "70 76 Breeza Street, Carroll NSW 2340",
+      "state": "NSW",
+      "lat": -30.985902,
+      "lng": 150.446131
     },
     {
       "brand": "Independent",
@@ -8842,15 +8859,6 @@
     },
     {
       "brand": "Reddy Express",
-      "code": "NSW:591",
-      "name": "Shell Reddy Express Thornleigh",
-      "address": "188-190 Pennant Hills Rd, Thornleigh NSW 2120",
-      "state": "NSW",
-      "lat": -33.725031,
-      "lng": 151.085021
-    },
-    {
-      "brand": "Reddy Express",
       "code": "NSW:57",
       "name": "Shell Reddy Express Tocumwal",
       "address": "Dean & Hill Streets, Tocumwal NSW 2714",
@@ -10810,6 +10818,22 @@
     },
     {
       "brand": "BP",
+      "code": "QLD:61401503",
+      "name": "BP Eastern Heights",
+      "address": "Robertson Road, QLD 4305",
+      "state": "QLD",
+      "lat": -27.628124,
+      "lng": 152.777565,
+      "unavailable_fuels": [
+        "E10",
+        "LPG",
+        "Premium Diesel",
+        "U95",
+        "U98"
+      ]
+    },
+    {
+      "brand": "BP",
       "code": "QLD:61402283",
       "name": "BP Favero Motors",
       "address": "55 High St, QLD 4380",
@@ -10821,6 +10845,15 @@
         "U91",
         "U98"
       ]
+    },
+    {
+      "brand": "BP",
+      "code": "QLD:61401797",
+      "name": "BP Kawana",
+      "address": "22 Wyanda Dr & Nicklin Wy, QLD 4575",
+      "state": "QLD",
+      "lat": -26.731572,
+      "lng": 153.129785
     },
     {
       "brand": "BP",
@@ -11325,6 +11358,21 @@
       "lng": 147.00801474
     },
     {
+      "brand": "Ampol",
+      "code": "VIC:vYMNcxk/D5az1PNJFSo59ypwt1rKjwtOpvVnI4D1jFo=",
+      "name": "Ampol Foodary Roxburgh Park",
+      "address": "124-130 Somerton Road, Roxburgh Park, 3064",
+      "state": "VIC",
+      "lat": -37.6415259,
+      "lng": 144.9367828,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "VIC:mCLy5LVa9a0SixEFe/OR+X+ByeAARLmlUYE3eNnzwMs=",
       "name": "Birchip Motel & Caravan Park",
@@ -11439,20 +11487,6 @@
       ]
     },
     {
-      "brand": "Mogas",
-      "code": "VIC:R5T7fE1tIhp9qKq2x6mGD1oUqG8cMjFB8AgkS+YKBXU=",
-      "name": "Mogas Jeparit OPT",
-      "address": "63 Charles Street, Jeparit, 3423",
-      "state": "VIC",
-      "lat": -36.14401430440273,
-      "lng": 141.99175882266726,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
-      ]
-    },
-    {
       "brand": "Caltex",
       "code": "VIC:0pWX7gsGXigZH+i7Z8WC19D0MMbudvZqlOpkmgN6ZkQ=",
       "name": "Octane Newport",
@@ -11546,6 +11580,24 @@
       "unavailable_fuels": [
         "Diesel",
         "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "United",
+      "code": "VIC:Qxd9alD+fxEyUmEBGWLcjgLO8UZmE+Nnrm/onwPdbTQ=",
+      "name": "United Drouin Longwarry",
+      "address": "198A Princes Way, Drouin, 3818",
+      "state": "VIC",
+      "lat": -38.12860295873601,
+      "lng": 145.84724338125991,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "E85",
+        "LPG",
+        "U91",
+        "U95",
         "U98"
       ]
     },

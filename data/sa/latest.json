@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-31T13:24:42Z",
-  "station_count": 707,
+  "fetched_at": "2026-12-31T19:26:10Z",
+  "station_count": 706,
   "fuel_types": [
     "E10",
     "U91",
@@ -1874,22 +1874,6 @@
       "lng": 138.561039
     },
     {
-      "brand": "U-Go",
-      "code": "SA:61501223",
-      "name": "U-Go St Marys",
-      "address": "1129-1131 South Rd & Southern Av, SA 5042",
-      "state": "SA",
-      "prices": {
-        "U91": 188.3,
-        "U95": 198.9,
-        "U98": 204.9,
-        "Premium Diesel": 231.5
-      },
-      "updated": "2026-12-31T02:32:11Z",
-      "lat": -34.994294,
-      "lng": 138.575128
-    },
-    {
       "brand": "Caltex",
       "code": "SA:61501225",
       "name": "Caltex Darlington",
@@ -3005,9 +2989,9 @@
         "U91": 191.5,
         "U95": 207.5,
         "U98": 215.5,
-        "Premium Diesel": 233.5
+        "Premium Diesel": 229.5
       },
-      "updated": "2026-12-31T05:15:06Z",
+      "updated": "2026-12-31T19:04:17Z",
       "lat": -35.106636,
       "lng": 138.507459
     },

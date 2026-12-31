@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-31T13:24:42Z",
+  "fetched_at": "2026-12-31T19:26:10Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1269,
+  "station_count": 1270,
   "by_state": {
     "ACT": 17,
     "NSW": 1171,
     "NT": 5,
     "QLD": 36,
-    "SA": 21,
+    "SA": 22,
     "TAS": 1,
     "VIC": 18
   },
@@ -36,9 +36,9 @@
     "Evie Networks": 7,
     "Liberty": 6,
     "Pearl Energy": 5,
+    "U-Go": 4,
     "Everty": 4,
     "Speedway": 4,
-    "U-Go": 3,
     "EG Ampol": 3,
     "Budget": 3,
     "Puma Energy": 2,
@@ -11469,6 +11469,21 @@
       "state": "SA",
       "lat": -34.568126,
       "lng": 139.597512
+    },
+    {
+      "brand": "U-Go",
+      "code": "SA:61501223",
+      "name": "U-Go St Marys",
+      "address": "1129-1131 South Rd & Southern Av, SA 5042",
+      "state": "SA",
+      "lat": -34.994294,
+      "lng": 138.575128,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Ampol",

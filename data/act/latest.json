@@ -2,8 +2,8 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2026-12-31T10:05:47Z",
-  "station_count": 62,
+  "fetched_at": "2026-12-31T12:36:58Z",
+  "station_count": 61,
   "fuel_types": [
     "E10",
     "U91",
@@ -878,21 +878,6 @@
       "lng": 149.048
     },
     {
-      "brand": "Costco",
-      "code": "ACT:18815",
-      "name": "Costco Canberra Airport (Members Only)",
-      "address": "39-41 Mustang Avenue, Canberra Airport ACT 2609",
-      "state": "ACT",
-      "prices": {
-        "U98": 214.7,
-        "Premium Diesel": 232.7,
-        "U91": 194.7
-      },
-      "updated": "2026-12-29T19:05:07Z",
-      "lat": -35.2966,
-      "lng": 149.189
-    },
-    {
       "brand": "7-Eleven",
       "code": "ACT:18795",
       "name": "7-Eleven Phillip",
@@ -968,10 +953,10 @@
       "prices": {
         "U95": 215.7,
         "U98": 223.7,
-        "Premium Diesel": 252.7,
+        "Premium Diesel": 251.7,
         "U91": 199.7
       },
-      "updated": "2026-12-30T03:54:42Z",
+      "updated": "2026-12-31T10:23:14Z",
       "lat": -35.419478,
       "lng": 149.067635
     },

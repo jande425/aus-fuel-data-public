@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2026-12-31T10:05:47Z",
-  "station_count": 708,
+  "fetched_at": "2026-12-31T12:36:58Z",
+  "station_count": 707,
   "fuel_types": [
     "E10",
     "U91",
@@ -180,12 +180,12 @@
       "address": "351 Prospect Rd, SA 5084",
       "state": "SA",
       "prices": {
-        "U91": 180.9,
-        "U95": 192.2,
-        "U98": 202.2,
-        "Premium Diesel": 209.9
+        "U91": 190.9,
+        "U95": 202.2,
+        "U98": 212.2,
+        "Premium Diesel": 219.9
       },
-      "updated": "2026-12-31T09:51:07Z",
+      "updated": "2026-12-31T12:05:34Z",
       "lat": -34.86355166281097,
       "lng": 138.59275236441806
     },
@@ -5768,13 +5768,13 @@
       "address": "17 Scott St, SA 5231",
       "state": "SA",
       "prices": {
-        "U91": 187.9,
+        "U91": 200.9,
         "LPG": 121.9,
         "U95": 215.9,
         "U98": 223.9,
-        "Premium Diesel": 234.9
+        "Premium Diesel": 243.9
       },
-      "updated": "2026-12-30T22:28:22Z",
+      "updated": "2026-12-31T10:11:17Z",
       "lat": -34.781789,
       "lng": 138.852242
     },
@@ -6575,14 +6575,16 @@
       "state": "SA",
       "prices": {
         "U91": 199.4,
-        "Diesel": 251.4,
-        "LPG": 112.9,
-        "U95": 216.9,
-        "U98": 222.4
+        "Diesel": 251.4
       },
-      "updated": "2026-12-30T22:05:21Z",
+      "updated": "2026-12-31T12:31:02Z",
       "lat": -35.12164221972213,
-      "lng": 139.26879138773157
+      "lng": 139.26879138773157,
+      "unavailable_fuels": [
+        "LPG",
+        "U95",
+        "U98"
+      ]
     },
     {
       "brand": "Reddy Express",
@@ -7901,21 +7903,6 @@
       "lng": 138.681396
     },
     {
-      "brand": "Costco",
-      "code": "SA:61577032",
-      "name": "Costco Kilburn",
-      "address": "404-406 Churchill Road, SA 5084",
-      "state": "SA",
-      "prices": {
-        "U91": 184.7,
-        "U98": 206.7,
-        "Premium Diesel": 218.7
-      },
-      "updated": "2026-12-29T19:08:59Z",
-      "lat": -34.8639728811947,
-      "lng": 138.58272886725658
-    },
-    {
       "brand": "Mogas",
       "code": "SA:61577033",
       "name": "Bascombe Autoag",
@@ -9193,9 +9180,9 @@
         "U91": 191.5,
         "U95": 204.5,
         "U98": 213.5,
-        "Premium Diesel": 233.5
+        "Premium Diesel": 229.5
       },
-      "updated": "2026-12-31T04:14:50Z",
+      "updated": "2026-12-31T10:10:30Z",
       "lat": -35.07696056057605,
       "lng": 138.52081827728082
     },

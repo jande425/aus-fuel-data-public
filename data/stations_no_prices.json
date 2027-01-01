@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2027-01-01T10:36:44Z",
+  "fetched_at": "2027-01-01T13:02:54Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1268,
+  "station_count": 1271,
   "by_state": {
     "ACT": 17,
     "NSW": 1171,
@@ -9,7 +9,7 @@
     "QLD": 35,
     "SA": 21,
     "TAS": 1,
-    "VIC": 18
+    "VIC": 21
   },
   "by_brand": {
     "Exploren": 236,
@@ -25,10 +25,10 @@
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 18,
+    "Costco": 12,
     "Caltex": 12,
     "Solar Hub Charge": 11,
     "Shell": 11,
-    "Costco": 9,
     "Metro Fuel": 9,
     "EVUp": 9,
     "United": 8,
@@ -11534,6 +11534,48 @@
       "lng": 142.31476345,
       "unavailable_fuels": [
         "Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Costco",
+      "code": "VIC:UnpYiWqsze0MquoYd4qG0UEzKkOtPrRqTzkvwyKsPSU=",
+      "name": "Costco Ardeer (Members only)",
+      "address": "740 Ballarat  Road, Ardeer, 3022",
+      "state": "VIC",
+      "lat": -37.77115854,
+      "lng": 144.79914822,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Costco",
+      "code": "VIC:z/N/es9RGJgt1E0CWIz/cyUASe2rNRW4XSsUO05NAAc=",
+      "name": "Costco Epping (Members only)",
+      "address": "60 Deveny Road, Epping, 3076",
+      "state": "VIC",
+      "lat": -37.65739978,
+      "lng": 145.01491694,
+      "unavailable_fuels": [
+        "Premium Diesel",
+        "U91",
+        "U98"
+      ]
+    },
+    {
+      "brand": "Costco",
+      "code": "VIC:bePBUZpJAzCWoYUMjgWe2FXw/9MaAMYuIhAyPT8k1sg=",
+      "name": "Costco Moorabbin (Members only)",
+      "address": "8 Chifley Drive, Moorabbin, 3194",
+      "state": "VIC",
+      "lat": -37.977429145414966,
+      "lng": 145.10821813928175,
+      "unavailable_fuels": [
+        "Premium Diesel",
         "U91",
         "U98"
       ]

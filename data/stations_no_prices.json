@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-31T21:02:37Z",
+  "fetched_at": "2027-01-01T01:46:10Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1270,
+  "station_count": 1273,
   "by_state": {
     "ACT": 17,
-    "NSW": 1171,
+    "NSW": 1174,
     "NT": 5,
     "QLD": 36,
     "SA": 22,
@@ -34,11 +34,12 @@
     "United": 8,
     "Mobil": 8,
     "Evie Networks": 7,
-    "Liberty": 6,
+    "Liberty": 7,
     "Pearl Energy": 5,
-    "U-Go": 4,
     "Everty": 4,
     "Speedway": 4,
+    "U-Go": 3,
+    "Ampol Foodary": 3,
     "EG Ampol": 3,
     "Budget": 3,
     "Puma Energy": 2,
@@ -50,8 +51,8 @@
     "Transwest Fuels": 1,
     "PK's": 1,
     "IOR": 1,
-    "Ampol Foodary": 1,
     "Arko Energy": 1,
+    "Freedom Fuels": 1,
     "Pacific Fuel Solutions": 1,
     "Texan Petroleum": 1
   },
@@ -2314,6 +2315,24 @@
       "state": "NSW",
       "lat": -29.919141,
       "lng": 153.06953
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:714",
+      "name": "Ampol Foodary Taree",
+      "address": "Cnr Manning River Dr & Glenthorne, Taree South NSW 2430",
+      "state": "NSW",
+      "lat": -31.943221,
+      "lng": 152.471338
+    },
+    {
+      "brand": "Ampol Foodary",
+      "code": "NSW:17973",
+      "name": "Ampol Foodary Wingham",
+      "address": "Cnr Isabella Street and Primrose Street, WINGHAM NSW 2429",
+      "state": "NSW",
+      "lat": -31.868026,
+      "lng": 152.371492
     },
     {
       "brand": "Ampol",
@@ -6288,6 +6307,15 @@
       "brand": "Liberty",
       "code": "NSW:21014",
       "name": "Liberty Coonabarabran",
+      "address": "51 Charles ST, Coonabarabran NSW 2357",
+      "state": "NSW",
+      "lat": -31.271597,
+      "lng": 149.279637
+    },
+    {
+      "brand": "Liberty",
+      "code": "NSW:18504",
+      "name": "Liberty Coonabarbran",
       "address": "51 Charles ST, Coonabarabran NSW 2357",
       "state": "NSW",
       "lat": -31.271597,
@@ -10984,6 +11012,23 @@
       ]
     },
     {
+      "brand": "Freedom Fuels",
+      "code": "QLD:61401964",
+      "name": "Freedom Fuels Eight Mile Plains",
+      "address": "2494 Logan Rd, QLD 4113",
+      "state": "QLD",
+      "lat": -27.578537,
+      "lng": 153.094318,
+      "unavailable_fuels": [
+        "Diesel",
+        "E10",
+        "LPG",
+        "U91",
+        "U95",
+        "U98"
+      ]
+    },
+    {
       "brand": "Independent",
       "code": "QLD:61402451",
       "name": "Independent Capella",
@@ -11171,20 +11216,6 @@
       "lng": 153.040903,
       "unavailable_fuels": [
         "E10",
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
-      "brand": "U-Go",
-      "code": "QLD:61401292",
-      "name": "U-Go West Chermside",
-      "address": "644 Webster Rd Cnr Milburn St, QLD 4032",
-      "state": "QLD",
-      "lat": -27.37991815990408,
-      "lng": 153.02246784540367,
-      "unavailable_fuels": [
         "Premium Diesel",
         "U91",
         "U98"

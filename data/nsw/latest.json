@@ -2,7 +2,7 @@
   "source": "NSW_FuelData",
   "version": 2,
   "state": "NSW",
-  "fetched_at": "2027-01-01T13:02:54Z",
+  "fetched_at": "2027-01-01T13:50:27Z",
   "station_count": 2113,
   "fuel_types": [
     "E10",
@@ -3466,12 +3466,12 @@
       "address": "192-198 The Kingsway, WOOLOOWARE NSW 2230",
       "state": "NSW",
       "prices": {
-        "E10": 207.9,
-        "U98": 235.9,
+        "E10": 205.9,
+        "U98": 233.9,
         "Premium Diesel": 248.9,
-        "U91": 209.9
+        "U91": 207.9
       },
-      "updated": "2027-01-01T02:12:14Z",
+      "updated": "2027-01-01T13:09:14Z",
       "lat": -34.046318,
       "lng": 151.133545
     },
@@ -11394,10 +11394,10 @@
       "state": "NSW",
       "prices": {
         "Diesel": 219.7,
-        "U98": 209.7,
-        "U91": 185.5
+        "U98": 212.5,
+        "U91": 186.7
       },
-      "updated": "2027-01-01T00:57:39Z",
+      "updated": "2027-01-01T13:29:21Z",
       "lat": -33.78495,
       "lng": 151.0435
     },

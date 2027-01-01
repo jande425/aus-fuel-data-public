@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2027-01-01T01:46:10Z",
+  "fetched_at": "2027-01-01T03:00:05Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1273,
+  "station_count": 1270,
   "by_state": {
     "ACT": 17,
-    "NSW": 1174,
+    "NSW": 1173,
     "NT": 5,
-    "QLD": 36,
-    "SA": 22,
+    "QLD": 35,
+    "SA": 21,
     "TAS": 1,
     "VIC": 18
   },
@@ -38,12 +38,12 @@
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
-    "U-Go": 3,
-    "Ampol Foodary": 3,
     "EG Ampol": 3,
     "Budget": 3,
+    "Ampol Foodary": 2,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
+    "U-Go": 1,
     "Westside": 1,
     "Shell Express": 1,
     "EBM Ampol": 1,
@@ -2324,15 +2324,6 @@
       "state": "NSW",
       "lat": -31.943221,
       "lng": 152.471338
-    },
-    {
-      "brand": "Ampol Foodary",
-      "code": "NSW:17973",
-      "name": "Ampol Foodary Wingham",
-      "address": "Cnr Isabella Street and Primrose Street, WINGHAM NSW 2429",
-      "state": "NSW",
-      "lat": -31.868026,
-      "lng": 152.371492
     },
     {
       "brand": "Ampol",
@@ -11207,21 +11198,6 @@
       "lng": 143.549026
     },
     {
-      "brand": "U-Go",
-      "code": "QLD:61401252",
-      "name": "U-Go Bracken Ridge",
-      "address": "168 Barrett St & Medika St, QLD 4017",
-      "state": "QLD",
-      "lat": -27.319382,
-      "lng": 153.040903,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U98"
-      ]
-    },
-    {
       "brand": "United",
       "code": "QLD:61470127",
       "name": "United Esplanade",
@@ -11500,21 +11476,6 @@
       "state": "SA",
       "lat": -34.568126,
       "lng": 139.597512
-    },
-    {
-      "brand": "U-Go",
-      "code": "SA:61501223",
-      "name": "U-Go St Marys",
-      "address": "1129-1131 South Rd & Southern Av, SA 5042",
-      "state": "SA",
-      "lat": -34.994294,
-      "lng": 138.575128,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
     },
     {
       "brand": "Ampol",

@@ -2,8 +2,8 @@
   "source": "QLD_FuelData",
   "version": 2,
   "state": "QLD",
-  "fetched_at": "2027-01-01T01:46:10Z",
-  "station_count": 1779,
+  "fetched_at": "2027-01-01T03:00:05Z",
+  "station_count": 1780,
   "fuel_types": [
     "E10",
     "U91",
@@ -1009,12 +1009,12 @@
       "address": "Creek Road, QLD 4152",
       "state": "QLD",
       "prices": {
-        "U95": 218.9,
-        "U98": 227.9,
-        "E10": 199.9,
+        "U95": 220.9,
+        "U98": 229.9,
+        "E10": 201.9,
         "Premium Diesel": 243.9
       },
-      "updated": "2026-12-30T02:22:27Z",
+      "updated": "2027-01-01T02:53:54Z",
       "lat": -27.495279,
       "lng": 153.101542
     },
@@ -1642,6 +1642,24 @@
       ]
     },
     {
+      "brand": "U-Go",
+      "code": "QLD:61401252",
+      "name": "U-Go Bracken Ridge",
+      "address": "168 Barrett St & Medika St, QLD 4017",
+      "state": "QLD",
+      "prices": {
+        "U91": 194.9
+      },
+      "updated": "2027-01-01T02:17:15Z",
+      "lat": -27.319382,
+      "lng": 153.040903,
+      "unavailable_fuels": [
+        "E10",
+        "Premium Diesel",
+        "U98"
+      ]
+    },
+    {
       "brand": "Pacific Petroleum",
       "code": "QLD:61401254",
       "name": "Pacific Petroleum Deagon",
@@ -1924,14 +1942,14 @@
       "address": "644 Webster Rd Cnr Milburn St, QLD 4032",
       "state": "QLD",
       "prices": {
+        "U91": 193.5,
         "U98": 215.5
       },
-      "updated": "2027-01-01T01:17:12Z",
+      "updated": "2027-01-01T02:17:16Z",
       "lat": -27.37991815990408,
       "lng": 153.02246784540367,
       "unavailable_fuels": [
-        "Premium Diesel",
-        "U91"
+        "Premium Diesel"
       ]
     },
     {
@@ -2037,11 +2055,11 @@
       "address": "475 Stafford Road, QLD 4053",
       "state": "QLD",
       "prices": {
-        "U91": 201.9,
-        "U98": 224.9,
+        "U91": 204.9,
+        "U98": 228.9,
         "Premium Diesel": 249.9
       },
-      "updated": "2026-12-28T00:31:37Z",
+      "updated": "2027-01-01T01:55:39Z",
       "lat": -27.409316,
       "lng": 153.008034
     },
@@ -2087,12 +2105,12 @@
       "state": "QLD",
       "prices": {
         "U91": 207.9,
-        "Diesel": 249.9,
-        "U98": 235.9,
+        "Diesel": 239.9,
+        "U98": 233.9,
         "E10": 199.9,
-        "Premium Diesel": 253.9
+        "Premium Diesel": 248.9
       },
-      "updated": "2026-12-30T23:28:59Z",
+      "updated": "2027-01-01T02:20:03Z",
       "lat": -27.445435,
       "lng": 153.008589
     },
@@ -2747,9 +2765,9 @@
         "LPG": 115.9,
         "U95": 215.9,
         "U98": 229.9,
-        "Premium Diesel": 249.9
+        "Premium Diesel": 239.9
       },
-      "updated": "2026-12-31T01:08:52Z",
+      "updated": "2027-01-01T02:19:29Z",
       "lat": -27.566916,
       "lng": 153.064574
     },
@@ -3694,13 +3712,13 @@
       "address": "241 Brisbane Rd, QLD 4216",
       "state": "QLD",
       "prices": {
-        "U91": 186.9,
-        "U95": 202.9,
+        "U91": 186.5,
+        "U95": 202.5,
         "U98": 208.5,
-        "E10": 182.9,
-        "Premium Diesel": 221.9
+        "E10": 182.5,
+        "Premium Diesel": 221.5
       },
-      "updated": "2027-01-01T00:03:47Z",
+      "updated": "2027-01-01T02:27:08Z",
       "lat": -27.931183,
       "lng": 153.375885
     },
@@ -3781,12 +3799,12 @@
       "address": "282 Newmarket Rd, QLD 4051",
       "state": "QLD",
       "prices": {
-        "U91": 185.9,
-        "U98": 209.9,
-        "E10": 184.9,
+        "U91": 187.9,
+        "U98": 213.5,
+        "E10": 186.9,
         "Premium Diesel": 233.9
       },
-      "updated": "2026-12-27T11:20:56Z",
+      "updated": "2027-01-01T02:03:34Z",
       "lat": -27.435847,
       "lng": 153.014906
     },
@@ -5158,13 +5176,13 @@
       "address": "352 Green Camp Road, QLD 4154",
       "state": "QLD",
       "prices": {
-        "U91": 199.9,
+        "U91": 198.9,
         "Diesel": 233.9,
-        "U95": 219.9,
-        "U98": 228.9,
-        "E10": 199.5
+        "U95": 215.9,
+        "U98": 224.9,
+        "E10": 196.9
       },
-      "updated": "2026-12-31T01:01:25Z",
+      "updated": "2027-01-01T02:20:56Z",
       "lat": -27.493179,
       "lng": 153.168917
     },
@@ -6025,12 +6043,12 @@
       "address": "37 Lower King St, QLD 4510",
       "state": "QLD",
       "prices": {
-        "U91": 188.9,
-        "U98": 207.9,
-        "E10": 184.9,
+        "U91": 190.9,
+        "U98": 212.9,
+        "E10": 188.9,
         "Premium Diesel": 235.9
       },
-      "updated": "2026-12-31T00:14:18Z",
+      "updated": "2027-01-01T01:46:45Z",
       "lat": -27.084479044851346,
       "lng": 152.95795141104506
     },
@@ -8300,13 +8318,13 @@
       "address": "1505 Creek Rd, QLD 4152",
       "state": "QLD",
       "prices": {
-        "U91": 199.9,
-        "U95": 216.9,
-        "U98": 225.9,
-        "E10": 197.9,
+        "U91": 201.9,
+        "U95": 218.9,
+        "U98": 227.9,
+        "E10": 199.9,
         "Premium Diesel": 243.9
       },
-      "updated": "2026-12-31T19:23:00Z",
+      "updated": "2027-01-01T02:20:00Z",
       "lat": -27.487654,
       "lng": 153.100211
     },
@@ -9275,13 +9293,13 @@
       "address": "440 Brisbane Rd, QLD 4214",
       "state": "QLD",
       "prices": {
-        "U91": 186.9,
+        "U91": 186.5,
         "LPG": 114.9,
-        "U98": 208.9,
-        "E10": 182.9,
-        "Premium Diesel": 221.9
+        "U98": 208.5,
+        "E10": 182.5,
+        "Premium Diesel": 221.5
       },
-      "updated": "2027-01-01T00:00:47Z",
+      "updated": "2027-01-01T02:32:27Z",
       "lat": -27.92790164668208,
       "lng": 153.3623875042992
     },
@@ -14316,12 +14334,12 @@
       "address": "1702 Tin Can Bay Road, QLD 4570",
       "state": "QLD",
       "prices": {
-        "U91": 193.9,
+        "U91": 196.9,
         "Diesel": 227.9,
         "U95": 209.9,
         "U98": 215.9
       },
-      "updated": "2026-12-28T23:02:56Z",
+      "updated": "2027-01-01T02:40:20Z",
       "lat": -26.074251,
       "lng": 152.782019
     },
@@ -16627,12 +16645,12 @@
       "state": "QLD",
       "prices": {
         "U91": 189.7,
-        "Diesel": 229.7,
+        "Diesel": 227.7,
         "U98": 215.7,
         "E10": 187.7,
-        "Premium Diesel": 231.7
+        "Premium Diesel": 229.7
       },
-      "updated": "2027-01-01T00:59:10Z",
+      "updated": "2027-01-01T01:56:21Z",
       "lat": -27.499332701302396,
       "lng": 151.80653475463103
     },
@@ -17598,13 +17616,13 @@
       "address": "74 Bideford Street, QLD 4655",
       "state": "QLD",
       "prices": {
-        "U91": 204.9,
+        "U91": 202.5,
         "Diesel": 249.9,
         "U98": 231.9,
-        "E10": 202.9,
+        "E10": 200.5,
         "Premium Diesel": 256.9
       },
-      "updated": "2026-12-24T00:12:09Z",
+      "updated": "2027-01-01T02:21:25Z",
       "lat": -25.292213,
       "lng": 152.869025
     },
@@ -18281,9 +18299,9 @@
       "prices": {
         "U91": 187.7,
         "U95": 199.7,
-        "Premium Diesel": 223.7
+        "Premium Diesel": 225.7
       },
-      "updated": "2026-12-30T00:09:47Z",
+      "updated": "2027-01-01T01:55:10Z",
       "lat": -26.220708,
       "lng": 152.686566
     },
@@ -22145,13 +22163,15 @@
       "prices": {
         "U91": 209.9,
         "U95": 226.9,
-        "U98": 235.9,
         "E10": 207.9,
         "Premium Diesel": 252.9
       },
       "updated": "2026-12-31T20:07:00Z",
       "lat": -27.251764,
-      "lng": 152.991435
+      "lng": 152.991435,
+      "unavailable_fuels": [
+        "U98"
+      ]
     },
     {
       "brand": "Reddy Express",

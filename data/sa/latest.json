@@ -2,8 +2,8 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2027-01-01T19:22:17Z",
-  "station_count": 707,
+  "fetched_at": "2027-01-01T20:57:46Z",
+  "station_count": 708,
   "fuel_types": [
     "E10",
     "U91",
@@ -151,7 +151,7 @@
         "U98": 214.5,
         "E10": 187.5
       },
-      "updated": "2027-01-01T03:40:07Z",
+      "updated": "2027-01-01T20:00:45Z",
       "lat": -34.826301,
       "lng": 138.615323
     },
@@ -2762,13 +2762,15 @@
       "state": "SA",
       "prices": {
         "U91": 193.9,
-        "U95": 210.9,
         "U98": 216.9,
         "Premium Diesel": 239.9
       },
       "updated": "2026-12-28T22:31:37Z",
       "lat": -34.863683982832576,
-      "lng": 138.514615
+      "lng": 138.514615,
+      "unavailable_fuels": [
+        "U95"
+      ]
     },
     {
       "brand": "X Convenience",
@@ -5396,12 +5398,12 @@
       "address": "20 Hindmarsh Rd, SA 5211",
       "state": "SA",
       "prices": {
-        "U91": 187.9,
+        "U91": 188.9,
         "Diesel": 253.9,
-        "U98": 212.9,
+        "U98": 213.9,
         "Premium Diesel": 255.9
       },
-      "updated": "2027-01-01T04:28:35Z",
+      "updated": "2027-01-01T20:47:23Z",
       "lat": -35.53867770525654,
       "lng": 138.6382512711639,
       "unavailable_fuels": [
@@ -7906,6 +7908,21 @@
       "updated": "2026-12-31T04:30:34Z",
       "lat": -34.672423,
       "lng": 138.681396
+    },
+    {
+      "brand": "Costco",
+      "code": "SA:61577032",
+      "name": "Costco Kilburn",
+      "address": "404-406 Churchill Road, SA 5084",
+      "state": "SA",
+      "prices": {
+        "U91": 184.7,
+        "U98": 206.7,
+        "Premium Diesel": 218.7
+      },
+      "updated": "2027-01-01T20:43:10Z",
+      "lat": -34.8639728811947,
+      "lng": 138.58272886725658
     },
     {
       "brand": "Mogas",

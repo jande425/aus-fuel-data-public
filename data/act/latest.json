@@ -2,8 +2,8 @@
   "source": "ACT_FuelData",
   "version": 2,
   "state": "ACT",
-  "fetched_at": "2027-01-01T19:22:17Z",
-  "station_count": 61,
+  "fetched_at": "2027-01-01T20:57:46Z",
+  "station_count": 62,
   "fuel_types": [
     "E10",
     "U91",
@@ -90,10 +90,10 @@
         "E10": 206.9,
         "U95": 224.4,
         "U98": 230.9,
-        "Premium Diesel": 249.9,
+        "Premium Diesel": 254.4,
         "U91": 208.9
       },
-      "updated": "2026-12-31T19:37:48Z",
+      "updated": "2027-01-01T19:32:18Z",
       "lat": -35.270935,
       "lng": 149.133379
     },
@@ -283,12 +283,12 @@
       "address": "3 Benham St, Chisholm ACT 2905",
       "state": "ACT",
       "prices": {
-        "E10": 205.9,
-        "U95": 222.9,
-        "U98": 231.9,
+        "E10": 206.9,
+        "U95": 223.9,
+        "U98": 232.9,
         "Premium Diesel": 254.9
       },
-      "updated": "2027-01-01T01:51:52Z",
+      "updated": "2027-01-01T19:38:27Z",
       "lat": -35.4129,
       "lng": 149.128
     },
@@ -878,6 +878,21 @@
       "lng": 149.048
     },
     {
+      "brand": "Costco",
+      "code": "ACT:18815",
+      "name": "Costco Canberra Airport (Members Only)",
+      "address": "39-41 Mustang Avenue, Canberra Airport ACT 2609",
+      "state": "ACT",
+      "prices": {
+        "U98": 214.7,
+        "Premium Diesel": 232.7,
+        "U91": 194.7
+      },
+      "updated": "2027-01-01T20:40:51Z",
+      "lat": -35.2966,
+      "lng": 149.189
+    },
+    {
       "brand": "7-Eleven",
       "code": "ACT:18795",
       "name": "7-Eleven Phillip",
@@ -999,12 +1014,12 @@
       "address": "Service Station 53 Lambrigg ST, Farrer ACT 2607",
       "state": "ACT",
       "prices": {
-        "E10": 190.7,
-        "U98": 218.7,
-        "Premium Diesel": 240.7,
-        "U91": 192.7
+        "E10": 195.7,
+        "U98": 223.7,
+        "Premium Diesel": 245.7,
+        "U91": 197.7
       },
-      "updated": "2027-01-01T08:11:48Z",
+      "updated": "2027-01-01T19:26:50Z",
       "lat": -35.375911,
       "lng": 149.101739
     }

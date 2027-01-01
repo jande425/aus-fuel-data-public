@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2027-01-01T19:22:17Z",
+  "fetched_at": "2027-01-01T20:57:46Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1271,
+  "station_count": 1261,
   "by_state": {
-    "ACT": 17,
-    "NSW": 1171,
+    "ACT": 16,
+    "NSW": 1166,
     "NT": 5,
-    "QLD": 35,
-    "SA": 21,
+    "QLD": 32,
+    "SA": 20,
     "TAS": 1,
     "VIC": 21
   },
@@ -18,14 +18,13 @@
     "Independent EV": 100,
     "Reddy Express": 77,
     "Chargefox": 69,
-    "Independent": 64,
     "7-Eleven": 64,
+    "Independent": 63,
     "BP": 54,
     "NRMA": 45,
     "ChargePoint": 23,
     "JOLT": 20,
     "Ampol": 18,
-    "Costco": 12,
     "Caltex": 12,
     "Solar Hub Charge": 11,
     "Shell": 11,
@@ -40,6 +39,7 @@
     "Speedway": 4,
     "EG Ampol": 3,
     "Budget": 3,
+    "Costco": 3,
     "Puma Energy": 2,
     "Metro Petroleum": 2,
     "U-Go": 1,
@@ -72,15 +72,6 @@
       "state": "ACT",
       "lat": -35.28194,
       "lng": 149.150075
-    },
-    {
-      "brand": "Costco",
-      "code": "ACT:18815",
-      "name": "Costco Canberra Airport (Members Only)",
-      "address": "39-41 Mustang Avenue, Canberra Airport ACT 2609",
-      "state": "ACT",
-      "lat": -35.2966,
-      "lng": 149.189
     },
     {
       "brand": "Chargefox",
@@ -4142,42 +4133,6 @@
       "lng": 150.196106
     },
     {
-      "brand": "Costco",
-      "code": "NSW:20550",
-      "name": "Costco Auburn (Members only)",
-      "address": "Costco 17-21 Parramatta RD, Lidcombe NSW 2141",
-      "state": "NSW",
-      "lat": -33.848086,
-      "lng": 151.049695
-    },
-    {
-      "brand": "Costco",
-      "code": "NSW:1185",
-      "name": "Costco Casula (Members only)",
-      "address": "20 Parkersfarm Place, Casula NSW 2170",
-      "state": "NSW",
-      "lat": -33.958521,
-      "lng": 150.880116
-    },
-    {
-      "brand": "Costco",
-      "code": "NSW:18553",
-      "name": "Costco Lake Macquarie (Members only)",
-      "address": "1 Cressy RD, Boolaroo NSW 2284",
-      "state": "NSW",
-      "lat": -32.946111,
-      "lng": 151.628054
-    },
-    {
-      "brand": "Costco",
-      "code": "NSW:2430",
-      "name": "Costco Marsden Park (Members only)",
-      "address": "10 Langford Drive, MARSDEN PARK NSW 2765",
-      "state": "NSW",
-      "lat": -33.722985,
-      "lng": 150.840858
-    },
-    {
       "brand": "Tesla",
       "code": "NSW:19185",
       "name": "Country Mile Motor Inn",
@@ -5265,15 +5220,6 @@
       "state": "NSW",
       "lat": -33.225288,
       "lng": 151.420676
-    },
-    {
-      "brand": "Independent",
-      "code": "NSW:1729",
-      "name": "Independent Carroll",
-      "address": "70 76 Breeza Street, Carroll NSW 2340",
-      "state": "NSW",
-      "lat": -30.985902,
-      "lng": 150.446131
     },
     {
       "brand": "Independent",
@@ -10957,48 +10903,6 @@
       "lng": 151.1198653325062
     },
     {
-      "brand": "Costco",
-      "code": "QLD:61478203",
-      "name": "Costco Fuel Gold Coast",
-      "address": "47 Creek Road, QLD 4209",
-      "state": "QLD",
-      "lat": -27.850878536050548,
-      "lng": 153.31430851324464,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Costco",
-      "code": "QLD:61477898",
-      "name": "Costco Ipswich Fuel Station",
-      "address": "1 Wood Street, QLD 4304",
-      "state": "QLD",
-      "lat": -27.590576,
-      "lng": 152.820621,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Costco",
-      "code": "QLD:61477077",
-      "name": "Costco Northlakes",
-      "address": "17 to 39 Cook Court, QLD 4509",
-      "state": "QLD",
-      "lat": -27.213447,
-      "lng": 152.996606,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U98"
-      ]
-    },
-    {
       "brand": "Independent",
       "code": "QLD:61402451",
       "name": "Independent Capella",
@@ -11251,20 +11155,6 @@
       "lng": 137.776586,
       "unavailable_fuels": [
         "U91"
-      ]
-    },
-    {
-      "brand": "Costco",
-      "code": "SA:61577032",
-      "name": "Costco Kilburn",
-      "address": "404-406 Churchill Road, SA 5084",
-      "state": "SA",
-      "lat": -34.8639728811947,
-      "lng": 138.58272886725658,
-      "unavailable_fuels": [
-        "Premium Diesel",
-        "U91",
-        "U98"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T19:22:17Z",
-  "total_stations": 6922,
+  "last_updated": "2027-01-01T20:57:46Z",
+  "total_stations": 6932,
   "total_states": 7,
   "fuel_types": [
     "B20",
@@ -18,53 +18,53 @@
   ],
   "states": {
     "ACT": {
-      "station_count": 61,
-      "price_count": 261,
+      "station_count": 62,
+      "price_count": 264,
       "file": "act/latest.json",
-      "checksum": "6d03dae9",
-      "size_bytes": 24870
+      "checksum": "b80cafbb",
+      "size_bytes": 25269
     },
     "NSW": {
-      "station_count": 2113,
-      "price_count": 8467,
+      "station_count": 2118,
+      "price_count": 8482,
       "file": "nsw/latest.json",
-      "checksum": "198738c8",
-      "size_bytes": 840075
+      "checksum": "5a83a929",
+      "size_bytes": 841999
     },
     "NT": {
       "station_count": 210,
       "price_count": 567,
       "file": "nt/latest.json",
-      "checksum": "60c52320",
+      "checksum": "aa892da4",
       "size_bytes": 79385
     },
     "QLD": {
-      "station_count": 1780,
-      "price_count": 6914,
+      "station_count": 1783,
+      "price_count": 6923,
       "file": "qld/latest.json",
-      "checksum": "56b50054",
-      "size_bytes": 703402
+      "checksum": "61fdbcac",
+      "size_bytes": 704526
     },
     "SA": {
-      "station_count": 707,
-      "price_count": 2501,
+      "station_count": 708,
+      "price_count": 2503,
       "file": "sa/latest.json",
-      "checksum": "0353ab93",
-      "size_bytes": 273844
+      "checksum": "ccac2619",
+      "size_bytes": 274254
     },
     "TAS": {
       "station_count": 300,
       "price_count": 1454,
       "file": "tas/latest.json",
-      "checksum": "64301971",
+      "checksum": "a0ca8d34",
       "size_bytes": 126445
     },
     "VIC": {
       "station_count": 1751,
-      "price_count": 7156,
+      "price_count": 7157,
       "file": "vic/latest.json",
-      "checksum": "33e87d2c",
-      "size_bytes": 785955
+      "checksum": "790455f9",
+      "size_bytes": 785919
     }
   },
   "files": {

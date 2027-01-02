@@ -2,7 +2,7 @@
   "source": "SA_FuelData",
   "version": 2,
   "state": "SA",
-  "fetched_at": "2027-01-02T01:48:01Z",
+  "fetched_at": "2027-01-02T02:48:46Z",
   "station_count": 708,
   "fuel_types": [
     "E10",
@@ -4128,13 +4128,15 @@
       "address": "681 Jessie Street, SA 5419",
       "state": "SA",
       "prices": {
-        "U91": 215.0,
         "Diesel": 255.0,
         "U98": 251.0
       },
-      "updated": "2026-12-16T21:18:03Z",
+      "updated": "2027-01-02T02:14:57Z",
       "lat": -33.411402,
-      "lng": 138.892442
+      "lng": 138.892442,
+      "unavailable_fuels": [
+        "U91"
+      ]
     },
     {
       "brand": "Independent",
@@ -4358,12 +4360,14 @@
       "state": "SA",
       "prices": {
         "U91": 193.9,
-        "Diesel": 254.9,
-        "U98": 219.9
+        "Diesel": 254.9
       },
       "updated": "2026-12-31T00:05:37Z",
       "lat": -35.558077,
-      "lng": 138.613533
+      "lng": 138.613533,
+      "unavailable_fuels": [
+        "U98"
+      ]
     },
     {
       "brand": "Ampol",
@@ -4589,11 +4593,11 @@
       "address": "35 Old Princes Hwy, SA 5250",
       "state": "SA",
       "prices": {
-        "U91": 194.5,
+        "U91": 196.5,
         "Diesel": 239.5,
-        "U98": 214.5
+        "U98": 216.5
       },
-      "updated": "2026-12-31T00:40:29Z",
+      "updated": "2027-01-02T02:28:25Z",
       "lat": -35.04973672032077,
       "lng": 138.8593411570778
     },
@@ -5274,14 +5278,12 @@
         "U91": 201.9,
         "Diesel": 243.9,
         "LPG": 124.9,
+        "U95": 217.9,
         "U98": 227.9
       },
-      "updated": "2027-01-01T03:45:00Z",
+      "updated": "2027-01-02T02:02:41Z",
       "lat": -35.182132,
-      "lng": 138.756032,
-      "unavailable_fuels": [
-        "U95"
-      ]
+      "lng": 138.756032
     },
     {
       "brand": "EG Ampol",
@@ -7446,11 +7448,11 @@
       "address": "371 Angaston Road, SA 5353",
       "state": "SA",
       "prices": {
-        "U91": 196.9,
+        "U91": 191.9,
         "Diesel": 241.9,
-        "U98": 220.9
+        "U98": 215.9
       },
-      "updated": "2026-12-29T11:25:53Z",
+      "updated": "2027-01-02T01:56:00Z",
       "lat": -34.494034,
       "lng": 139.027559
     },

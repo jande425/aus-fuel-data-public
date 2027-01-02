@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2027-01-01T21:22:16Z",
+  "fetched_at": "2027-01-02T01:48:01Z",
   "description": "Stations excluded from main data due to no current price information",
-  "station_count": 1261,
+  "station_count": 1260,
   "by_state": {
     "ACT": 16,
-    "NSW": 1166,
+    "NSW": 1167,
     "NT": 5,
-    "QLD": 32,
+    "QLD": 30,
     "SA": 20,
     "TAS": 1,
     "VIC": 21
@@ -33,7 +33,7 @@
     "United": 8,
     "Mobil": 8,
     "Evie Networks": 7,
-    "Liberty": 7,
+    "Liberty": 6,
     "Pearl Energy": 5,
     "Everty": 4,
     "Speedway": 4,
@@ -9083,6 +9083,15 @@
       "lng": 148.715102
     },
     {
+      "brand": "Ampol",
+      "code": "NSW:1331",
+      "name": "South West Fuel - Young",
+      "address": "31 Boorowa St, Young NSW 2594",
+      "state": "NSW",
+      "lat": -34.313505,
+      "lng": 148.300147
+    },
+    {
       "brand": "NRMA",
       "code": "NSW:19430",
       "name": "Sovereign Place",
@@ -10769,22 +10778,6 @@
     },
     {
       "brand": "Ampol",
-      "code": "QLD:61401155",
-      "name": "Ampol Foodary Carindale",
-      "address": "1055 Creek Rd Cnr Winstanley St, QLD 4152",
-      "state": "QLD",
-      "lat": -27.505555,
-      "lng": 153.099646,
-      "unavailable_fuels": [
-        "E10",
-        "Premium Diesel",
-        "U91",
-        "U95",
-        "U98"
-      ]
-    },
-    {
-      "brand": "Ampol",
       "code": "QLD:61402302",
       "name": "Ampol John St",
       "address": "184 John Street, QLD 4650",
@@ -10928,20 +10921,6 @@
       "state": "QLD",
       "lat": -17.215901,
       "lng": 145.543411
-    },
-    {
-      "brand": "Liberty",
-      "code": "QLD:61451576",
-      "name": "Liberty Rockhampton",
-      "address": "49 Gladstone Rd, QLD 4700",
-      "state": "QLD",
-      "lat": -23.389561,
-      "lng": 150.506979,
-      "unavailable_fuels": [
-        "Diesel",
-        "U91",
-        "U95"
-      ]
     },
     {
       "brand": "Metro Fuel",
